@@ -1,0 +1,200 @@
+db:c31:e1:D	FALA:Janitor	*Ofega* Argh... <kgwait>vamos... <kgwait>vamos chamar essa de empate.
+db:c31:e2:M	OPCAO	O que aconteceu com você?
+db:c31:e3:M	OPCAO	Isso parece trabalho pra outra pessoa.
+db:c31:e4:D	FALA:Janitor	Só botando o papo em dia com a velha jacaré ali.<kgwait=0.5> A grandona brigou pra diabo.
+db:c31:e5:M	OPCAO	Tá faltando um braço seu.
+db:c31:e6:D	FALA:Janitor	Você fala como se isso não acontecesse direto por aqui!
+db:c31:e7:M	OPCAO	Bem lembrado.
+db:c31:e8:D	FALA:Janitor	Enfim... <kgwait>tem planos pra hoje? Uma ajudinha com o lagarto idiota ia bem.
+db:c31:e9:M	OPCAO	Eu devia ir pra aula.
+db:c31:e10:M	OPCAO	Vocês se conhecem?
+db:c31:e11:D	FALA:Janitor	Ah, sim! Eu e ela somos velhos conhecidos. Lutamos juntos na guerra.
+db:c31:e12:M	OPCAO	Então por que quer matar ela?
+db:c31:e13:D	FALA:Janitor	O chefe novo diz que ela tem que ir. Algo sobre ser perigosa pras crianças, seja lá o que isso quer dizer.
+db:c31:e14:D	FALA:Janitor	E eu devia limpar as coisas, mas a gente sabe que eu não vou fazer isso.
+db:c31:e15:M	OPCAO	O que eu teria que fazer?
+db:c31:e18:D	FALA:Janitor	Só preciso te ensanguentar um tiquinho pra velha enfermeira te dar uns a mais pra mim!
+db:c31:e19:D	FALA:Janitor	Pronto! Você está ótimo!
+db:c31:e20:M	OPCAO	Não me sinto ótimo.
+db:c31:e21:D	FALA:Janitor	Tá melhor que a maioria que já viu o fim deste esfregão.<kgwait> Agora vai buscar meus primeiros socorros!
+db:c31:e22:M	OPCAO	Tô indo.
+db:c31:e23:D	FALA:Janitor	Bom, pra começar...<kgwait> eu devia estancar o sangue. Não quero que a Linda ache que vai ganhar com uma mordidinha.
+db:c31:e24:M	OPCAO	Como estancamos o sangue?
+db:c31:e25:D	FALA:Janitor	Bom, na guerra a gente cauterizava a ferida... <kgwait>mas acho que umas ataduras resolvem.
+db:c31:e26:M	OPCAO	Onde estão as ataduras?
+db:c31:e27:D	FALA:Janitor	Imagino que a velha enfermeira tenha. Vai lá dentro e pega umas pra mim.
+db:c31:e31:M	OPCAO	Por que você não pega?
+db:c31:e32:D	FALA:Janitor	Garoto burro.<kgwait> Todo mundo sabe que enfermeiras são o oposto dos zeladores. Raios... <kgwait>a gente nem consegue ver enfermeiras.
+db:c31:e33:M	OPCAO	Sério?
+db:c31:e34:M	OPCAO	Tá bom, então...
+db:c31:e35:D	FALA:Janitor	Claro! Agora vai buscar meus curativos!
+db:c31:e36:D	FALA:Janitor	E aí?<kgwait> Cadê minhas ataduras?
+db:c31:e37:M	OPCAO	Ainda tô vendo isso.
+db:c31:e38:M	OPCAO	A professora não me deixa entrar.
+db:c31:e39:D	FALA:Janitor	O quê?! Por que não?
+db:c31:e40:M	OPCAO	Não tô machucado.
+db:c31:e41:D	FALA:Janitor	Ah! Isso eu resolvo!
+db:c31:e42:M	OPCAO	Ih, ferrou.
+db:c31:e44:M	OPCAO	Certo, certo.
+db:c31:e45:D	FALA:Janitor	Olha só!<kgwait> O sangue parou de sair de você!
+db:c31:e46:M	OPCAO	Eu prefiro assim.
+db:c31:e47:D	FALA:Janitor	Eu também! Trouxe as ataduras?
+db:c31:e48:M	OPCAO	Aham.
+db:c31:e49:M	OPCAO	Não.
+db:c31:e50:D	FALA:Janitor	*Suspiro*<kgwait> Garoto, você tinha uma tarefa. Sei que este cabo velho não bate como antes, mas com bastante pancada tenho certeza que estouro seus miolos como nos velhos tempos.
+db:c31:e51:M	OPCAO	Disso eu não duvido.
+db:c31:e52:D	FALA:Janitor	Nem eu.
+db:c31:e53:M	OPCAO	Ih, ferrou.
+db:c31:e54:D	FALA:Janitor	Excelente. Sabia que você ia dar conta daquela enfermeira. Segura elas um segundo.
+db:c31:e55:M	OPCAO	Por quê?
+db:c31:e56:D	FALA:Janitor	Porque a gente vai usar elas pra recolar meu braço depois que você pegar ele de volta da Linda!
+db:c31:e57:M	OPCAO	Vamos?
+db:c31:e58:D	FALA:Janitor	Claro! Vai lá e pede meu braço de volta pra velha.<kgwait> Tenho certeza que dá pra negociar com ela!
+db:c31:e98:D	FALA:Janitor	Agora você tá bem ensanguentado. Quase me escorre uma lágrima. Agora vai lá dentro e me traz aquelas ataduras!
+db:c31:e99:M	OPCAO	Ela é um jacaré.
+db:c31:e100:M	OPCAO	Tá bom...
+db:c31:e101:D	FALA:Janitor	E eu sou um zelador!<kgwait> Você não teve problema em falar comigo, e te garanto que sou MUITO mais perigoso que ela.
+db:c31:e102:M	OPCAO	Faz sentido.
+db:c31:e103:D	FALA:Janitor	Então tá esperando o quê?<kgwait> Vai pedir meu braço com educação!
+db:c31:e104:D	FALA:Janitor	Muito bem.<kgwait> Vou dar uma entrada pra ela não me ver enquanto você negocia. Boa sorte, garoto!
+db:c31:e105:M	OPCAO	Que divertido.
+db:c31:e106:M	OPCAO	Deixa a Linda em paz!
+db:c31:e107:D	FALA:Janitor	O quê?!<kgwait> Você tá do lado da iguana idiota?!<kgwait> Parece que vou ter que mandar um recado. 
+db:c31:e108:M	OPCAO	Qual é o recado?
+db:c31:e109:D	FALA:Janitor	Quem quiser ajudar aquela ladra de braço,<kgwait> imprestável, desertora,<kgwait> gremlin verde de criatura vai ver o fim deste cabo mastigado!
+db:c31:e110:D	FALA:Janitor	Entendeu?<kgwait>
+db:c31:e111:M	OPCAO	Entendi.
+db:c31:e112:D	FALA:Janitor	Ótimo!<kgwait> Agora dá no pé.
+db:c31:e113:M	OPCAO	(Dar no pé.)
+db:c31:e114:D	FALA:Janitor	Cuidado com quem você anda, garoto.<kgwait> A velha Linda vai te deixar morto numa vala.<kgwait> Espera só.
+db:c31:e115:M	OPCAO	Hã, tá bom.
+db:c31:e117:M	OPCAO	Tá. Tchau.
+db:c31:e118:M	OPCAO	Hoje eu não vou fazer isso.
+db:c31:e119:D	FALA:Janitor	Mas que-?!<kgwait> Pra onde ela foi?!<kgwait> Volta aqui e luta comigo, seu dragão-de-komodo covarde!
+db:c31:e120:M	OPCAO	(Deixar ele lamentar.)
+db:c31:e123:D	FALA:Janitor	Por que você ainda tá sangrando?
+db:c31:e124:M	OPCAO	Você me bateu com um pau.
+db:c31:e125:D	FALA:Janitor	É! Pra você ir pra enfermeira! Credo! 
+db:c31:e126:M	OPCAO	Não cheguei a fazer isso.
+db:c31:e127:D	FALA:Janitor	Bom, agora você vai ter que chegar a outra sessão de pauladas! 
+db:c31:e128:D	FALA:Janitor	Você ainda tá aqui.
+db:c31:e129:M	OPCAO	Tô.
+db:c31:e130:D	FALA:Janitor	Você não tá lá dentro pegando ataduras.
+db:c31:e131:M	OPCAO	Não tô.
+db:c31:e132:D	FALA:Janitor	Você vai levar paulada.
+db:c31:e133:M	OPCAO	Vou...
+db:c31:e134:D	FALA:Janitor	*Ofega* Argh... <kgwait>vamos... <kgwait>vamos chamar essa de empate.<kgwait> Ei! *snif* Tô sentindo um cheiro.
+db:c31:e135:M	OPCAO	É seu sangue?
+db:c31:e136:D	FALA:Janitor	Não!<kgwait> Bom...<kgwait> é, mas é outra coisa!<kgwait> Você tá com meu esfregão?
+db:c31:e140:M	OPCAO	Hã. Não!
+db:c31:e141:D	FALA:Janitor	Hmmmm...<kgwait> Sei.<kgwait> Tô de olho em você, garoto.
+db:c31:e142:M	OPCAO	(Dar no pé.)
+db:c31:e143:M	OPCAO	(Não ligo pro que ele tá cheirando.)
+db:c31:e144:D	FALA:Janitor	*Ofega* Argh... <kgwait>vamos... <kgwait>vamos chamar essa de empate.<kgwait> Ei! *snif* Tô sentindo um cheiro.
+db:c31:e145:M	OPCAO	É seu sangue?
+db:c31:e146:D	FALA:Janitor	Não!<kgwait> Bom...<kgwait> é, mas é outra coisa!<kgwait> Tô sentindo cheiro de nuggets de jacaré! Você andou de conchavo com aquele lagarto feioso?! 
+db:c31:e147:D	FALA:Janitor	*Ofega* Argh... <kgwait>vamos... <kgwait>vamos chamar essa de empate.<kgwait> Ei! *snif* Tô sentindo um cheiro.
+db:c31:e148:M	OPCAO	É seu sangue?
+db:c31:e149:D	FALA:Janitor	Não!<kgwait> Bom...<kgwait> é, mas é outra coisa!<kgwait> Você tá com cheiro de baba de jacaré!<kgwait> Você andou de conchavo com aquele lagarto feioso?!
+db:c107:e2:D	FALA:Janitor	Linda idiota...<kgwait> Quebrou meu esfregão. *resmungo*<kgwait> Não dá pra limpar essa gosma.<kgwait> *resmungo* Pegou meu braço. *resmungo*<kgwait> Não dá pra matar criança nenhuma.<kgwait> *resmungo* Pior dia da vida.
+db:c107:e3:M	OPCAO	Que cê tá fazendo?
+db:c107:e4:M	OPCAO	(Deixar ele resmungando sozinho.)
+db:c107:e5:D	FALA:Janitor	Tô tentando limpar essa maldita gosma, mas o jacaré idiota quebrou meu esfregão hoje de manhã.
+db:c107:e7:M	OPCAO	Por que não pega seu esfregão de volta?
+db:c107:e8:D	FALA:Janitor	Aaaah, eu vou. Pode crer. A Linda nem vai saber o que atingiu ela!
+db:c107:e11:M	OPCAO	Acho que não vai mesmo.
+db:c107:e14:D	FALA:Janitor	UUUF!
+db:c107:e15:D	FALA:Janitor	Mas que--?!
+db:c107:e16:D	FALA:Janitor	Ah não não não não! Tô perdendo o jeito?<kgwait> Não sou mais assustador pra vocês, pirralhos?!<kgwait> Eu apanho de um jacaré uma vez e já abre a temporada de caça ao velho zelador?!
+db:c107:e17:D	FALA:Janitor	Qual de vocês, criancinhas mortas, jogou esse naco de carne em mim?
+db:c107:e18:D	FALA:Janitor	Aposto que foi você.<kgwait> Ainda tá bravo porque tem que usar vestido pra andar.
+db:c107:e19:D	FALA:Monty	O quê?! Não fui eu! Quer dizer...<kgwait> é, ainda tô bravo por causa de segunda, mas meus braços literalmente não funcionam agora.
+db:c107:e20:D	FALA:Janitor	Até parece!<kgwait> Seu álibi pode ser razoável, mas eu não sou.<kgwait> Vamos ver o que este cabo mastigado faz!
+db:c107:e25:D	FALA:Janitor	COMIDA <kgwait>É <kgwait>PRA <kgwait>COMER! <kgwait>NÃO <kgwait>PRA <kgwait>JOGAR <kgwait>EM <kgwait>AMPUTADOS <kgwait>RECENTES!
+db:c107:e26:D	FALA:Stevie	Lembra dos passos, Monty! Protege o rosto! Não vai na direção da luz... <kgwait>nem do esfregão!
+db:c107:e27:D	FALA:Janitor	Bico calado, Muleta, ou você é o próximo!
+db:c107:e37:D	FALA:Janitor	O quê?! Só pode ser brincadeira! Porta idiota! Chave idiota! Escola idiota! Jacaré idiota!
+db:c107:e39:D	FALA:Janitor	Ei, garoto. Parece que pegamos a chave errada. <kgwait>Vem me ajudar a achar a certa.
+db:c107:e40:D	FALA:Applegate_Lunch	Com licença, Sr. Zelador, mas ele não pode ir com você.<kgwait> Ele tem que ficar aqui e almoçar!
+db:c107:e41:D	FALA:Janitor	Não se preocupa, Senhora Buzinões. Hoje é o Dia de Levar o Filho ao Trabalho.
+db:c107:e42:D	FALA:Applegate_Lunch	É SENHORITA Buzinões-<kgwait> quer dizer, Ms. Applegate!<kgwait> E nós dois sabemos que hoje não é o Dia de Levar o Filho ao Trabalho... <kgwait>e que esse não é seu filho de verdade.
+db:c107:e43:D	FALA:Janitor	*Hunf*<kgwait> Tá bom. Eu mesmo resolvo isso!
+db:c107:e44:D	FALA:Janitor	*Psiu*<kgwait> Não vou resolver isso sozinho de verdade.<kgwait> Vê se alguma dessas crianças é encrenqueira o bastante pra te tirar daqui.
+db:c107:e45:M	OPCAO	Tá bom.
+db:c107:e46:M	OPCAO	Tô com seu esfregão!
+db:c107:e47:D	FALA:Janitor	*Pff*<kgwait> Garoto burro.<kgwait> Não tem como você ter recuperado meu esfregão.
+db:c107:e48:M	OPCAO	Mas recuperei.
+db:c107:e49:D	FALA:Janitor	Aham, claaaaaro.<kgwait> E fez um trabalho excelente. Uau.<kgwait> Parabéns, seu garoto burro.
+db:c107:e50:M	OPCAO	Tá, já entendi.
+db:c107:e51:M	OPCAO	Você pegou algo da caixa?
+db:c107:e52:D	FALA:Janitor	Hehehe... <kgwait>peguei sim. Uma tranqueirinha que me lembra do meu tempo na guerra. 
+db:c107:e53:M	OPCAO	Eu preciso dela.
+db:c107:e54:D	FALA:Janitor	Que pena!<kgwait> Perdi quase todas as minhas lembranças de guerra na... <kgwait>na guerra. 
+db:c107:e55:M	OPCAO	Claro que perdeu.
+db:c107:e56:D	FALA:Janitor	Agora dá no pé!<kgwait> Não tá vendo que eu tô trabalhando?
+db:c107:e57:M	OPCAO	(Dar no pé.)
+db:c107:e58:D	FALA:Janitor	Eu amo muito muito muito o meu trabalho!
+db:c107:e59:D	FALA:Felix	Você está-!<kgwait> AI!<kgwait> Cometendo um grave er-!<kgwait> *UUF!*<kgwait> Um grave erro!
+db:c107:e62:D	FALA:PlayerCharacter	O zelador parece ocupado com o Felix. Acho que consigo surrupiar o sinalizador do bolso dele.
+db:c107:e63:M	OPCAO	(Surrupiar!)
+db:c107:e64:M	OPCAO	Não, obrigado.
+db:c107:e65:D	FALA:Janitor	Entende agora por que eu amo meu trabalho?
+db:c107:e66:D	FALA:Felix	Se-<kgwait> se eu disser que sim, posso ir à enfermaria?
+db:c107:e67:D	FALA:Janitor	Se disser 'não', você e o velho Esfregão aqui vão pra mais um round.
+db:c107:e68:D	FALA:Felix	SIM. SIM. SIM.
+db:c107:e69:D	FALA:Janitor	Ótimo. Levanta. Agora tenho duas poças pra limpar.
+db:c107:e70:D	FALA:Felix	Sim. Naturalmente. *argh*<kgwait> Tenha um bom d-<kgwait> Um dia razoável, zelador.
+db:c107:e72:D	FALA:Monty	O quê?! Não fui eu! Quer dizer...<kgwait> é, ainda tô bravo por causa de segunda, mas acabei de voltar a mexer os braços! Não quero que você me arrebente de novo!
+db:c107:e73:D	FALA:Janitor	*Hunf*<kgwait> Não é justo... *resmungo*<kgwait> Todas as crianças idiotas vão pra casa mais cedo.<kgwait>*resmungo* <wiggle>'Você é adulto. Tem que ficar e limpar.'<kgwait></wiggle> Que piada.
+db:c107:e74:M	OPCAO	(Deixar ele resmungando sozinho.)
+db:c107:e75:D	FALA:Janitor	Ótimo.<kgwait> Agora dá no pé.
+db:c107:e76:M	OPCAO	(Dar no pé.)
+db:c119:e37:D	FALA:Janitor	*Ufa* Que dia!<kgwait> Ainda bem que tá quase acabando.
+db:c119:e45:D	FALA:Janitor	Hehehe...<kgwait> Olha só você!<kgwait> Todo arrebentado e ainda protegendo os corredores do nada! Como vai, Muleta?
+db:c119:e46:D	FALA:Stevie	Eu tô- *gulp*<kgwait> Eu tô bem. <kgwait>Dizem que eu posso voltar a enxergar desse olho em algumas décadas.
+db:c119:e47:D	FALA:Janitor	Ora, quem diria!<kgwait> Você aguentou o velho esfregão melhor que a maioria. Eu devia te pagar uma cerveja.
+db:c119:e48:D	FALA:Stevie	Não precisa. Cumprir meu dever cívico já basta.
+db:c119:e49:D	FALA:Janitor	Hmmm... eu com certeza devia ter batido mais forte-<kgwait> Ah!<kgwait> Olha quem chegou! Meu pequeno diplomata!<kgwait> Como vão as coisas com a Linda?
+db:c119:e50:M	OPCAO	Ela quer carne.
+db:c119:e51:D	FALA:Janitor	Entendi!<kgwait> Hehehe. Ei, Muleta!<kgwait> Tenho um serviço pra v-
+db:c119:e52:D	FALA:Stevie	Hã-<kgwait> Tenho que ir monitorar o banheiro! Tem muita coisa pra monitorar lá!<kgwait> Tchau!
+db:c119:e54:D	FALA:Janitor	Uau! O garoto corre mesmo apesar da deficiência. Que inspirador.
+db:c119:e55:M	OPCAO	Uma história de superação.
+db:c119:e56:D	FALA:Janitor	Enfim, não vou caçar ele.<kgwait> Você disse que a velha quer carne?
+db:c119:e57:M	OPCAO	Tem um peixe na sala de aula.
+db:c119:e58:D	FALA:Janitor	Perfeito!<kgwait> Corre lá, garoto! Te encontro depois que o sinal tocar.
+db:c119:e59:M	OPCAO	(Correr lá.)
+db:c119:e60:D	FALA:Janitor	Pega aquele peixe pra eu ter meu braço de volta! Tenho trabalho hoje.
+db:c119:e61:M	OPCAO	Certo.
+db:c119:e62:M	OPCAO	Ainda tô vendo isso.
+db:c119:e63:D	FALA:Janitor	Então o que tá fazendo aqui?!<kgwait> Vai! Xô!
+db:c119:e64:M	OPCAO	(Xô.)
+db:c119:e65:D	FALA:Janitor	Muito bem, garoto!<kgwait> Desembucha! Cadê meu braço?!
+db:c119:e66:M	OPCAO	Aqui está... pai.
+db:c119:e67:M	OPCAO	Desculpa, pai.
+db:c119:e68:D	FALA:Janitor	Continua falando assim e eu te abandono igual fiz com meu último filho.
+db:c119:e69:D	FALA:Janitor	Então nada de braço?
+db:c119:e70:M	OPCAO	Nada de braço.
+db:c119:e71:D	FALA:Janitor	Uau, você é uma decepção maior que meu último filho! Sabe o que isso quer dizer!
+db:c119:e72:M	OPCAO	Uma surra de esfregão?
+db:c119:e73:D	FALA:Janitor	Uma surra de esfregão!
+db:c119:e74:M	OPCAO	Odeio estar certo.
+db:c119:e75:M	OPCAO	Talvez seja melhor assim.
+db:c119:e76:D	FALA:Janitor	Pronto! Ficou meio nas coxas, mas eu também sou meio nas coxas, então combina.
+db:c119:e77:M	OPCAO	Meio feliz em ajudar.
+db:c119:e78:D	FALA:Janitor	Ótimo! Porque ainda não acabamos!
+db:c119:e79:M	OPCAO	Não?
+db:c119:e80:D	FALA:Janitor	Não! Temos que terminar o serviço. Temos que matar a Linda!
+db:c119:e81:M	OPCAO	Por quê?
+db:c119:e82:D	FALA:Janitor	Porque ela é um perigo pra todas vocês, criancinhas saborosas!
+db:c119:e83:M	OPCAO	Péssima escolha de palavras.
+db:c119:e84:M	OPCAO	Você também é.
+db:c119:e85:D	FALA:Janitor	É, é aquela história de 'quem é, reconhece outro'. 
+db:c119:e86:D	FALA:Janitor	Sou zelador, não palavrista!
+db:c119:e87:M	OPCAO	Como matamos ela?
+db:c119:e88:D	FALA:Janitor	Do jeito que eu mato tudo por aqui! Com meu esfregão! O único problema é que o maldito réptil quebrou ele hoje de manhã. Preciso de um novo do arsenal.
+db:c119:e89:M	OPCAO	Arsenal?
+db:c119:e90:D	FALA:Janitor	Tá, tecnicamente é o depósito do zelador, mas você entendeu.
+db:c119:e91:M	OPCAO	Vai pegar um.
+db:c119:e92:D	FALA:Janitor	É... <kgwait>sobre isso. A Linda meio que pegou minha chave como espólio de guerra.
+db:c119:e93:M	OPCAO	E seu esfregão.

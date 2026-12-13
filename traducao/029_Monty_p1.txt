@@ -1,0 +1,200 @@
+db:c23:e1:D	FALA:Monty	Que humilhação. Fácil o segundo pior dia da minha vida.
+db:c23:e2:M	OPCAO	(Sair de perto do Monty.)
+db:c23:e3:M	OPCAO	Belo vestido.
+db:c23:e4:D	FALA:Monty	Não é, não! Deu tudo errado! Eu não sei como consertar!
+db:c23:e5:M	OPCAO	Consertar o quê?
+db:c23:e6:D	FALA:Monty	Notou alguma coisa diferente em mim desde ontem?
+db:c23:e7:M	OPCAO	O vestido.
+db:c23:e8:M	OPCAO	Ei, você tá andando de novo.
+db:c23:e9:M	OPCAO	Tá em pose T.
+db:c23:e10:D	FALA:Monty	Tirando o vestido!
+db:c23:e11:D	FALA:Monty	Pois é! Depois que vocês mataram a Penny, eu desci no laboratório secreto e achei um monte de peça de robô maluca. Consegui usar a tecnologia pra fazer minhas pernas funcionarem de novo.
+db:c23:e12:M	OPCAO	E o vestido?
+db:c23:e13:D	FALA:Monty	Muitos circuitos passam por essa coisa. Fazer um novo tá meio acima do meu salário, então eu meio que tenho que usar o vestido se quiser andar.
+db:c23:e14:M	OPCAO	E seus braços?
+db:c23:e15:D	FALA:Monty	Pois é... <kgwait>parece que o sistema só tem energia pra ligar os braços ou as pernas. Escolhi as pernas.
+db:c23:e16:M	OPCAO	Como a gente arruma mais energia?
+db:c23:e17:D	FALA:Monty	*Suspiro*... <kgwait>Eu sei. Meus braços não funcionam mais. É o preço de PODER ANDAR DE NOVO.
+db:c23:e18:D	FALA:Monty	O sistema da Penny funciona com essa tal de gosma verde, mas, a não ser que tenha uma bateria de gosma largada por aí, acho que tô sem sorte.
+db:c23:e26:M	OPCAO	Qual foi o pior dia?
+db:c23:e27:D	FALA:Monty	O dia em que aquele velho maluco me bateu com o esfregão porque eu corrigi a ortografia dele.
+db:c23:e28:M	OPCAO	Parece que faz tanto tempo.
+db:c23:e29:D	FALA:Monty	Foi literalmente anteontem! Caramba, que memória curta.
+db:c23:e30:M	OPCAO	Parece que ele tá mal.
+db:c23:e31:D	FALA:Monty	Pois é. O velho idiota tentou encarar o jacaré do lago ali.
+db:c23:e32:M	OPCAO	Por quê?
+db:c23:e33:D	FALA:Monty	Sei lá. Vai ver ele cansou de matar criança e quis algo que brigasse mais.
+db:c23:e34:M	OPCAO	Posso comprar algo?
+db:c23:e35:D	FALA:Monty	Quem dera. Meus braços não funcionam mais.
+db:c23:e38:M	OPCAO	Boa sorte com isso.
+db:c23:e39:M	OPCAO	Quer fazer uma peça?
+db:c23:e40:D	FALA:Monty	Duas perguntas: paga alguma coisa, e eu tenho que usar os braços?
+db:c23:e41:M	OPCAO	Sim e sim.
+db:c23:e42:M	OPCAO	Sim e não.
+db:c23:e43:M	OPCAO	Não e sim.
+db:c23:e44:M	OPCAO	Não e não.
+db:c23:e45:D	FALA:Monty	Bom, eu não consigo usar os braços, então... <kgwait>a resposta é não.
+db:c23:e46:M	OPCAO	Droga.
+db:c23:e47:D	FALA:Monty	Ah, que conveniente.<kgwait> Quanto paga?
+db:c23:e48:M	OPCAO	Muito.
+db:c23:e49:D	FALA:Monty	Então, sabendo o que você sabe de mim, por que você ainda pergunta?
+db:c23:e50:M	OPCAO	Bem lembrado.
+db:c23:e51:D	FALA:Monty	Sem grana, sem cena. Some, garoto.
+db:c23:e52:M	OPCAO	(Sumir daqui.)
+db:c23:e53:D	FALA:Monty	Quanto?
+db:c23:e54:M	OPCAO	Hmmmm...
+db:c23:e55:D	FALA:Monty	Eu sabia. Você tá mentindo.<kgwait> Não tem como uma peça do jardim de infância tem verba pra pagar ator. Some daqui.
+db:c23:e56:M	OPCAO	Vou ficar de olho.
+db:c23:e57:M	OPCAO	Isso é uma bateria de gosma?
+db:c23:e58:D	FALA:Monty	Ãh... é. É, sim.<kgwait> É, SIM! Onde você-?<kgwait> Não importa! Mete ela naquele treco com cara de carregador nas minhas costas.
+db:c23:e59:M	OPCAO	(Tapa-tapa.)
+db:c23:e60:D	FALA:Monty	Uau! Tô sentindo a energia! Vai, braços! Vai! Mexam!
+db:c23:e63:D	FALA:Monty	Não acredito!<kgwait> Funcionam! Não sinto uma alegria assim desde que fechei aquele negócio em Bangcoc! Muito obrigado!
+db:c23:e64:M	OPCAO	De nada.
+db:c23:e65:D	FALA:Monty	Eu não costumo dar nada de graça, mas acho que isso pede um favor especial. Pode ficar com uma dessas belezinhas.
+db:c23:e66:M	OPCAO	Um comprimido?
+db:c23:e67:D	FALA:Monty	É, do bom. Você sabe que a Applegate é doida por isso.
+db:c23:e68:M	OPCAO	Ah, valeu. 
+db:c23:e69:D	FALA:Monty	Foi um prazer fazer negócio com você.
+db:c23:e70:M	OPCAO	Sempre é, Monty.
+db:c23:e75:D	FALA:Monty	Ora, ora, ora. O que temos aqui?<kgwait> Parece que alguém teve um negócio que deu errado.<kgwait> Que pena.
+db:c23:e76:D	FALA:Felix	Você vai-<kgwait> Você vai se arrepender de ter mexido com os Huxley! Nós não perdoamos!<kgwait> Nós não esquecemos-
+db:c23:e78:D	FALA:Felix	Por favor-<kgwait> Por favor, não atenda. O papai vai ficar tão-
+db:c23:e79:D	FALA:Monty	O quê?<kgwait> O papai vai ficar bravo porque você deixou explodirem o helicóptero dele?<kgwait> Que pena. Vou pôr essa belezinha no viva-voz.
+db:c23:e80:D	FALA:Huxley	<wiggle><voffset=-0.25em><size=80>FELIX NORSTUBBLE WEALTHINGTON HUXLEY III!!</size></voffset></wiggle>
+db:c23:e81:D	FALA:Felix	Papai...<kgwait> Eu posso expli-
+db:c23:e82:D	FALA:Huxley	Um helicóptero da Applesoft foi derrubado! O QUE ACONTECEU!?!?
+db:c23:e83:D	FALA:Monty	E aí, Seu Almofadinha!<kgwait> Fui eu que derrubei seu helicóptero idiota.<kgwait> Esse seu herdeiro pirralho mimado tentou me passar a perna.
+db:c23:e84:D	FALA:Huxley	E você seria...?
+db:c23:e85:D	FALA:Monty	Monty.<kgwait> Seu filho ia me fazer entrar na-
+db:c23:e86:D	FALA:Huxley	Eu sei quem você é.<kgwait> Sinto muito por tudo isso. Por favor, aceite minhas humildes desculpas.
+db:c23:e87:D	FALA:Monty	É isso que eu gosto de ouvir.<kgwait> Manda uma limusine que a gente conversa.
+db:c23:e88:D	FALA:Huxley	Já está a caminho. Estou ansioso para enfim conhecê-lo.<kgwait> O assistente do Felix ainda está aí?
+db:c23:e89:M	OPCAO	Oi, Sr. Felix.
+db:c23:e90:D	FALA:Huxley	Por favor, passe o telefone para ele, Monty. A limusine vai buscá-lo num instante.
+db:c23:e91:D	FALA:Monty	Pra mim tá ótimo.<kgwait> Foi um prazer fazer negócio com você.
+db:c23:e92:M	OPCAO	Sempre é, Monty.
+db:c23:e93:D	FALA:Huxley	Ele já foi?
+db:c23:e94:M	OPCAO	Já.
+db:c23:e95:D	FALA:Huxley	Ótimo.<kgwait> Havia algo muito importante naquele helicóptero. Eu jamais teria dado a você se soubesse que o Monty estava aí.
+db:c23:e96:M	OPCAO	Como conhece o Monty?
+db:c23:e97:M	OPCAO	O que é?
+db:c23:e98:D	FALA:Huxley	Ele sabotou um negócio que eu estava fechando em Bangcoc.
+db:c23:e99:M	OPCAO	Nossa.
+db:c23:e100:D	FALA:Huxley	Essa escola é um foco de gosma verde. A Applesoft fez um antídoto que reverte por completo o processo de mutação da gosma. Eu ia dar um pouco a você por ajudar o Felix, já que provavelmente vai precisar.
+db:c23:e101:M	OPCAO	Por que o Monty não pode ter?
+db:c23:e102:D	FALA:Huxley	Porque aquele diabinho provavelmente ia transformar em droga, como fez da última vez que pôs as mãos num dos químicos exclusivos da Applesoft!
+db:c23:e103:M	OPCAO	Justo.
+db:c23:e104:D	FALA:Huxley	Felix!<kgwait> Dá para fazer algo certo pelo menos uma vez e trazer aquele químico de volta?
+db:c23:e105:D	FALA:Felix	Papai-<kgwait> Eu-<kgwait> Receio que minhas pernas não estejam funcionando...<kgwait> Também é possível que eu esteja pegando fogo agora.
+db:c23:e106:D	FALA:Huxley	*Bah!*<kgwait> Ainda bem que eu tenho dois filhos. E você, "assistente"? Consegue recuperar o químico?
+db:c23:e107:M	OPCAO	Deixa comigo.
+db:c23:e108:D	FALA:Felix	E-<kgwait> e eu, papai? Tenho quase certeza de que estou queimando e acho que não vou-
+db:c23:e109:D	FALA:Huxley	No que me diz respeito, você é um órfão manco e logo, logo bem passado.
+db:c23:e110:D	FALA:Felix	Mas- mas-<kgwait> Papai, por favor! Por favor, não me abandone! Não pode me tratar como o Teddy!
+db:c23:e111:D	FALA:Huxley	Na verdade, é o Teddy que eu vou passar a tratar como tratava você.<kgwait> Ele é claramente superior. Ele te venceu de forma justa.
+db:c23:e112:D	FALA:Felix	Nãããão. Não não não não. Por favor... <kgwait>não.
+db:c23:e113:D	FALA:Huxley	Agora, assistente, mandei uma limusine separada para você.<kgwait> Por favor, não deixe o Driverton esperando. Vou precisar dele para me levar ao meu encontro mais tarde.
+db:c23:e114:M	OPCAO	Avante, meu caro.
+db:c23:e115:D	FALA:Huxley	Sim. Fiquei impressionado e... <kgwait>bem puto, para ser sincero.
+db:c23:e116:M	OPCAO	O que tinha no helicóptero?
+db:c23:e117:D	FALA:Monty	É-<kgwait> é pra-<kgwait> pra você.
+db:c23:e118:M	OPCAO	Alô?
+db:c23:e119:D	FALA:Huxley	Alô?<kgwait> Assistente do Felix?<kgwait> É o Huxley.
+db:c23:e120:M	OPCAO	Oi, Sr. Felix.
+db:c23:e121:D	FALA:Huxley	Imagino, pelo fato de você estar atendendo esta ligação, que o Felix entrou no helicóptero.
+db:c23:e122:M	OPCAO	Entrou.
+db:c23:e123:D	FALA:Huxley	Excelente!<kgwait> Talvez ele ainda tenha algum potencial. Fico feliz que tenha conseguido resolver tudo.
+db:c23:e124:M	OPCAO	É. Ele é muito esperto.
+db:c23:e125:D	FALA:Huxley	Quanto à sua recompensa, o Felix recebeu ordens de entregá-la a este mensageiro com o telefone.
+db:c23:e126:M	OPCAO	O que é?
+db:c23:e127:D	FALA:Huxley	Essa escola é um foco de gosma verde. A Applesoft fez um antídoto que reverte por completo o processo de mutação da gosma. Estou dando um pouco a você por ajudar o Felix, já que provavelmente vai precisar.
+db:c23:e128:M	OPCAO	Isso ajuda.
+db:c23:e129:D	FALA:Huxley	Sim, tenho certeza de que vai achar muitos usos para ele.<kgwait> Agora, com licença, tenho um encontro hoje à noite.
+db:c23:e130:M	OPCAO	Ah. Tá. Boa sorte com isso.
+db:c23:e131:D	FALA:Huxley	Tenha um bom dia, assistente.
+db:c23:e132:M	OPCAO	Bom dia.
+db:c23:e133:M	OPCAO	De onde você veio?
+db:c23:e134:D	FALA:Monty	Ele-<kgwait> me empurrou do helicóptero. Aquele traíra sem-vergonha-
+db:c23:e135:M	OPCAO	(Atender o telefone.)
+db:c23:e136:D	FALA:Monty	Hmmm...<kgwait> Acho que o pepino do Ted pode ser uma oportunidade lucrativa.
+db:c23:e137:M	OPCAO	É?
+db:c23:e138:M	OPCAO	Que ótimo.
+db:c23:e139:D	FALA:Monty	É. Por enquanto, só faz o que ele mandar. Eu entro em contato.
+db:c69:e6:D	FALA:Monty	Ai... <kgwait>Isso doeu muito. Como-*ungh*<kgwait> como eu tô?
+db:c69:e7:M	OPCAO	Você tá ótimo.
+db:c69:e8:M	OPCAO	Meio acabado.
+db:c69:e9:M	OPCAO	Ainda de vestido.
+db:c69:e10:D	FALA:Monty	Ah, que bom. Valeu. Acho que tô me acostumando com o esfregão.
+db:c69:e11:D	FALA:Monty	Típico. Pelo menos dessa vez eu fiquei com os óculos.
+db:c69:e12:D	FALA:Monty	Dã, claro. Eu não esperava que uma surra de esfregão fosse arrumar meu guarda-roupa. Eu falei do sangue. Tá feio?
+db:c69:e13:M	OPCAO	Que bom, Monty.
+db:c69:e14:M	OPCAO	Pelo menos isso.
+db:c69:e15:D	FALA:Monty	Você vai mesmo pegar meu almoço depois que eu apanhei de esfregão?
+db:c69:e16:M	OPCAO	Vou.
+db:c69:e17:M	OPCAO	Não.
+db:c69:e18:D	FALA:Monty	*Argh*... <kgwait>Babaca.
+db:c69:e19:M	OPCAO	(Sair de perto.)
+db:c69:e20:D	FALA:Monty	Só me deixa aqui deitado, seu babaca ladrão de hambúrguer.
+db:c69:e21:M	OPCAO	(Deixar ele deitado.)
+db:c69:e22:M	OPCAO	Posso pegar seu hambúrguer?
+db:c69:e23:D	FALA:Monty	E aí, garoto. O que você quer?
+db:c69:e25:M	OPCAO	Nada.
+db:c69:e26:D	FALA:Monty	Até que enfim. Cadê meu telefone?
+db:c69:e27:M	OPCAO	Aqui está.
+db:c69:e28:M	OPCAO	Ainda tô vendo isso.
+db:c69:e29:D	FALA:Monty	Foi um prazer fazer negócio com você.
+db:c69:e30:M	OPCAO	Tá, tá.
+db:c69:e31:D	FALA:Monty	Isso vai valer a pena pra todo mundo. O Stevie vai ficar empolgadíssimo.
+db:c69:e32:M	OPCAO	O Stevie?
+db:c69:e33:M	OPCAO	Que bom pra ele.
+db:c69:e34:D	FALA:Monty	É, a gente tá num grupo de apoio juntos. Ele tá pegando mais leve comigo desde que a gente montou o grupo.
+db:c69:e35:D	FALA:Monty	Valeu por cumprir a sua parte do acordo. Vou ficar muito rico.
+db:c69:e36:M	OPCAO	Que bom pra você.
+db:c69:e37:D	FALA:Monty	Ai, caramba. Cadê ele?
+db:c69:e38:M	OPCAO	Quem?
+db:c69:e39:M	OPCAO	(Sair de perto.)
+db:c69:e40:D	FALA:Monty	O Stevie.<kgwait> Era pra ele estar aqui. A gente tem reunião do grupo daqui a pouco.
+db:c69:e41:M	OPCAO	Ele tá no corredor.
+db:c69:e42:D	FALA:Monty	Quê?!<kgwait> Era pra ele estar vigiando a porta da biblioteca! Eu passei direto por ele?!
+db:c69:e43:M	OPCAO	Acho que sim.
+db:c69:e44:D	FALA:Monty	Ah, droga.<kgwait> Por que ele não levanta logo?
+db:c69:e45:M	OPCAO	Preciso de um dólar.
+db:c69:e46:D	FALA:Monty	Foi mal, garoto. A loja tá fechada, a não ser que seja algo MUITO importante. Agora, cadê ele?
+db:c69:e47:M	OPCAO	Porque eu tô com a muleta dele.
+db:c69:e48:M	OPCAO	Sei lá.
+db:c69:e49:D	FALA:Monty	Cara!<kgwait> Você não pode pegar o aparelho de locomoção dos outros!<kgwait> Isso é muito errado!
+db:c69:e50:M	OPCAO	Acho que é.
+db:c69:e51:D	FALA:Monty	Então devolve!
+db:c69:e52:M	OPCAO	Tá bom. Toma.
+db:c69:e53:M	OPCAO	Eu vendo pra você.
+db:c69:e54:M	OPCAO	Nem pensar.
+db:c69:e55:D	FALA:Monty	Ah!<kgwait> Uau. Foi o negócio mais fácil que eu já fechei.<kgwait> Você é bem burro.
+db:c69:e56:M	OPCAO	Ai.
+db:c69:e57:D	FALA:Monty	Agora some.<kgwait> Tenho trabalho pra fazer.
+db:c69:e58:M	OPCAO	(Sumir.)
+db:c69:e59:D	FALA:Monty	Grrrr... <kgwait>Acho que eu devia ter previsto essa.<kgwait> Tá bom. Só tenho um dólar que eu guardo atrás da orelha.
+db:c69:e60:M	OPCAO	Legal, valeu!
+db:c69:e61:M	OPCAO	Dá pra fazer melhor.
+db:c69:e62:D	FALA:Monty	Foi um prazer fazer negócio com você.
+db:c69:e63:M	OPCAO	Sempre é, Monty.
+db:c69:e64:D	FALA:Monty	É, dá, mas você não vai mexer nos meus bolsos por nada. É o que eu tenho atrás da orelha ou você fica sem nada.
+db:c69:e65:M	OPCAO	Fico com o dinheiro da orelha.
+db:c69:e66:M	OPCAO	Nada feito.
+db:c69:e67:D	FALA:Monty	Babaca.<kgwait> Vem falar comigo quando perceber que você nem precisa disso.
+db:c69:e68:M	OPCAO	Pode deixar.
+db:c69:e69:D	FALA:Monty	Tenho certeza de que ele vai ficar bem.<kgwait> Com a muleta, ele deve conseguir levantar.
+db:c69:e70:M	OPCAO	É. Ele vai ficar bem.
+db:c69:e71:M	OPCAO	Tô com a muleta dele.
+db:c69:e72:D	FALA:Monty	Vou tentar ver como o Stevie tá depois que o sinal tocar.<kgwait> Ele já devia estar aqui.
+db:c69:e73:M	OPCAO	Ele deve estar bem.
+db:c69:e74:D	FALA:Monty	Pronto pra me dar aquela muleta?<kgwait> O Stevie precisa dela e você não.
+db:c69:e75:D	FALA:Monty	Foi um prazer fazer negócio com você.
+db:c69:e76:M	OPCAO	Sempre é, Monty.
+db:c69:e77:D	FALA:Monty	Some daqui, seu amador.<kgwait> Tenho coisa pra fazer.
+db:c69:e78:M	OPCAO	Você não me pagou pela muleta.
+db:c69:e79:D	FALA:Monty	*Suspiro*<kgwait> Garoto...<kgwait> No meu mundo, isso é o que a gente chama de "momento de aprendizado". 
+db:c69:e80:M	OPCAO	(Sumir.)
+db:c69:e81:M	OPCAO	Então não vai me dar nada?
+db:c69:e82:D	FALA:Monty	Não. Agora some.
+db:c69:e83:D	FALA:Monty	Cara... <kgwait>Eu tava muito a fim da terapia em grupo hoje-<kgwait> Acabei de perceber que não vai ter Sala de Estudos porque tá faltando um professor.

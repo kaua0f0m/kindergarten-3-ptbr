@@ -1,0 +1,200 @@
+db:c2:e1:D	FALA:Cindy	Não acredito. Que completa idiota.
+db:c2:e2:M	OPCAO	Por que você tá tão irritada?
+db:c2:e3:M	OPCAO	Não. Não vou me meter.
+db:c2:e4:D	FALA:Cindy	Argh. É aquela menina ali! Ela tá plantando legumes! Eca! Não é vegano!
+db:c2:e5:M	OPCAO	Ela quer ser sua amiga.
+db:c2:e6:M	OPCAO	Ainda não sabe o que isso significa, né?
+db:c2:e7:D	FALA:Cindy	Cala a boca. Vai embora, se você ama tanto legumes.
+db:c2:e8:M	OPCAO	Acho que vou.
+db:c2:e9:D	FALA:Cindy	Hahaha! Quê?! Até parece! Eu sendo amiga da Verônica Verdura ali!
+db:c2:e10:M	OPCAO	O nome dela é Emmy.
+db:c2:e11:D	FALA:Cindy	É? Pois ela vai ter muito trabalho daqui a pouco!
+db:c2:e12:M	OPCAO	Vai?
+db:c2:e14:D	FALA:Cindy	Oi, Hortência da Horta!<kgwait> Ouvi dizer que você queria uma ajudinha aqui!
+db:c2:e16:D	FALA:Emmy	Ah! Na verdade meu nome é Emmy, mas sim, eu bem que podia-
+db:c2:e18:D	FALA:Cindy	Ótimo! Deixa eu me livrar desses legumes horríveis pra você, aí a gente abre espaço pra umas flores!
+db:c2:e20:D	FALA:Emmy	Espera, não! Não é isso que eu quero que você-
+db:c2:e22:D	FALA:Emmy	<size=100>MINHAS CENOURAS!!</size>
+db:c2:e24:D	FALA:Emmy	<size=100>MEUS REPOLHOS!!</size>
+db:c2:e26:D	FALA:Emmy	<size=100>MINHA RAZÃO DE VIVER!!</size>
+db:c2:e28:D	FALA:Emmy	Você estragou tudo, sua dioneiazinha! Nunca vou te perdoar!
+db:c2:e30:D	FALA:Cindy	Tá, tá. Fala baixo. Então, como a gente faz flor crescer aqui?
+db:c2:e32:D	FALA:Emmy	<size=100>BUÁÁÁÁÁÁÁÁ!!</size>
+db:c2:e34:D	FALA:Cindy	Espera!<kgwait=0.5> Volta!<kgwait=0.5> Preciso que você me diga como fazer flores!
+db:c2:e36:D	FALA:Cindy	Ah, esquece. Que perda de tempo.
+db:c2:e40:D	FALA:Cindy	Não acredito que sujei meu sapato de lama só pra Bruna Brócolis me dar o cano.
+db:c2:e41:M	OPCAO	É. Inacreditável.
+db:c2:e42:M	OPCAO	Precisava cuspir?
+db:c2:e43:D	FALA:Cindy	Hmmm... <kgwait=0.5>planta precisa de água, não precisa?
+db:c2:e44:M	OPCAO	Acho que precisa.
+db:c2:e45:D	FALA:Cindy	Ai, minha nossa! Meu coração vai parar!
+db:c2:e46:M	OPCAO	Quem dera...
+db:c2:e47:D	FALA:Cindy	Vai catar coquinho. Enfim... <kgwait=0.5>você viu aquilo? Aquele menino acabou de jogar uma pedra naquela menina besta dos legumes.
+db:c2:e48:M	OPCAO	Acho que foi sem querer.
+db:c2:e49:D	FALA:Cindy	Não foi. Confia em mim. Já joguei muita pedra em menina no meu tempo.
+db:c2:e50:M	OPCAO	Que encanto.
+db:c2:e51:D	FALA:Cindy	Você tem que me apresentar. Eu adoro um menino malvado.
+db:c2:e52:M	OPCAO	Talvez.
+db:c2:e53:M	OPCAO	Quer estar numa peça?
+db:c2:e54:D	FALA:Cindy	Uma peça? Por que raios eu ia querer isso?
+db:c2:e55:M	OPCAO	Você vai ficar famosa.
+db:c2:e56:M	OPCAO	Vão te jogar flores.
+db:c2:e57:M	OPCAO	Todos os meninos vão prestar atenção em você.
+db:c2:e59:D	FALA:Cindy	Acho que dá pra adiantar minha carreira de celebridade. Eu só ia estrelar meu primeiro grande filme aos seis anos, mas isso pode ser um bom trampolim.
+db:c2:e61:D	FALA:Cindy	Você sabe que eu amo minhas flores. Tá bom.<kgwait> Vou participar da sua peça idiota. 
+db:c2:e62:D	FALA:Cindy	Não que eu tenha problema com isso agora, mas um empurrãozinho na popularidade não faria mal. Tá bom. Vou participar da sua peça idiota.
+db:c2:e63:M	OPCAO	Vai lá, quebra a perna.
+db:c2:e64:D	FALA:Cindy	Haha. Só se eu não quebrar a sua antes.
+db:c2:e65:M	OPCAO	Vai ser bom pra sua carreira.
+db:c2:e66:D	FALA:Cindy	Tá bom. Vou participar da sua peça idiota.
+db:c2:e67:M	OPCAO	(Ir embora com as pernas inteiras.)
+db:c2:e68:D	FALA:Cindy	Não acredito que já vou ser famosa. É bom essa peça não ser um lixo.
+db:c2:e69:M	OPCAO	Tomara.
+db:c2:e70:D	FALA:Cindy	Ei!<kgwait> Qual é?!
+db:c2:e72:D	FALA:Cindy	Eu simplesmente não te entendo, Estela da Estufa.
+db:c2:e73:D	FALA:Emmy	Não. Acho que não entende mesmo.
+db:c2:e74:D	FALA:Cindy	Eu cuspi, pisoteei e roubei tudo que você amava hoje!<kgwait> Como você ainda tá tentando consertar? Aceita logo que eu sou mais bonita que você!
+db:c2:e75:D	FALA:Emmy	Bom, essa é a coisa das plantas que acho que você não entende..
+db:c2:e76:D	FALA:Emmy	A não ser que você arranque a raiz...
+db:c2:e77:D	FALA:Emmy	<size=100>ELAS COSTUMAM CRESCER DE NOVO!!</size>
+db:c2:e80:D	FALA:Cindy	*Hngh*<kgwait> Tudo isso...<kgwait> e você continua só uma jardineira feia.
+db:c2:e82:D	FALA:Cindy	Só...<kgwait> só..<kgwait> uma-
+db:c2:e83:D	FALA:Emmy	Acho que já ouvimos o bastante de você, Adriana do Adubo.
+db:c2:e85:M	OPCAO	Quer ser a Chapeuzinho Vermelho?
+db:c2:e86:D	FALA:Cindy	Nossa. Isso é meio pesado.
+db:c2:e87:M	OPCAO	É?
+db:c2:e88:D	FALA:Cindy	É. Minha avó foi comida por lobos de verdade. Foi bem pesado...
+db:c2:e89:M	OPCAO	Ah, sinto muit-
+db:c2:e90:D	FALA:Cindy	O jeito que ela me cortou do testamento!<kgwait> Ainda tô brava que aquela velha megera gananciosa me deixou sem nada!
+db:c2:e91:M	OPCAO	Então isso é um 'não'?
+db:c2:e92:D	FALA:Cindy	A não ser que você conheça um advogado de herança muito bom, é. É um 'não.'
+db:c2:e93:M	OPCAO	Tá bom, então.
+db:c2:e94:D	FALA:Cindy	Qual é!<kgwait> Minha mãe sempre atrasa pra me buscar mesmo! Manda seu motorista chique me deixar em casa!
+db:c2:e95:D	FALA:Felix	De jeito nenhum!<kgwait> O Driverton tem ordens estritas de me levar diretamente a este estabelecimento horrendo e de volta, e nada mais. Agora afaste-se de mim.
+db:c2:e96:D	FALA:Cindy	Estraga-prazeres!
+db:c2:e97:D	FALA:Felix	Ele está chocantemente atrasado.<kgwait> Acha que a escola de fato informou nossos responsáveis da saída antecipada?
+db:c2:e98:D	FALA:Cindy	Eu aprendi a esperar menos que o mínimo dessas escolas, então vou dizer 'não.'
+db:c2:e99:D	FALA:Felix	*Argh*<kgwait> Não há muito a fazer além de esperar, suponho.
+db:c2:e101:D	FALA:Cindy	Uau!<kgwait> Isso foi demais!
+db:c2:e102:M	OPCAO	O quê?
+db:c2:e103:M	OPCAO	Não tô interessado.
+db:c2:e104:D	FALA:Cindy	Aquela menina levando uma pedrada na cara!<kgwait> Talvez essa escola nova não seja tão ruim quanto a última.
+db:c2:e105:M	OPCAO	É... talvez.
+db:c71:e2:D	FALA:Alice	Hmmm...<kgwait> o que você tá fazendo?
+db:c71:e4:D	FALA:Cindy	Ainda esperando minhas lindas flores! O que uma garota precisa fazer pra ser tratada como a celebridade que é por aqui?
+db:c71:e5:M	OPCAO	Tô pegando. Relaxa.
+db:c71:e6:D	FALA:Cindy	Eu e minha filha estamos nos mudando!<kgwait> Essa casa é tão fofa!
+db:c71:e7:D	FALA:Alice	É, eu sei!<kgwait> Por isso que eu e meu filho já moramos aqui!
+db:c71:e8:D	FALA:Cindy	Haha. Muito engraçado.<kgwait> Você e esse seu trollzinho de filho devem morar na caçamba atrás da escola.
+db:c71:e9:D	FALA:Alice	Bom, pelo menos meu filho sabe quem é o pai dele!
+db:c71:e10:D	FALA:Cindy	A gente sabe sim quem é o pai!<kgwait> É ele bem aqui!
+db:c71:e11:M	OPCAO	Peguei.
+db:c71:e12:D	FALA:Cindy	Perfeito. Só deixa no meu camarim.
+db:c71:e13:M	OPCAO	Eu?
+db:c71:e14:M	OPCAO	Querida, cheguei!
+db:c71:e15:D	FALA:Cindy	Sim, você!
+db:c71:e16:D	FALA:Cindy	Ai, amor!<kgwait> Te soltaram da cadeia mais cedo!<kgwait> Eu sabia que você ia se comportar.
+db:c71:e18:M	OPCAO	Não, não sou. Tchau!
+db:c71:e20:D	FALA:Alice	Esse é o seu homem?<kgwait> Era de se esperar.<kgwait> Ele é a cara da sua filha imprestável.
+db:c71:e21:D	FALA:Cindy	Amor, me faz um favor.<kgwait> Vai lá e acha pra mim uma coisa grande, pesada e de metal. 
+db:c71:e22:M	OPCAO	Por quê?
+db:c71:e23:M	OPCAO	A Emmy tem um regador.
+db:c71:e24:M	OPCAO	Onde eu acharia isso?
+db:c71:e25:D	FALA:Cindy	E você não pegou pra mim por quê?
+db:c71:e26:M	OPCAO	Ela parece forte.
+db:c71:e27:D	FALA:Cindy	Argh. Homem não serve pra nada. Pelo jeito, se você precisa de um objeto pesado pra espancar alguém, tem que pegar sozinha.<kgwait> Já volto.
+db:c71:e28:M	OPCAO	Pelo jeito.
+db:c71:e29:D	FALA:Cindy	Porque eu vou bater na cabeça dessa sirigaita com isso.
+db:c71:e30:D	FALA:Cindy	Com certeza alguém por aqui tem alguma coisa. Credo, eu tenho que fazer tudo por você?
+db:c71:e31:M	OPCAO	Vou ver o que eu acho.
+db:c71:e32:M	OPCAO	Ela já tá triste.
+db:c71:e33:D	FALA:Cindy	Argh.<kgwait> Vai chorar um rio, é?<kgwait> Na verdade, ela vai chorar um oceano inteiro quando eu pegar aquele regador.<kgwait> Já volto.
+db:c71:e34:M	OPCAO	Ah.
+db:c71:e51:D	FALA:Cindy	Vamos, amor! Cadê meu objeto de espancar?
+db:c71:e54:D	FALA:Cindy	Eca, que nojo!<kgwait> Ela deixou o-<kgwait> isso é sangue? Gosma? Tanto faz. Ela deixou uma meleca disso na minha casa!
+db:c71:e55:M	OPCAO	Nojento.
+db:c71:e56:D	FALA:Cindy	Toma. Você se livra disso. Não posso deixar isso desvalorizar os imóveis da vizinhança.
+db:c71:e57:M	OPCAO	Deus me livre.
+db:c71:e58:M	OPCAO	Hã... claro.
+db:c71:e59:D	FALA:Nugget	Saudações, menina do mal. Nugget tem o prazer de-
+db:c71:e60:D	FALA:Cindy	Cala a boca, esquisito. Tenho assuntos a tratar com a Bia do Buquê Azul.
+db:c71:e61:D	FALA:Nugget	Muito bem. Nugget vai ficar no canto, como Nugget faz.
+db:c71:e64:D	FALA:Cindy	Então, o que é isso que eu vejo nas suas mãos?<kgwait> Você tinha flores esse tempo todo e me deixou com esses seus legumes idiotas?!<kgwait> Que feio, Estefânia Espinafre. Que feio.
+db:c71:e65:D	FALA:Emmy	Estas são minhas!<kgwait> Eu teria pegado algumas pra você se você tivesse pedido com educação-
+db:c71:e66:D	FALA:Cindy	Legal!<kgwait> Então eu vou só levar estas aqui.
+db:c71:e67:D	FALA:Emmy	Quê?!<kgwait> Não!<kgwait> Você já estragou meu jardim!<kgwait> Não pode levar estas também! Elas me fazem feliz!
+db:c71:e68:D	FALA:Cindy	Que bom pra você!<kgwait> O problema é que a minha felicidade é MUUUUUITO mais importante que a sua. Agora, com licença. Vou brincar de casinha.
+db:c71:e69:D	FALA:Emmy	Mas-<kgwait> mas-<kgwait> mas-
+db:c71:e70:D	FALA:Cindy	<size=100>TCHAU!</size>
+db:c71:e72:M	OPCAO	Isto serve?
+db:c71:e73:D	FALA:Cindy	Ah, é perfeito!
+db:c71:e75:D	FALA:Cindy	Agora sim...
+db:c71:e76:D	FALA:Cindy	Que bom que eu posso fazer minha parte pra limpar a vizinhança.
+db:c71:e77:M	OPCAO	Você é um doce.
+db:c71:e78:D	FALA:Cindy	Tá bom, beleza!<kgwait> Se ninguém quer ser meu marido, ninguém brinca de casinha!
+db:c71:e79:D	FALA:Alice	Ah, é? E como você vai impedir-
+db:c71:e80:D	FALA:Cindy	<size=100>DROOOOOOOOOOOOOOOOOGAS!!</size>
+db:c71:e82:D	FALA:Cindy	Ei, você!<kgwait> Até que enfim chegou!
+db:c71:e83:M	OPCAO	O quê?
+db:c71:e84:D	FALA:Cindy	Eu tava contando pros meus vizinhos nojentos que meu marido ia chegar a qualquer minuto!
+db:c71:e85:D	FALA:Alice	Se isso te impede de estragar minha brincadeira, acho que ele pode ser seu marido.
+db:c71:e87:D	FALA:Cindy	É, foi o que eu pensei!
+db:c71:e88:D	FALA:Austin	E aí, Alice, o que fazemos primeiro?
+db:c71:e89:D	FALA:Alice	Primeiro a gente tem que buscar nosso filho na escola!
+db:c71:e90:D	FALA:Austin	Tá bom!<kgwait> Eu busco ele!
+db:c71:e91:D	FALA:Alice	Valeu, amor! Você é o melhor.
+db:c71:e93:D	FALA:Cindy	Acho que você também devia ir buscar o nosso pacotinho de alegria.
+db:c71:e94:M	OPCAO	Por que você não vai?
+db:c71:e95:D	FALA:Cindy	Ah, amor, eu iria, mas você sabe que eu não posso sair enquanto tiver essa tornozeleira.
+db:c71:e96:M	OPCAO	Ah. Hã. Certo.
+db:c71:e97:M	OPCAO	Você não tem tornozeleira.
+db:c71:e98:D	FALA:Cindy	A gente tá brincando de faz de conta! Credo! Minha mãe não quis me emprestar a dela! Agora vai buscar a criança antes que a escola chame o conselho tutelar de novo!
+db:c71:e99:D	FALA:Cindy	E aí?<kgwait> Cadê a criança?
+db:c71:e100:M	OPCAO	Ainda tô vendo isso.
+db:c71:e101:M	OPCAO	Bem aqui.
+db:c71:e102:D	FALA:Cindy	Bom trabalho! Se bem que eu não ia me importar com mais um tempinho 'só pra mim.'
+db:c71:e103:M	OPCAO	Que pena.
+db:c71:e104:D	FALA:Cindy	Tá. Estraga-prazeres.
+db:c71:e105:M	OPCAO	Aham.
+db:c71:e106:D	FALA:Cindy	Bem feito pra ela. Se eu não brinco de casinha, ninguém brinca de casinha.
+db:c71:e107:M	OPCAO	Você é um farol da justiça.
+db:c71:e108:D	FALA:Cindy	Você achou alguém que possa ajudar nossa filha burra a aprender matemática?
+db:c71:e109:M	OPCAO	Ainda tô vendo isso.
+db:c71:e110:M	OPCAO	Vamos usar isto.
+db:c71:e111:D	FALA:Cindy	Hmmm... <kgwait>o que é isso?
+db:c71:e112:M	OPCAO	Uma calculadora?
+db:c71:e113:D	FALA:Cindy	Aham.<kgwait> E o que ela faz?
+db:c71:e114:M	OPCAO	Matemática.
+db:c71:e115:D	FALA:Cindy	Me convenceu. Vamos acabar logo com essa coisa idiota.
+db:c71:e116:M	OPCAO	Sim. Vamos.
+db:c71:e117:D	FALA:Cindy	Primeira pergunta. Quanto é 3 + 4?
+db:c71:e118:M	OPCAO	7.
+db:c71:e119:M	OPCAO	6.
+db:c71:e120:M	OPCAO	5.
+db:c71:e121:M	OPCAO	9.
+db:c71:e122:M	OPCAO	8.
+db:c71:e123:M	OPCAO	10.
+db:c71:e124:D	FALA:Cindy	Tá. Beleza. Próxima pergunta.<kgwait> Quanto é 1 + 3?
+db:c71:e125:M	OPCAO	4.
+db:c71:e126:M	OPCAO	7.
+db:c71:e127:M	OPCAO	5.
+db:c71:e128:M	OPCAO	9.
+db:c71:e129:M	OPCAO	8.
+db:c71:e130:M	OPCAO	6.
+db:c71:e131:D	FALA:Cindy	Entendi. Última. Quanto é 7 + 5?
+db:c71:e132:M	OPCAO	12.
+db:c71:e133:M	OPCAO	7.
+db:c71:e134:M	OPCAO	5.
+db:c71:e135:M	OPCAO	9.
+db:c71:e136:M	OPCAO	8.
+db:c71:e137:M	OPCAO	6.
+db:c71:e138:D	FALA:Cindy	É bom você estar certo sobre tudo isso.
+db:c71:e139:M	OPCAO	Sou bom em matemática.
+db:c71:e140:D	FALA:Cindy	Rá!<kgwait> A menina burra desistiu sem nem um-<kgwait> Hã... <kgwait>quem é o seu amigo?
+db:c71:e141:M	OPCAO	Um robô assassino.
+db:c71:e142:D	FALA:Cindy	Bom, a gente brinca de casinha com bonecas, não com robôs. Some daqui.
+db:c71:e143:M	OPCAO	(Sumir daqui.)
+db:c71:e145:D	FALA:Cindy	Ainda com esse robô feio, hein?
+db:c71:e146:M	OPCAO	Aham.
+db:c71:e147:D	FALA:Cindy	Tá. Então por que você tá aqui?<kgwait> Eu não brinco de casinha com robôs idiotas. Some daqui.
+db:c71:e148:D	FALA:Cindy	Vejo que você largou o robô idiota que tava te seguindo, mas você ainda não é bonito o bastante pra ser meu marido.

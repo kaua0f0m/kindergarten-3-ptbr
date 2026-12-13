@@ -1,0 +1,222 @@
+db:c64:e39:D	FALA:Felix	Ah, bem... <kgwait>não sou exatamente o melhor leitor. Meus talentos estão mais em-
+db:c64:e40:D	FALA:Monty	Ted-<kgwait> quer dizer, Felix.<kgwait> Eu sei ler. Só promete me dar o celular quando terminar e eu te ajudo a desbloquear.<kgwait> Fechado?
+db:c64:e41:D	FALA:Felix	Está bem. Se insiste. O que diz o bilhete?
+db:c64:e42:D	FALA:Monty	Vamos ver...<kgwait> Aham.<kgwait> Ah, essa é fácil.<kgwait> A senha é o aniversário do seu pai.
+db:c64:e43:D	FALA:Felix	Ah... <kgwait>isso pode ser um tantinho mais difícil do que eu pensava.
+db:c64:e44:D	FALA:Monty	Você-<kgwait> você não sabe o aniversário dele, sabe?
+db:c64:e45:D	FALA:Felix	Nunca foi tão importante assim! 
+db:c64:e46:D	FALA:Monty	Bom, agora é! Pelo visto dinheiro não compra cérebro! Como a gente vai desbloquear isso agora?
+db:c64:e47:D	FALA:Davey	Vocês viram aquilo?
+db:c64:e48:M	OPCAO	Viram o quê?
+db:c64:e49:D	FALA:Davey	A Ms. Lovelett... <kgwait>ela errou uma rima e saiu daqui chorando.
+db:c64:e50:D	FALA:Felix	E quem se importa com ela?<kgwait> Temos problemas maiores.
+db:c64:e51:D	FALA:Davey	Sei lá. Não via ela errar uma rima desde que o marido foi embora. Alguma coisa naquela caixa deixou ela muito chateada.
+db:c64:e52:D	FALA:Felix	Pode ir embora?<kgwait> Estamos ocupados!
+db:c64:e53:D	FALA:Davey	Tá. Tanto faz, plebeu.
+db:c64:e54:D	FALA:Felix	Como eu ia dizendo-
+db:c64:e55:D	FALA:Monty	Peraí.<kgwait> Aquele garoto esquisito tem razão. Alguma coisa na caixa deixou ela chateada. Ela achou que era pra ela!
+db:c64:e56:D	FALA:Felix	E quem se importa?! 
+db:c64:e57:D	FALA:Monty	Vai ver ela sabe alguma coisa da empresa do seu pai? Ou do seu pai? Tem algo estranho com ela.
+db:c64:e58:D	FALA:Felix	Argh. Está bem.<kgwait> Garoto de recados! Por favor, vá buscar a professora e descubra por que essa caixa a deixou assim.
+db:c64:e59:M	OPCAO	Que divertido.
+db:c64:e60:D	FALA:Felix	E então, o que ela disse?
+db:c64:e61:M	OPCAO	Ainda não falei com ela.
+db:c64:e62:M	OPCAO	Ela tá chorando numa cabine do banheiro.
+db:c64:e63:D	FALA:Felix	E?
+db:c64:e64:M	OPCAO	Ela não quer sair.
+db:c64:e65:D	FALA:Felix	Não me importa! Dê um jeito de tirá-la de lá! Pelo visto ela sabe alguma coisa sobre essa caixa ou o celular ou- ELA SIMPLESMENTE SABE ALGUMA COISA!
+db:c64:e66:M	OPCAO	Tá bom, tá bom.
+db:c64:e67:M	OPCAO	"Socorro! Socorro! Tô em chamas!"
+db:c64:e68:D	FALA:Felix	Do que você está falando? Por que ela diria isso?
+db:c64:e69:M	OPCAO	Porque tava em chamas.
+db:c64:e70:D	FALA:Felix	E não está mais?
+db:c64:e71:M	OPCAO	Pode crer.
+db:c64:e72:D	FALA:Felix	E ela te disse a senha do celular?
+db:c64:e73:M	OPCAO	Ela se trancou na outra sala.
+db:c64:e74:D	FALA:Felix	Então entre na outra sala e pergunte o que ela sabe! Você está mais obtuso que o Teddy!
+db:c64:e75:M	OPCAO	Sinto falta dele.
+db:c64:e76:D	FALA:Felix	Não sente, não. Você gosta de trabalhar para mim. Agora ande.
+db:c64:e77:M	OPCAO	Andar.
+db:c64:e78:D	FALA:Felix	Não quero ouvir nem mais uma palavra sua, a não ser que tenha a ver com este celular.
+db:c64:e79:M	OPCAO	(Não dizer nada.)
+db:c64:e80:D	FALA:Monty	E... <kgwait>quando você for embora, você me leva junto e me apresenta pro seu pai. Tenho uma proposta de negócio pra ele.
+db:c64:e81:D	FALA:Felix	Sim, sim. O que você quiser. Só leia o bilhete!
+db:c64:e83:D	FALA:Felix	Minha nossa!<kgwait> Que engenhoca diabólica é essa em cima de você?
+db:c64:e84:M	OPCAO	Um robô assassino.
+db:c64:e85:D	FALA:Felix	Parece bastante nefasto. Acha que o Dr. Danner teve participação na fabricação?
+db:c64:e86:M	OPCAO	Não sei.
+db:c64:e87:D	FALA:Felix	Bem, parece sujo.<kgwait> Mantenha isso longe de mim.
+db:c64:e88:M	OPCAO	Se você insiste.
+db:c64:e89:D	FALA:Felix	Fico feliz que tenha se livrado daquele autômato imundo, mas não tenho interesse em falar com alguém da sua... posição.
+db:c64:e90:M	OPCAO	Nem eu com você.
+db:c64:e91:M	OPCAO	Consegui.
+db:c64:e92:D	FALA:Felix	Ah, esplêndido.<kgwait> Guarde-a só por um momento.<kgwait> Eu a pego na hora do espetáculo.
+db:c64:e93:M	OPCAO	Tanto faz, Vossa Majestade.
+db:c64:e94:D	FALA:Felix	Só deixe essa coroa bem polida para mim até o espetáculo.<kgwait> Eu a pego quando a cortina abrir.
+db:c92:e2:D	FALA:Felix	Um dia inteiro desperdiçado. Não acredito que ainda estou preso nesta escola miserável.
+db:c92:e3:M	OPCAO	Que barra, Felix.
+db:c92:e4:M	OPCAO	Que barra, Ted.
+db:c92:e5:D	FALA:Felix	Hã?!<kgwait> Quem está aí?
+db:c92:e6:M	OPCAO	Eu de novo.
+db:c92:e7:D	FALA:Felix	Contrarregra?<kgwait> O que você quer?
+db:c92:e8:M	OPCAO	Pronto pra peça?
+db:c92:e9:D	FALA:Felix	*Suspiro*<kgwait> Se não tem jeito... Só me aponte a direção certa.
+db:c92:e10:M	OPCAO	Vai por ali.
+db:c92:e11:D	FALA:Felix	Estou pronto para esta peça insuportável. Não que eu tenha escolha agora. Sinto falta dos meus olhos.
+db:c92:e12:M	OPCAO	Pronto, pronto.
+db:c92:e13:D	FALA:Felix	O que é isso?<kgwait> Olá?<kgwait> Onde estou-
+db:c92:e15:D	FALA:Felix	<kgwait=1>Ei! Pare! O que está acontecendo?! Quem está me agarrando?
+db:c92:e17:D	FALA:Felix	Socorro! Me solte! Nããããããããão!
+db:c92:e18:D	FALA:Felix	<size=100>AAAAAAAAAAAAAAAHHHHHHHHHHH!!!</size>
+db:c92:e20:M	OPCAO	(Sair de fininho.)
+db:c92:e21:M	OPCAO	Preciso de grana.
+db:c92:e23:D	FALA:Felix	Ah, caia fora com essas suas exigências.
+db:c92:e24:M	OPCAO	(Cair fora.)
+db:c92:e25:D	FALA:Felix	Ela é uma idiota insuportável.
+db:c92:e26:M	OPCAO	Preciso de grana.
+db:c92:e27:M	OPCAO	Não tô interessado.
+db:c92:e28:M	OPCAO	Quem?
+db:c92:e29:D	FALA:Felix	Que pena.<kgwait> Acabei de pagar minha ex irritante para me deixar em paz.
+db:c92:e30:M	OPCAO	Você me paga pra eu te deixar em paz?
+db:c92:e31:D	FALA:Felix	Não.
+db:c92:e32:M	OPCAO	E agora?
+db:c92:e33:M	OPCAO	Tá bom.
+db:c92:e34:D	FALA:Felix	Eu disse não.
+db:c92:e35:M	OPCAO	E agora?
+db:c92:e36:D	FALA:Felix	Ainda não.
+db:c92:e37:D	FALA:Felix	De jeito nenhum.
+db:c92:e38:D	FALA:Felix	Não vai acontecer.
+db:c92:e39:D	FALA:Felix	Tudo indica que não.
+db:c92:e40:D	FALA:Felix	Nunca.
+db:c92:e41:D	FALA:Felix	Me deixe em paz. Não vou te dar nada.
+db:c92:e42:M	OPCAO	E agora?
+db:c92:e43:D	FALA:Felix	<size=100>TÁ BOM, TOMA! CREDO!!</size>
+db:c92:e44:M	OPCAO	Ah, valeu.
+db:c92:e45:D	FALA:Felix	Agora me deixe em paz.<kgwait> É SÉRIO.
+db:c92:e46:M	OPCAO	Pode deixar.
+db:c92:e47:D	FALA:Felix	Cynthia? Acho que era esse o nome dela. Não me importa.<kgwait> Tivemos um caso rápido ontem, mas eu cortei relações.
+db:c92:e48:M	OPCAO	Ah. Droga.
+db:c92:e49:M	OPCAO	Que legal. Tchau.
+db:c92:e50:D	FALA:Felix	O trato era: eu te pago e nunca mais te vejo. Suma.
+db:c92:e51:M	OPCAO	(Sumir.)
+db:c104:e1:D	FALA:Felix	Teddy?<kgwait> Teddy, é você?
+db:c104:e2:M	OPCAO	Não. Só eu.
+db:c104:e3:M	OPCAO	É. Sou eu. Ted. Seu irmão.
+db:c104:e5:D	FALA:Felix	O... o contrarregra, certo? Por favor! Eu imploro! Preciso de socorro médico.
+db:c104:e6:D	FALA:Felix	Graças aos céus!<kgwait> Teddy, temos que ir para um hospital depressa!<kgwait> Podemos fazer um transplante de olho!
+db:c104:e7:M	OPCAO	Quer que eu te dê um olho?!
+db:c104:e8:D	FALA:Felix	Bem, não. Na verdade vou precisar dos dois. Você entende, não é? Foi por isso que nosso pai te manteve por perto. Para que, se algo assim acontecesse, eu tivesse um estepe.
+db:c104:e10:D	FALA:Felix	Meus olhos...<kgwait> Minha coroa...<kgwait> Meu reino.
+db:c104:e11:M	OPCAO	(Sair de perto.)
+db:c104:e14:M	OPCAO	Vou ver o que dá pra fazer.
+db:c104:e15:M	OPCAO	Não, obrigado.
+db:c104:e16:M	OPCAO	(Deixar ele se contorcendo no chão.)
+db:c104:e17:M	OPCAO	Na verdade não sou o Ted.
+db:c104:e18:D	FALA:Felix	Contrarregra?!<kgwait> É você?<kgwait> A ajuda está a caminho?
+db:c104:e19:M	OPCAO	Só se você fizer outra peça.
+db:c104:e20:D	FALA:Felix	Ficou maluco?!<kgwait> Veja o que a última fez comigo!
+db:c104:e21:M	OPCAO	Bem pensado.
+db:c104:e22:M	OPCAO	Tá bom então. Boa sorte.
+db:c104:e23:D	FALA:Felix	Agora vá buscar ajuda! A culpa é sua, afinal!
+db:c104:e24:D	FALA:Felix	Espere!<kgwait> Por favor!<kgwait> Não posso morrer assim. O Teddy não pode vencer!
+db:c104:e25:M	OPCAO	Então você topa?
+db:c104:e26:D	FALA:Felix	Sim, se for preciso. Só chame a enfermeira, por favor.
+db:c104:e27:M	OPCAO	Pode deixar.
+db:c104:e28:M	OPCAO	Ainda tô vendo isso.
+db:c104:e29:M	OPCAO	Você ainda vai ter que fazer a peça.
+db:c104:e30:D	FALA:Felix	Jamais!
+db:c260:e2:D	FALA:Felix	Bem, estou me sentindo um pouquinho melhor.<kgwait> Teve sucesso em pegar o sinalizador?
+db:c260:e3:M	OPCAO	Pode apostar.
+db:c260:e4:M	OPCAO	O quê?
+db:c260:e5:D	FALA:Felix	Pelo menos não fui mutilado à toa.<kgwait> Vou guardar isso por enquanto. Vamos para o terraço depois que tocar o próximo sinal.
+db:c260:e6:M	OPCAO	Como a gente chega lá?
+db:c260:e7:D	FALA:Felix	Acredito que meus ferimentos sejam um bom motivo para passar o recreio aqui dentro.<kgwait> Só temos que fugir da biblioteca e ir para o terraço.
+db:c260:e8:M	OPCAO	Certo.
+db:c260:e9:D	FALA:Felix	E você vai garantir que a gente tenha acesso.<kgwait> Faça as manobras que forem necessárias para conseguir as chaves para subir lá antes de o sinal tocar. Agora vou terminar meu almoço. Passar bem.
+db:c260:e10:M	OPCAO	Indubitavelmente.
+db:c260:e11:D	FALA:Felix	O-!<kgwait> O sinalizador! A coisa pela qual eu levei uma surra!<kgwait> Aquele sinalizador!
+db:c260:e12:M	OPCAO	Ah, aquele sinalizador! É. Peguei.
+db:c260:e13:D	FALA:Felix	Imbecil...<kgwait> Pelo menos não fui mutilado à toa.<kgwait> Vou guardar isso por enquanto. Vamos para o terraço depois que tocar o próximo sinal.
+db:c260:e14:M	OPCAO	Ah... opa.
+db:c260:e15:D	FALA:Felix	Imbecil!<kgwait> O Chopperton não vai conseguir pousar agora! Estou arruinado!
+db:c260:e16:M	OPCAO	Foi mal.
+db:c260:e17:D	FALA:Felix	Eu devia saber que não se trabalha com um pivete como você. Vou voltar para o almoço. Não nos falaremos mais.
+db:c260:e18:M	OPCAO	Por mim, ótimo.
+db:c262:e2:D	FALA:Felix	Precisamos chegar ao terraço.
+db:c262:e3:D	FALA:Carla	Rá. Boa sorte. O acesso tá bem trancado no depósito do zelador. Vocês vão ter que passar pelo grupinho de terapia do Stevie só pra sair daqui.
+db:c262:e4:D	FALA:Felix	Bem, ainda bem que meu assistente passou o almoço preparando minha partida!
+db:c262:e5:M	OPCAO	É. Ainda bem.
+db:c262:e6:D	FALA:Felix	Vamos resolver essa bobagem.
+db:c262:e7:M	OPCAO	Vai na frente.
+db:c262:e8:D	FALA:Felix	Bom dia, monitor do corredor.<kgwait> Olá, inválido.
+db:c262:e9:D	FALA:Monty	E aí, Metidão. Meus braços já funcionam.
+db:c262:e10:D	FALA:Stevie	Qual é, gente, vamos não brigar. Estamos todos aqui pelo mesmo motivo.
+db:c262:e11:D	FALA:Felix	Não, creio que não estamos. Preciso de acesso àquele duto de ventilação lá atrás, então, com licença-
+db:c262:e12:D	FALA:Stevie	Não tão rápido!<kgwait> Acho que você ia se beneficiar de participar da reunião de hoje.
+db:c262:e13:D	FALA:Felix	Ah, não. Eu não preciso de terapia.
+db:c262:e14:D	FALA:Stevie	Sei não. Você levou uma surra bem feia lá fora.
+db:c262:e15:D	FALA:Felix	Monty... <kgwait>lembra do nosso pequeno trato? Que tal me ajudar com isso?
+db:c262:e16:D	FALA:Monty	Nah. Não vou ter um sócio que não sabe lidar com o trauma do esfregão.
+db:c262:e17:D	FALA:Stevie	Que tal assim? Você fica na reunião por um minuto e depois pode ir.
+db:c262:e19:D	FALA:Felix	*Suspiro*<kgwait> Fazer o quê.
+db:c262:e20:D	FALA:Applegate_Library	Ei!<kgwait> Ninguém pode passar por esse duto de ventilação. É perigoso, sei lá.
+db:c262:e22:D	FALA:Felix	Bem, lá se foi essa ideia.
+db:c262:e23:D	FALA:Monty	Será que tem algum jeito de distrair ela tempo suficiente pra gente sair?
+db:c262:e24:M	OPCAO	Hmmm.
+db:c262:e25:D	FALA:Felix	Deve haver um jeito de tirar aquela mulher bojuda dali.
+db:c262:e26:M	OPCAO	Com certeza tem.
+db:c262:e27:D	FALA:Felix	Caia fora. Você está demitido.
+db:c262:e28:M	OPCAO	(Cair fora.)
+db:c262:e29:M	OPCAO	Mas peguei o sinalizador.
+db:c262:e30:D	FALA:Felix	E também pegou algo para cortar os fios?
+db:c262:e31:M	OPCAO	Não.
+db:c262:e32:D	FALA:Felix	E é exatamente por isso que está demitido. Passar bem.
+db:c262:e33:M	OPCAO	Passar bem.
+db:c262:e34:D	FALA:Felix	Conseguiu pegar tudo de que precisamos?
+db:c262:e35:M	OPCAO	Hã... claro.
+db:c262:e36:M	OPCAO	Não!
+db:c262:e37:D	FALA:Felix	Ótimo. Precisamos chegar ao terraço.
+db:c262:e38:D	FALA:Felix	Imbecil.<kgwait> É isso que dá pedir ajuda a alguém da sua posição. Agora caia fora.
+db:c264:e2:D	FALA:Felix	Estamos quase saindo daqui. <kgwait>Assistente! Ande logo!
+db:c264:e3:M	OPCAO	(Andar logo.)
+db:c264:e4:D	FALA:Felix	E então? Está esperando o quê? Você conseguiu acesso a esta porta no almoço, correto?
+db:c264:e5:M	OPCAO	Não consegui.
+db:c264:e6:M	OPCAO	Consegui.
+db:c264:e7:D	FALA:Felix	Certo, então abra o portão para subirmos!
+db:c264:e8:M	OPCAO	Ah, é.
+db:c264:e9:D	FALA:Felix	Abra logo esse portão! Temos um helicóptero para pegar!
+db:c264:e10:M	OPCAO	Tá, tá.
+db:c264:e11:D	FALA:Felix	Perfeito!<kgwait> Vou subir e preparar o sinalizador.<kgwait> Quando os mísseis estiverem desativados, me avise e eu acendo.
+db:c264:e12:M	OPCAO	Pode deixar.
+db:c264:e13:D	FALA:Felix	Vamos, aleijado.<kgwait>
+db:c264:e14:D	FALA:Monty	Meus braços funcionam agora-!<kgwait> Quer saber, me dá um minuto pra dar uma olhada nesses fios. Eu subo daqui a pouco.
+db:c264:e15:D	FALA:Felix	Como quiser.
+db:c264:e17:D	FALA:Felix	Você... <kgwait>não conseguiu? Que raios você ficou fazendo no almoço, então?!
+db:c264:e18:M	OPCAO	Outras coisas.
+db:c264:e19:D	FALA:Felix	Então acabou. Não vou conseguir escapar. Meu pai vai achar que o Teddy me venceu.
+db:c264:e20:M	OPCAO	Bom... ele venceu.
+db:c264:e21:D	FALA:Felix	Cale-se, seu tolo insolente! Vou voltar para a biblioteca. Não nos falaremos mais.
+db:c264:e22:M	OPCAO	Tchauzinho.
+db:c268:e2:D	FALA:Felix	Está pronto? Podemos acender o sinalizador?
+db:c268:e3:M	OPCAO	Acende.
+db:c268:e4:M	OPCAO	Ainda não.
+db:c268:e5:D	FALA:Felix	Certo. Lá vai.
+db:c268:e7:D	FALA:Felix	Por que os mísseis estão mirando no helicóptero?!
+db:c268:e8:M	OPCAO	Sei lá.
+db:c268:e9:D	FALA:Felix	Você cortou o fio como eu mandei?!
+db:c268:e10:M	OPCAO	Hummm... não.
+db:c268:e11:D	FALA:Felix	Imbecil!<kgwait> Isso quer dizer que o helicóptero com certeza vai ser-!
+db:c268:e13:D	FALA:Felix	Adeus, meu assistente.
+db:c268:e14:M	OPCAO	Tchau.
+db:c268:e15:D	FALA:Monty	Mal posso esperar pra começar! Nunca andei de helicóptero!
+db:c268:e16:D	FALA:Felix	Ah, sim...<kgwait> Fique...<kgwait>à vontade. 
+db:c268:e18:M	OPCAO	Tchau.
+db:c268:e19:D	FALA:Felix	O- o inválido vem?
+db:c268:e20:M	OPCAO	Acho que não.
+db:c268:e21:D	FALA:Felix	Ah, esplêndido.<kgwait> Isso me poupa o trabalho de-<kgwait> deixa pra lá.
+db:c268:e22:M	OPCAO	Aham.
+db:c268:e23:D	FALA:Felix	Muito bem. Sem dúvida meu pai falará com você sobre a recompensa-
+db:c268:e24:D	FALA:Teacher	<wave>ESPEEEEEEEEEEERA POR MIIIIM!!<kgwait><br>POR FAVOOOOOR, NÃO FUJA ASSIM!!!</wave>
+db:c268:e26:D	FALA:Teacher	<wave>Tenho certeza que ele queria resolver tudo certinho!<kgwait><br>Agora me deixem vê-lo! Vou nesse helicóptero, saiam do caminho!</wave>
+db:c268:e27:D	FALA:Felix	Nem pensar, sua fada irritante!<kgwait> Chopperton! Decole!<kgwait> AGORA!!
+db:c268:e29:D	FALA:Felix	Sem dúvida meu pai falará com você sobre a recompensa-

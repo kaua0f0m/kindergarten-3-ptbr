@@ -1,0 +1,152 @@
+db:c144:e74:D	FALA:Nurse	Sai daqui.
+db:c144:e75:M	OPCAO	Tá bom.
+db:c144:e76:M	OPCAO	Uhum.
+db:c144:e78:D	FALA:Nurse	Entendi.<kgwait> Bom, vem cá e vamos te remendar.
+db:c144:e79:M	OPCAO	Valeu!
+db:c144:e81:D	FALA:Nurse	Ei, eu já te remendei!<kgwait> Leva essa bunda de volta pro parquinho!
+db:c144:e82:M	OPCAO	Tá bom.
+db:c144:e83:D	FALA:Nurse	Ah!<kgwait> Você ainda está aqui!<kgwait> Dei o antídoto pra ela e ela vai ficar bem.
+db:c144:e84:M	OPCAO	Que bom.
+db:c144:e85:D	FALA:Nurse	Mas estou meio esgotada com toda essa agitação. Acho que por hoje chega.
+db:c144:e86:M	OPCAO	Ah, é?
+db:c144:e87:D	FALA:Nurse	É...<kgwait> Sai daqui.
+db:c146:e2:D	FALA:Nurse	Pronto!<kgwait> Novinha em folha!<kgwait> Melhorou?
+db:c146:e3:D	FALA:Cindy	Tá, tá.<kgwait> Tira as mãos de mim, sua veterinária metida a médica.
+db:c146:e4:D	FALA:Nurse	Sorte sua que eu fiz veterinária!<kgwait> Salvar você é igual salvar um cachorro que comeu chocolate!
+db:c146:e5:D	FALA:Cindy	Que seja.<kgwait> Leva essas coisas horríveis.<kgwait> Não acredito que esta escola tem flores que podem te matar.
+db:c146:e6:D	FALA:Nurse	Tá bem. Não vá cheirar mais nenhuma dessas. Tchau, tchau!
+db:c146:e8:D	FALA:Nurse	Só preciso fazer o remédio descer pela garganta dela. Para de se mexer!
+db:c146:e9:M	OPCAO	(Deixar ela trabalhar.)
+db:c168:e2:D	FALA:Applegate_Nurse	Oba! Meu primeiro paciente!<kgwait> O que posso fazer por você?
+db:c168:e3:D	FALA:Nurse	Espera aí!<kgwait> Eu já te consertei mais cedo! Pode esquecer que eu faço de novo.
+db:c168:e4:M	OPCAO	Na verdade, vim pegar papel higiênico.
+db:c168:e5:D	FALA:Nurse	Papel higiênico?<kgwait> Olha, garoto, eu trago isso de casa desde que cortaram nosso orçamento. Não vou sair dando por aí.
+db:c168:e6:M	OPCAO	Eu preciso de um pouco.
+db:c168:e7:D	FALA:Nurse	Bom, que tal assim?<kgwait> Tô fazendo este cigarro render faz um tempão e é o último. Me arruma mais e eu te dou um rolo de papel higiênico. Fechado?
+db:c168:e8:M	OPCAO	Você tá me pedindo cigarros?
+db:c168:e9:M	OPCAO	Fechado.
+db:c168:e10:D	FALA:Nurse	Tô! Algum problema pra você?
+db:c168:e11:M	OPCAO	Isso nem me abala mais.
+db:c168:e12:M	OPCAO	Drogas não fazem mal?
+db:c168:e13:D	FALA:Nurse	Ótimo! Não volte até ter os cigarros. Vou ficar esperando.
+db:c168:e14:D	FALA:Applegate_Nurse	Tchauzinho!
+db:c168:e15:M	OPCAO	Tchauzinho.
+db:c168:e16:D	FALA:Nurse	Sim. Fazem muito mal. Não use.
+db:c168:e17:D	FALA:Applegate_Nurse	A não ser que sejam comprimidos dados por um adulto.
+db:c168:e18:D	FALA:Nurse	A não ser que sejam compri-<kgwait> Quer saber, Ms. Applegate? Por que não deixa essa comigo?
+db:c168:e19:D	FALA:Applegate_Nurse	Tá bom! Ser enfermeira é tão fácil!
+db:c168:e20:M	OPCAO	Ah. Deixa pra lá, então.
+db:c168:e21:D	FALA:Applegate_Nurse	Ah, bem-vindo de volta!<kgwait> Trouxe algum comprimido pra mim?
+db:c168:e22:D	FALA:Nurse	Ele não estava procurando comprimidos!<kgwait> Estava procurando cigarros.<kgwait> Como foi sua caçadinha?
+db:c168:e23:M	OPCAO	Com sucesso.
+db:c168:e24:M	OPCAO	Ainda procurando.
+db:c168:e25:D	FALA:Nurse	Ah! Boa!<kgwait> Bom, poxa. Trato é trato. Toma aqui.
+db:c168:e26:M	OPCAO	Valeu!
+db:c168:e27:D	FALA:Nurse	Ah...<kgwait> Então some daqui até achar alguns.
+db:c168:e28:D	FALA:Nurse	E acho que, como você me fez um favor, posso te remendar de novo rapidinho.
+db:c168:e29:M	OPCAO	Seria ótimo.
+db:c168:e30:D	FALA:Applegate_Nurse	Oba! Vou pegar o bisturi!
+db:c168:e31:D	FALA:Nurse	Na verdade, Ms. Applegate, preciso que você, hummm... <kgwait>troque as pilhas do meu estetoscópio.
+db:c168:e32:D	FALA:Applegate_Nurse	Ah, tá bom! Vou fazer isso agora mesmo.
+db:c168:e33:D	FALA:Nurse	Não vejo a hora desse sinal tocar.<kgwait> Essa mulher deve ter tirado o diploma de enfermagem no mesmo lugar que tirou o de professora.
+db:c168:e34:M	OPCAO	Acho que ela não tem nenhum dos dois.
+db:c168:e35:D	FALA:Nurse	Faz muito sentido.<kgwait> Pronto!<kgwait> Novinho em folha... <kgwait>de novo. É a última vez que eu te conserto.<kgwait> Agora some daqui pra eu matar minha vontade de nicotina.
+db:c168:e36:M	OPCAO	Divirta-se com isso.
+db:c168:e37:D	FALA:Nurse	Ei, garoto. Já te consertei vezes demais hoje.<kgwait> Volta pra aula!
+db:c168:e38:M	OPCAO	Tá bom.
+db:c168:e39:D	FALA:Nurse	Como eu ia dizendo...<kgwait> Posso contar com você pra me arrumar drogas?
+db:c168:e41:D	FALA:Applegate_Nurse	Tchauzinho!
+db:c168:e42:M	OPCAO	Tchauzinho.
+db:c168:e43:M	OPCAO	Já tô um passo à frente.
+db:c168:e44:M	OPCAO	Pode apostar.
+db:c168:e45:D	FALA:Nurse	Por que não deixa essa comigo? Ele parece bem machucado.
+db:c168:e46:M	OPCAO	O Nugget comeu gosma.
+db:c168:e48:M	OPCAO	Não, obrigado.
+db:c168:e49:D	FALA:Nurse	Ah...<kgwait>Então sai daqui.
+db:c168:e50:D	FALA:Nurse	Ah, credo.<kgwait> Sorte que ainda é cedo o bastante pra eu conseguir curar ele. Volto em um minuto.
+db:c168:e51:D	FALA:Applegate_Nurse	O que eu faço?
+db:c168:e52:D	FALA:Nurse	Hã...<kgwait> Por que você não limpa o sangue desse garoto? É difícil você estragar isso.
+db:c168:e53:D	FALA:Applegate_Nurse	Pode deixar!
+db:c168:e56:M	OPCAO	Você pode atuar numa peça?
+db:c168:e57:M	OPCAO	Não. Tô bem.
+db:c168:e58:D	FALA:Nurse	Ah, nem a pau.<kgwait> Não vou fazer nenhuma peça daquela mulher-<kgwait> Ms. Applegate!
+db:c168:e59:D	FALA:Applegate_Nurse	Hmmm?<kgwait> Quê?
+db:c168:e60:D	FALA:Nurse	Você devia fazer a peça!
+db:c168:e61:D	FALA:Applegate_Nurse	Ah!<kgwait> Bom, eu faria, mas aí quem ia te ajudar?
+db:c168:e62:D	FALA:Nurse	Eu vou ficar bem!<kgwait> Confia!<kgwait> SAI DAQUI!<kgwait> *aham*<kgwait> Digo, pode ir! Vai te ajudar a conhecer a outra professora daqui.
+db:c168:e63:D	FALA:Applegate_Nurse	Bom, acho que eu poderia.<kgwait> Já estou fazendo tantos trabalhos diferentes hoje. Acho que atuar pode ser mais um.
+db:c168:e64:D	FALA:Nurse	Pode apostar!<kgwait> Agora vai, some daqui!
+db:c168:e65:D	FALA:Applegate_Nurse	Tá bom!<kgwait> Tchauzinho!
+db:c168:e73:D	FALA:Nurse	Achei que nunca ia me livrar dela.
+db:c168:e74:M	OPCAO	Bom trabalho.
+db:c168:e75:D	FALA:Nurse	Vou me livrar de você também.<kgwait> Sai daqui.
+db:c168:e76:M	OPCAO	Ah. Tá bom.
+db:c168:e77:D	FALA:Nurse	Ah, não, não, não.<kgwait> Já fiz o bastante por você hoje.<kgwait> Volta pra aula.
+db:c168:e78:M	OPCAO	Tudo bem.
+db:c168:e79:D	FALA:Nurse	Ótimo.<kgwait> Agora volta pra aula.
+db:c168:e80:M	OPCAO	Tá bom.
+db:c168:e81:D	FALA:Nurse	Que foi agora?!<kgwait> Tem mais alguma coisa errada com você?
+db:c168:e82:M	OPCAO	O Nugget comeu gosma.
+db:c168:e84:D	FALA:Nurse	Consegui dar a cura pra ele.<kgwait> O braço dele voltou ao normal. Tem mais alguma coisa que você-<kgwait> Você ainda está sangrando.
+db:c168:e85:D	FALA:Applegate_Nurse	Está, sim, mas eu tirei bastante sangue! Enfermagem é mais difícil do que eu pensava!
+db:c168:e86:D	FALA:Applegate_Nurse	Não achei nada pra tirar o sangue!<kgwait> Enfermagem é mais difícil do que eu pensava!
+db:c168:e87:D	FALA:Nurse	É. Dã.<kgwait> Vem cá, garoto.<kgwait> Vou te remendar rapidinho.
+db:c168:e88:M	OPCAO	Valeu!
+db:c168:e89:D	FALA:Nurse	Pronto!<kgwait> Tudo melhor!<kgwait> Mais alguma coisa que eu possa fazer por você?
+db:c168:e90:M	OPCAO	Obrigado.
+db:c168:e91:D	FALA:Nurse	Hã, não parece ter nada de errado com você, garoto.
+db:c168:e92:M	OPCAO	Não tem.
+db:c168:e93:D	FALA:Nurse	Então tá. Sai daqui.
+db:c168:e94:D	FALA:Applegate_Nurse	Tchauzinho!
+db:c168:e95:M	OPCAO	Tchauzinho.
+db:c168:e96:D	FALA:Nurse	Pelo jeito, ele só tem um cortinho. Posso limpar ele.
+db:c168:e97:D	FALA:Nurse	Mas o quê-?!<kgwait> O que você está fazendo rastejando pelos dutos?
+db:c168:e98:M	OPCAO	Sou só aventureiro.
+db:c168:e99:D	FALA:Nurse	Tá, bom... <kgwait>não faça mais isso.
+db:c168:e100:M	OPCAO	Tá bom.
+db:c168:e101:D	FALA:Nurse	Sai daqui.
+db:c168:e102:M	OPCAO	Tá bom.
+db:c168:e103:M	OPCAO	Você pode atuar numa peça?
+db:c168:e104:D	FALA:Nurse	Não, e ninguém mais pode. O sinal vai tocar já, já. Agora vai, some daqui.
+db:c187:e56:D	FALA:Nurse	Nugget?<kgwait> É aquele esquisitinho que fala na terceira pessoa?
+db:c187:e57:M	OPCAO	Esse mesmo.
+db:c187:e58:D	FALA:Nurse	Como ele quebrou as pernas?
+db:c187:e59:M	OPCAO	Ele caiu de um pé de feijão.
+db:c187:e60:D	FALA:Nurse	*suspiro* <kgwait>Aquela mulher e as peças dela. Pelo menos eu tenho um emprego de verdade.<kgwait> Cadê o pequeno inválido?
+db:c187:e61:M	OPCAO	Na sala de aula.
+db:c187:e62:D	FALA:Nurse	Ah, poxa.<kgwait> Não tenho a chave dessa.<kgwait> Se você der um jeito de abrir, eu dou uma olhada nele.
+db:c187:e63:M	OPCAO	A porta está destrancada.
+db:c187:e64:M	OPCAO	Você vai simplesmente deixar ele lá?
+db:c187:e65:M	OPCAO	Vou dar um jeito.
+db:c187:e66:D	FALA:Nurse	Ótimo. Volta quando estiver aberta que eu conserto ele rapidinho.
+db:c187:e67:M	OPCAO	Pode deixar.
+db:c187:e68:D	FALA:Nurse	Olha, garoto.<kgwait> Eu sou veterinár-<kgwait> enfermeira. Sou enfermeira. Não chaveira. 
+db:c187:e69:D	FALA:Nurse	Ah, que ótimo!<kgwait> Vou lá sacrificar ele.
+db:c187:e70:M	OPCAO	Peraí. Quê?
+db:c187:e71:D	FALA:Nurse	Bom, é o que a gente faz quando um cavalo quebra a perna.
+db:c187:e72:M	OPCAO	O Nugget não é um cavalo.
+db:c187:e73:D	FALA:Nurse	Ah, é? E o que ele é?
+db:c187:e74:M	OPCAO	Ele é o Nugget.
+db:c187:e75:M	OPCAO	Ele é um monstro.
+db:c187:e76:M	OPCAO	Essa é uma pergunta MUITO boa.
+db:c187:e77:D	FALA:Nurse	Pra mim, parece um monstro.
+db:c187:e78:D	FALA:Nurse	Peraí... <kgwait>é mesmo?<kgwait> Ele comeu a gosma?
+db:c187:e79:M	OPCAO	Hum... boa sorte.
+db:c187:e80:D	FALA:Nurse	Como ele caiu do pé de feijão?
+db:c187:e81:M	OPCAO	A garra dele não conseguiu-
+db:c187:e82:D	FALA:Nurse	GARRA?!<kgwait> Quando ele comeu gosma?
+db:c187:e83:M	OPCAO	Como assim?
+db:c187:e84:D	FALA:Nurse	Eu podia ter salvado ele se você tivesse trazido ele antes de sofrer algum trauma físico sério.
+db:c187:e85:M	OPCAO	Que definição elástica.
+db:c187:e86:D	FALA:Nurse	Bom, eu sou uma enfermeira de definição elástica. Agora, com licença, tenho um Nugget-<kgwait> digo-<kgwait> monstro pra sacrificar.
+db:c187:e87:M	OPCAO	Antes da aula.
+db:c187:e88:D	FALA:Nurse	Ah, é. Com certeza vou ter que sacrificar ele. É tarde demais pra salvar.
+db:c187:e89:M	OPCAO	Cuidado com a garra dele.
+db:c187:e90:M	OPCAO	Trauma?
+db:c187:e91:D	FALA:Nurse	Isso! É algum tipo de reação que essa gosma causa nas crianças. Uma pancada na cabeça ou um osso quebrado e elas começam a mudar bem rápido.
+db:c187:e92:M	OPCAO	Fascinante.
+db:c187:e93:D	FALA:Nurse	Eu sei!<kgwait> Amo meu trabalho. Enfim... <kgwait>tenho uma criança pra sacrificar. Me deseje sorte!
+db:c344:e1:D	FALA:Nurse	Ah, não, nada disso!<kgwait> Resista, garoto!<kgwait> Eu não quero morrer!
+db:c344:e2:D	FALA:Nugget	Nugget está tentando, mas a gosma é muito forte!
+db:c344:e3:D	FALA:Nurse	Ei, garoto!<kgwait> Sai daqui se sabe o que é bom pra você!
+db:c344:e4:M	OPCAO	(Sair.)

@@ -1,0 +1,131 @@
+db:c75:e105:M	OPCAO	Tá bom.
+db:c75:e106:D	FALA:Emmy	Bom trabalho destruindo aquele robô. Eu não queria que ele machucasse meus brotos de feijão.
+db:c75:e107:M	OPCAO	Ele vai explodir.
+db:c75:e108:M	OPCAO	Deus me livre.
+db:c75:e109:D	FALA:Emmy	O quê?!<kgwait> Mas isso vai bagunçar o ecossistema inteiro! Você tem que impedir!
+db:c75:e110:M	OPCAO	Joga um pouco de água nele.
+db:c75:e111:D	FALA:Emmy	Ah, é!<kgwait> Isso deve resolver! Certo! Deixa comigo!<kgwait> Não se preocupem, meus bebês. Eu volto logo.
+db:c75:e113:D	FALA:Emmy	Odeio desperdiçar água assim, mas também odeio explodir em um milhão de pedaços.
+db:c75:e115:D	FALA:Emmy	Pronto. Isso resolve o-<kgwait> Ei, o que é aquilo?
+db:c75:e117:D	FALA:Emmy	Acho que ele fritou, mas eu vi essa coisa brilhante dentro dele.<kgwait> Está zumbindo bem alto. Não sei o que faz, mas é melhor você achar um lugar pra guardar isso o quanto antes.
+db:c75:e118:M	OPCAO	Boa ideia.
+db:c75:e119:D	FALA:Emmy	Por favor, leva essa coisa pra longe de mim. Acho que vai explodir.
+db:c75:e120:M	OPCAO	Eu também não quero.
+db:c75:e121:D	FALA:Emmy	Então ache alguém que queira!<kgwait> Mas não sou eu! Agora vai!
+db:c75:e122:M	OPCAO	(Ir.)
+db:c75:e123:D	FALA:Emmy	Ah, oi...<kgwait> Hum...<kgwait> Tem um robô flutuando em cima de você.
+db:c75:e124:D	FALA:Emmy	Ah, que bom. Ele está no chão. Lá ele não pode machucar meus brotos de feijão.
+db:c75:e125:M	OPCAO	Quer jogar água nele?
+db:c75:e126:D	FALA:Emmy	Por quê?<kgwait> Parece bem à prova d'água.<kgwait> A não ser que o interior dele esteja exposto, não vou desperdiçar água com essa coisa.
+db:c75:e127:M	OPCAO	Entendi.
+db:c75:e128:D	FALA:Emmy	Que raios?! Cadê a professora?!<kgwait> Aquela menina horrível acabou de roubar meu regador!<kgwait>*snif*<kgwait> Acho que vou ter que regar meus brotos de feijão com as minhas lágrimas.
+db:c75:e129:M	OPCAO	Ela saiu daqui chorando.
+db:c75:e130:M	OPCAO	Pode deixar.
+db:c76:e2:D	FALA:Emmy	Eu já te disse!<kgwait> Você só pode pegar as flores vermelhas! As azuis são mortais-
+db:c76:e3:D	FALA:Cindy	E eu estou te dizendo, Dalva Dente-de-Leão, que vou pegar as flores que eu quiser. 
+db:c76:e4:D	FALA:Cindy	Ei, garoto!<kgwait> Fala pra Karen Couve-Flor aqui que eu posso pegar as flores que eu quiser!
+db:c76:e5:D	FALA:Emmy	Não! Estou te avisando! As azuis vão te deixar doente!
+db:c76:e6:M	OPCAO	Ela pode pegar o que quiser.
+db:c76:e8:M	OPCAO	Não vou me meter nisso.
+db:c76:e9:D	FALA:Emmy	Mas- mas- não, ela vai ficar-
+db:c76:e10:D	FALA:Cindy	Rá! Então eu vou levar essas flores azuis!<kgwait> Até mais, Rita Rabanete!
+db:c76:e11:D	FALA:Emmy	Ela ainda vai se arrepender disso. Espero que você esteja feliz.
+db:c76:e12:M	OPCAO	Veremos.
+db:c76:e25:D	FALA:Emmy	Você já pegou as flores vermelhas! Não pode pegar mais! Além disso, as azuis são mortais-
+db:c76:e26:D	FALA:Cindy	Ei, garoto!<kgwait> Não faço mais nenhuma peça até você falar pra Karen Couve-Flor aqui que eu posso pegar as flores que eu quiser!
+db:c76:e27:D	FALA:Emmy	Eu avisei que não era uma boa ideia, mas acho que é uma erva daninha a menos no meu jardim.
+db:c76:e28:M	OPCAO	Acho que é.
+db:c76:e31:D	FALA:Emmy	Mas- mas- não! NÃO!<kgwait> Você não pode! Você pegou minhas flores azuis hoje de manhã! Ainda está com elas!
+db:c76:e32:D	FALA:Cindy	O quê?<kgwait> Estas?<kgwait> Sei lá.<kgwait> Tô meio na vibe vermelha agora. Aliás...
+db:c76:e34:D	FALA:Emmy	*Suspiro*...<kgwait> Ela tem que sumir.
+db:c76:e35:M	OPCAO	Sumir?
+db:c76:e36:D	FALA:Emmy	É.<kgwait> Eu tentei ser legal.<kgwait> Pelo bem das minhas plantas,<kgwait> aquela menina vai virar adubo.
+db:c76:e37:M	OPCAO	Como a gente faz isso?
+db:c76:e38:D	FALA:Emmy	Vou precisar de uma pá e de umas plantas que foram infectadas com gosma.
+db:c76:e39:M	OPCAO	Hummm... por quê?
+db:c76:e40:M	OPCAO	Não vou fazer perguntas.
+db:c76:e41:D	FALA:Emmy	Vou combater aquele monstro com uns monstros meus.
+db:c76:e42:M	OPCAO	Entendi.
+db:c76:e43:D	FALA:Emmy	Se eu conseguir plantar e cuidar de algumas plantas de gosma no meu jardim morto, devo conseguir fazer algo... <kgwait>carnívoro.
+db:c76:e44:M	OPCAO	Ótimo. Só garante que eu consiga tudo isso antes do sinal tocar.
+db:c76:e45:M	OPCAO	Pode deixar.
+db:c76:e48:M	OPCAO	E onde elas estão?
+db:c76:e49:D	FALA:Emmy	Com certeza tem algumas na sala do Sr. Scippio. Se a professora estiver distraída, você com certeza pode entrar correndo e pegar pra mim.
+db:c76:e50:M	OPCAO	Ah, tá bom.
+db:c76:e51:D	FALA:Emmy	Toma minha última cenoura. Pode precisar dela pra lidar com o Coelhinho.
+db:c76:e52:M	OPCAO	Valeu.
+db:c76:e53:M	OPCAO	Coelhinho?
+db:c76:e54:D	FALA:Emmy	Ele é um dos coelhos que moram na árvore. Acho que ele não vai deixar você pegar a pá, a não ser que esteja distraído com outra coisa.
+db:c76:e55:M	OPCAO	Entendi.
+db:c76:e56:D	FALA:Emmy	Já achou todas as coisas?
+db:c76:e57:M	OPCAO	Cadê a pá?
+db:c76:e58:M	OPCAO	Cadê as plantas de gosma?
+db:c76:e59:M	OPCAO	Ainda estou nessa.
+db:c76:e60:D	FALA:Emmy	Parece que alguém deixou ela lá perto da árvore. Só toma cuidado com o Coelhinho.
+db:c76:e61:D	FALA:Emmy	Tenho certeza de que tem algumas na sala do Sr. Scippio. Eu não iria atrás do pé de feijão. Ele parecia bem forte.
+db:c76:e66:M	OPCAO	Entendi.
+db:c76:e67:M	OPCAO	Achei!
+db:c76:e68:D	FALA:Emmy	Ai, meu Deus! Você conseguiu!<kgwait> Obrigada!<kgwait> Vou plantar isso!<kgwait> Vamos ver se aquela urtiguinha gosta quando as plantas revidam!
+db:c76:e69:M	OPCAO	Mal posso esperar.
+db:c76:e70:D	FALA:Emmy	Ela teve sorte de não morrer. Quem sabe da próxima vez.
+db:c76:e71:M	OPCAO	É... quem sabe.
+db:c76:e72:D	FALA:Emmy	Nunca vi tanta criança se esquentar tanto por causa de flores.<kgwait> Talvez a gente se dê bem, afinal.
+db:c76:e73:M	OPCAO	Talvez.
+db:c76:e74:D	FALA:Emmy	*Suspiro* Minha barriga dói.
+db:c76:e75:M	OPCAO	Você está bem?
+db:c76:e76:D	FALA:Emmy	Ela levou tudo. Minha comida. Minhas flores. Ela acabou de passar aqui e levar as últimas flores vermelhas que eu tinha. Ela é uma verdadeira praga.
+db:c76:e77:M	OPCAO	É.
+db:c76:e78:D	FALA:Emmy	Vou só ficar sentada aqui do lado do cadáver do meu jardim. Quem sabe minhas lágrimas trazem ele de volta à vida.
+db:c76:e79:M	OPCAO	Duvido.
+db:c76:e80:D	FALA:Emmy	Só me deixa chorar aqui. Não quero falar com mais ninguém hoje.
+db:c76:e81:M	OPCAO	(Deixar ela chorar.)
+db:c76:e82:D	FALA:Emmy	Eu adoro ver as coisas crescerem.
+db:c76:e83:M	OPCAO	Que legal.
+db:c209:e21:D	FALA:Emmy	*snif*... Por que ela faria isso? Todas as pobres plantas e verduras... *buá*... Ela estragou tudo.
+db:c209:e22:M	OPCAO	Ela é bem horrível.
+db:c209:e23:D	FALA:Emmy	Pelo menos ainda tenho minhas flores-<kgwait> Ah, droga!<kgwait> Sou tão burra!<kgwait> Não consigo fazer nada direito!
+db:c209:e24:M	OPCAO	O que houve?
+db:c209:e25:M	OPCAO	Boa sorte com isso.
+db:c209:e26:D	FALA:Emmy	Esqueci meu regador!<kgwait> Agora não posso nem levar as flores azuis! Elas sempre me deixam feliz.
+db:c209:e27:M	OPCAO	Eu vou buscar pra você.
+db:c209:e28:M	OPCAO	Por que não pode levar as flores?
+db:c209:e29:M	OPCAO	Elas te deixam feliz?
+db:c209:e30:M	OPCAO	(Ir embora.)
+db:c209:e31:M	OPCAO	Já peguei.
+db:c209:e32:D	FALA:Emmy	Ah, obrigada!<kgwait> Que gentil.<kgwait> Talvez vocês, novatos, não sejam tão ruins, afinal.
+db:c209:e33:M	OPCAO	É. Talvez.
+db:c209:e34:D	FALA:Emmy	Está na sala de aula, perto do canteiro dos brotos de feijão. Por favor, corre. Quero levar algumas dessas flores azuis comigo pra aula.
+db:c209:e35:M	OPCAO	Já volto.
+db:c209:e36:D	FALA:Emmy	As flores azuis se cobrem de uma toxina mortal durante a noite, mas sai fácil com um pouco de água. É por isso que preciso do meu regador.
+db:c209:e37:D	FALA:Emmy	É... <kgwait>tem alguma coisa em algo tão bonito ser tão perigoso.
+db:c209:e38:D	FALA:Emmy	Ah, obrigada, obrigada, obrigada!<kgwait> Já estou me sentindo melhor!<kgwait> Escuta... <kgwait>você quer me ajudar a consertar meu jardim?
+db:c209:e39:M	OPCAO	Claro.
+db:c209:e40:D	FALA:Emmy	Oba!<kgwait> Mal posso esperar pra começar!<kgwait> Vamos deixar ele melhor que antes! Aquela menina não vai me derrubar!
+db:c209:e41:M	OPCAO	Não vai, não.
+db:c209:e42:D	FALA:Emmy	*snif*<kgwait> Já pegou o regador?
+db:c209:e43:M	OPCAO	Onde ele está mesmo?
+db:c209:e44:M	OPCAO	Peguei!
+db:c209:e45:M	OPCAO	Ainda não.
+db:c209:e46:D	FALA:Emmy	Ai, desculpa!<kgwait> Fiquei tão presa na minha autopiedade que nem percebi que você estava machucado!
+db:c209:e48:M	OPCAO	Eu vivo me acidentando.
+db:c209:e49:D	FALA:Emmy	Eu passo muito tempo com a enfermeira. Ela me ensinou umas coisas. Aqui. Deixa eu só enfaixar um pouquinho o seu rosto.
+db:c209:e50:D	FALA:Emmy	Pronto! Novinho em folha! Você me ajudou e eu te ajudei! Estou mesmo começando a me sentir melhor.
+db:c209:e51:M	OPCAO	Que bom.
+db:c216:e46:D	FALA:Emmy	Não entendo...<kgwait> Por que ela está sendo tão má comigo?
+db:c216:e47:M	OPCAO	Ela é meio assim com todo mundo.
+db:c216:e48:D	FALA:Emmy	Isso não me faz sentir melhor. Minhas flores azuis me faziam sentir melhor, mas agora elas sumiram!
+db:c216:e49:M	OPCAO	Tem mais alguma?
+db:c216:e50:D	FALA:Emmy	Tem algumas no telhado, mas não me deixam mais subir lá...<kgwait> A não ser que..!<kgwait>
+db:c216:e51:M	OPCAO	Senão o quê?
+db:c216:e52:D	FALA:Emmy	Se a gente fizer a peça do João e o Pé de Feijão e fizer meus brotos de feijão crescerem, eles podem chegar até o telhado!
+db:c216:e53:M	OPCAO	E o que a gente precisa fazer?
+db:c216:e54:D	FALA:Emmy	Eu normalmente não faria isso, mas tempos desesperados pedem medidas desesperadas. Precisamos de um pouco daquela gosma nojenta!
+db:c216:e55:M	OPCAO	Vou ver o que consigo achar.
+db:c216:e56:D	FALA:Emmy	Ótimo!<kgwait> Eu cuido de levar o livro pra ela. Você só se concentra no pé de feijão.
+db:c216:e57:M	OPCAO	Deixa comigo.
+db:c216:e58:D	FALA:Emmy	Aqui.<kgwait> Leva o regador. Pode ser útil.
+db:c216:e59:M	OPCAO	Valeu!
+db:c363:e2:D	FALA:Emmy	Vai embora!<kgwait> Não vou sair daqui até todo mundo ir embora!<kgwait> Não vou mais aguentar aquela menina!<kgwait> Me deixa em paz!
+db:c363:e3:M	OPCAO	Peguei suas flores!
+db:c363:e4:D	FALA:Emmy	Não me importo!<kgwait> Vai embora! Me deixa em paz!
+db:c363:e5:M	OPCAO	(Deixar ela em paz.)

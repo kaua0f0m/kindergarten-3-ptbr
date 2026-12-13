@@ -1,0 +1,200 @@
+db:c240:e5:D	FALA:PlayerCharacter	Delícia.<kgwait> Entendo por que o Nugget gosta tanto disso.
+db:c240:e6:M	OPCAO	(Comer outro.)
+db:c240:e7:D	FALA:PlayerCharacter	Quanta lembrança.<kgwait> Venenos secretos.<kgwait> O filho perdido do zelador.<kgwait> Bons tempos.
+db:c240:e8:M	OPCAO	Peraí, eles acertaram aquilo?
+db:c240:e9:D	FALA:PlayerCharacter	Talvez... <kgwait>Come outro nugget.
+db:c240:e10:M	OPCAO	(Comer outro.)
+db:c240:e11:D	FALA:PlayerCharacter	É doido pensar que a primeira live de Kindergarten no GTLive foi há mais de 7 anos.
+db:c240:e12:M	OPCAO	Ah, é. (Comer outro.)
+db:c240:e13:D	FALA:PlayerCharacter	Só queria dizer que é uma honra fazer parte desta última live. Vocês fizeram tanto por Kindergarten. Não dá pra ser mais gratos.
+db:c240:e14:M	OPCAO	(Só mais um nugget.)
+db:c240:e15:D	FALA:PlayerCharacter	E olha só. Cinco Nuggets da Amizade. Acho que isso só quer dizer uma coisa.
+db:c240:e17:M	OPCAO	Que doideira.
+db:c240:e18:D	FALA:PlayerCharacter	Come outro Nugget.<kgwait> Acho que eles têm compromisso.
+db:c240:e19:M	OPCAO	Como assim?
+db:c241:e1:D	FALA:PlayerCharacter	Parece que hoje eu vou aprender o ABC.
+db:c241:e2:M	OPCAO	Ah, é?
+db:c241:e3:D	FALA:PlayerCharacter	É, mas essa parte não está nesta demo.
+db:c241:e4:M	OPCAO	Droga.
+db:c242:e1:D	FALA:PlayerCharacter	Eu tô me sentindo muito, muito mal. Acho que aquela gosma que eu comi está começando a fazer efeito-
+db:c243:e1:D	FALA:PlayerCharacter	Que bom que a gente conseguiu salvar o Billy. Ele parece gente boa.
+db:c243:e2:M	OPCAO	Parece mesmo.
+db:c244:e1:D	FALA:PlayerCharacter	Nem acredito que a gente já passou por dois apocalipses. Será que vem um terceiro?
+db:c244:e2:M	OPCAO	Talvez.
+db:c245:e1:D	FALA:PlayerCharacter	Ainda bem que o Nugget guarda uma pilha extra aqui embaixo. Não ia querer que acabasse pra ele.
+db:c245:e2:M	OPCAO	Deus me livre.
+db:c246:e1:D	FALA:PlayerCharacter	A gente nunca descobriu de quem eram esses ossos.
+db:c246:e2:M	OPCAO	Mais um pra lista.
+db:c247:e1:D	FALA:PlayerCharacter	Da última vez que fizemos uma dessas demos, dar descarga quebrou o jogo.
+db:c247:e2:M	OPCAO	Vai funcionar desta vez?
+db:c247:e3:D	FALA:PlayerCharacter	Sei lá. Vamos descobrir.
+db:c247:e4:M	OPCAO	(Dar descarga.)
+db:c247:e5:M	OPCAO	Não quero.
+db:c247:e6:D	FALA:PlayerCharacter	Por favor. Eu preciso me redimir.
+db:c247:e7:M	OPCAO	Tá bom. Vamos lá.
+db:c247:e9:D	FALA:PlayerCharacter	Só fico feliz que as privadas meio que funcionaram desta vez.
+db:c247:e10:M	OPCAO	Eu também.
+db:c248:e1:D	FALA:PlayerCharacter	Esse é o Passarim! É uma pelúcia Monstermon muito legal que eu achei na escola.
+db:c248:e2:M	OPCAO	Passarim!
+db:c252:e9:D	FALA:Principal	Alô?! Alô?! Por favor, não desligue! Você tem que me ajudar!
+db:c252:e10:M	OPCAO	(Desligar e ligar pro Sr. Huxley.)
+db:c252:e11:M	OPCAO	Alô.
+db:c252:e12:M	OPCAO	(Ir embora.)
+db:c252:e13:D	FALA:PlayerCharacter	É um telefone.
+db:c252:e14:M	OPCAO	Ótimo.
+db:c252:e15:D	FALA:Principal	O Regis enlouqueceu!<kgwait> Ele me sequestrou e está me prendendo embaixo da escola! Você tem que-*bzzt*- o certo- *bzzt*-
+db:c252:e16:D	FALA:PlayerCharacter	A linha caiu.
+db:c252:e17:M	OPCAO	(Ligar pro Sr. Huxley.)
+db:c252:e18:M	OPCAO	(Ligar pro Sr. Huxley.)
+db:c252:e19:D	FALA:PlayerCharacter	Ninguém atende. Tá ocupado.
+db:c253:e1:D	FALA:PlayerCharacter	Eu só queria ficar em casa jogando videogame o dia todo.
+db:c253:e2:M	OPCAO	Idem.
+db:c254:e1:D	FALA:PlayerCharacter	Será que eu ligo o chuveiro?
+db:c254:e2:M	OPCAO	Sim, eu devo.
+db:c254:e3:M	OPCAO	Não, não devo.
+db:c255:e28:D	FALA:Huxley	Aqui é o Huxley.
+db:c255:e29:M	OPCAO	Oi.
+db:c255:e30:D	FALA:Huxley	Oi?<kgwait> Você é uma criança? Como conseguiu este número?
+db:c255:e31:M	OPCAO	O Felix me deu.
+db:c255:e32:D	FALA:Huxley	E por que o Felix te deu este número?
+db:c255:e33:M	OPCAO	Você mandou ele pra escola errada.
+db:c255:e34:D	FALA:Huxley	A escola errada?<kgwait> Não. Ele está na Academia-<kgwait> Hmmm... Estou vendo que você está ligando daquela outra espelunca de escola.
+db:c255:e35:M	OPCAO	Isso mesmo.
+db:c255:e36:D	FALA:Huxley	E o Felix está aí? Não o Ted? Como isso aconteceu?
+db:c255:e37:M	OPCAO	O Ted trocou de roupa com ele.
+db:c255:e38:D	FALA:Huxley	Hehehe...<kgwait> O Ted tem me surpreendido muito ultimamente. Mostrou iniciativa de verdade. Talvez eu o tenha julgado cedo demais.
+db:c255:e39:M	OPCAO	E o Felix?
+db:c255:e40:D	FALA:Huxley	No que me diz respeito, o Felix merece estar onde está... <kgwait>mas acabei de ter uma ideia!
+db:c255:e41:M	OPCAO	Que bom pra você.
+db:c255:e42:D	FALA:Huxley	Vou mandar um pacotinho de ajuda pro Felix. Se ele conseguir sair dessa escola até o fim do dia, vou considerar mandar meus dois meninos pra Academia.
+db:c255:e43:M	OPCAO	Você é um pai ruim.
+db:c255:e44:D	FALA:Huxley	E o seu provavelmente é fraco.
+db:c255:e45:M	OPCAO	Você é material de Pai do Ano.
+db:c255:e46:D	FALA:Huxley	Eu sei! Meus meninos vão ser forjados na competição brutal até um deles valer a minha empresa.
+db:c255:e47:M	OPCAO	Vamos deixar o Sr. PlayerCharacter fora disso.
+db:c255:e48:M	OPCAO	Incrível.
+db:c255:e49:D	FALA:Huxley	Vou precisar que você seja o assistente dele hoje. Imagino que vá querer uma recompensa.
+db:c255:e50:M	OPCAO	Eu também, sinceramente.
+db:c255:e51:M	OPCAO	Pode apostar.
+db:c255:e52:D	FALA:Huxley	Imagino que, se você vai ficar nessa escola, vai querer uma coisinha que a Applesoft inventou. Garanto que você recebe se o Felix conseguir escapar.
+db:c255:e53:M	OPCAO	Tô dentro.
+db:c255:e54:D	FALA:Huxley	Excelente!<kgwait> Agora vá contar o trato pro Felix. Estou curioso pra ver no que isso vai dar.
+db:c256:e1:D	FALA:PlayerCharacter	O pai do Felix mandou esta caixa.
+db:c256:e2:M	OPCAO	Que bom saber que ele se importa.
+db:c256:e3:D	FALA:PlayerCharacter	Tem uma caixa dentro da caixa!
+db:c256:e4:M	OPCAO	Que Pacote Misterioso!
+db:c256:e5:M	OPCAO	Que bom saber que ele se importa.
+db:c257:e2:D	FALA:PlayerCharacter	Tem um presente com cara de romântico aqui.
+db:c257:e3:D	FALA:Teacher	<wave>Presente romântico? Criança não tem precisão!<kgwait><br>Deixe aí, por favor! É pro mi corazón!
+db:c257:e4:M	OPCAO	(Deixar o presente.)
+db:c257:e5:M	OPCAO	(Pegar o presente.)
+db:c259:e1:D	FALA:PlayerCharacter	O zelador parece ocupado com o Felix. Acho que consigo surrupiar o sinalizador do bolso dele.
+db:c259:e2:M	OPCAO	(Surrupiar!)
+db:c259:e3:M	OPCAO	Não, obrigado.
+db:c263:e4:D	FALA:PlayerCharacter	Tem um telefone na mesa.
+db:c263:e6:M	OPCAO	(Pegar o telefone.)
+db:c263:e8:M	OPCAO	(Não pegar.)
+db:c267:e1:D	FALA:PlayerCharacter	Está trancada. Acho que preciso de uma chave especial pra abrir.
+db:c267:e2:M	OPCAO	Droga.
+db:c267:e3:M	OPCAO	(Destrancar a porta.)
+db:c269:e1:D	FALA:PlayerCharacter	Pra que uma escola precisaria de um sistema de defesa antimísseis?
+db:c269:e2:M	OPCAO	E por que não?
+db:c269:e3:M	OPCAO	Sei lá.
+db:c269:e4:D	FALA:PlayerCharacter	Não. Não. A minha pergunta é melhor.
+db:c272:e2:D	FALA:PlayerCharacter	É um desenho feito com preguiça.
+db:c272:e3:M	OPCAO	Fraco.
+db:c272:e4:D	FALA:PlayerCharacter	Parece que o desenho escondia esses controlezinhos. O Regis pegou um.
+db:c272:e5:D	FALA:PlayerCharacter	Já peguei tudo que tinha atrás do desenho.
+db:c272:e6:M	OPCAO	(Pegar o outro controlezinho.)
+db:c272:e7:M	OPCAO	(Deixar aqui.)
+db:c272:e8:M	OPCAO	Pegou mesmo?
+db:c272:e9:M	OPCAO	(Ir embora.)
+db:c273:e1:D	FALA:PlayerCharacter	Alguém deixou o cortador de grama aqui fora.
+db:c273:e2:M	OPCAO	(Ligar o cortador.)
+db:c273:e3:M	OPCAO	(Deixar quieto.)
+db:c273:e5:M	OPCAO	(Ligar o cortador.)
+db:c273:e6:M	OPCAO	(Ligar o cortador.)
+db:c273:e7:D	FALA:PlayerCharacter	Joguei o cortador nas pedras. Acho que ele não vai mais funcionar.
+db:c273:e8:M	OPCAO	Que pena.
+db:c274:e2:D	FALA:PlayerCharacter	De todos os parquinhos, esse é o único que eu já vi com defesas funcionando.
+db:c274:e3:M	OPCAO	(Disparar a balista.)
+db:c274:e4:M	OPCAO	(Deixar quieta.)
+db:c274:e5:D	FALA:PlayerCharacter	Eu já disparei a flecha.
+db:c274:e6:M	OPCAO	E como foi divertido.
+db:c274:e7:D	FALA:PlayerCharacter	Tem uma balista aqui... <kgwait>ainda bem que não está carregada.
+db:c274:e8:M	OPCAO	Mas eu queria atirar em alguma coisa.
+db:c275:e1:D	FALA:PlayerCharacter	Tem mais um daqueles coelhinhos esperando ali.
+db:c275:e2:M	OPCAO	Xô, coelhinho!
+db:c275:e3:M	OPCAO	Não tenho medo de coelhinho.
+db:c275:e4:M	OPCAO	Eu temo coelhinhos.
+db:c276:e1:D	FALA:PlayerCharacter	Parece que cortador de grama corta mais do que grama.
+db:c276:e2:M	OPCAO	Acho que a gente já sabia disso.
+db:c279:e1:D	FALA:PlayerCharacter	A Alice está presa neste tubo.<kgwait> Ela está falando alguma coisa, mas eu não consigo ouvir.
+db:c279:e2:M	OPCAO	Que pena.
+db:c279:e4:D	FALA:PlayerCharacter	É um tubo grande e vazio. Imagino que alguma criança já ficou presa aí dentro.
+db:c279:e5:M	OPCAO	Aposta bem segura.
+db:c281:e1:D	FALA:PlayerCharacter	É algum tipo de computador, mas eu não sei usar.
+db:c281:e2:D	FALA:Principal	Tem trava biométrica. Eu conseguiria usar se saísse dessas correntes, mas, fora isso, eu nem me daria ao trabalho.
+db:c281:e3:M	OPCAO	(Nem tentar.)
+db:c282:e2:D	FALA:PlayerCharacter	Este é o feno em que o Kevin estava dormindo no começo do dia.
+db:c282:e3:M	OPCAO	(Revirar o feno.)
+db:c282:e4:M	OPCAO	Que legal.
+db:c282:e5:D	FALA:PlayerCharacter	As páginas que a Alice comentou estão aqui. Tem uns códigos escritos nelas, mas estão todos borrados.
+db:c282:e6:M	OPCAO	Estranho.
+db:c282:e7:D	FALA:PlayerCharacter	Já achei as páginas. Não quero mais ficar revirando o feno do Kevin.
+db:c282:e8:M	OPCAO	Justo.
+db:c283:e1:D	FALA:PlayerCharacter	Esta porta parece levar pra outra parte do laboratório. Está trancada.
+db:c283:e2:M	OPCAO	Claro que está.
+db:c284:e1:D	FALA:PlayerCharacter	Tem uma campainha na parede.
+db:c284:e2:M	OPCAO	(Tocar a campainha.)
+db:c284:e3:M	OPCAO	(Deixar a campainha quieta.)
+db:c285:e2:D	FALA:PlayerCharacter	Tem um bilhete cor-de-rosa na parede. Está totalmente em branco.
+db:c285:e3:M	OPCAO	(Decifrar a página.)
+db:c285:e4:M	OPCAO	Que estranho.
+db:c285:e5:D	FALA:PlayerCharacter	O decodificador da Alice está me deixando ver os desenhos da página.
+db:c285:e6:M	OPCAO	(Ir embora.)
+db:c286:e1:D	FALA:PlayerCharacter	Parece que este botão envia o código.
+db:c286:e6:M	OPCAO	(Enviar o código.)
+db:c286:e8:M	OPCAO	(Não enviar o código.)
+db:c286:e9:D	FALA:PlayerCharacter	Parece que este botão apaga o código.
+db:c286:e11:M	OPCAO	(Apagar o código.)
+db:c286:e12:M	OPCAO	(Não apagar o código.)
+db:c286:e13:M	OPCAO	(Enviar o código.)
+db:c288:e1:D	FALA:PlayerCharacter	Dá pra ver a área na frente da escola por esta janela.
+db:c288:e2:M	OPCAO	Meus olhos funcionam.
+db:c288:e3:M	OPCAO	(Quebrar a janela.)
+db:c289:e1:D	FALA:PlayerCharacter	Parece que o Stevie derrubou a muleta tentando parar o Nugget. Ela ajuda com o corpo quebrado dele, mas talvez possa quebrar outra coisa.
+db:c289:e2:M	OPCAO	(Pegar a muleta.)
+db:c289:e3:M	OPCAO	Eu ando muito bem.
+db:c292:e1:D	FALA:PlayerCharacter	É ketchup!
+db:c292:e2:M	OPCAO	É mesmo!
+db:c292:e3:D	FALA:PlayerCharacter	Eu quero?
+db:c292:e4:M	OPCAO	Sim!
+db:c292:e5:M	OPCAO	Não!
+db:c295:e1:D	FALA:PlayerCharacter	Tem uma pilha gigante de nuggets aqui.
+db:c295:e2:M	OPCAO	Tem mesmo.
+db:c295:e3:M	OPCAO	(Pegar um nugget.)
+db:c295:e4:M	OPCAO	(PEGAR A PILHA INTEIRA!)
+db:c295:e5:D	FALA:PlayerCharacter	Coube tudo na bolsa, não sei como, e ela está levíssima.
+db:c295:e6:M	OPCAO	Os caminhos do Nugget são misteriosos.
+db:c296:e1:D	FALA:PlayerCharacter	Este trampolim dá vista pro parquinho.
+db:c296:e2:M	OPCAO	(Pular.)
+db:c296:e3:M	OPCAO	(Não pular.)
+db:c296:e4:M	OPCAO	(Despejar os nuggets.)
+db:c297:e1:D	FALA:PlayerCharacter	Os nuggets conseguiram amortecer a queda de todo mundo. Isso nunca deixa de me impressionar.
+db:c297:e2:M	OPCAO	(Pegar um nugget.)
+db:c297:e3:M	OPCAO	Uma verdadeira maravilha.
+db:c300:e1:D	FALA:PlayerCharacter	Tem um carrinho de controle remoto logo do lado de fora da jaula. Não consigo alcançar.
+db:c300:e2:M	OPCAO	(Ligar o carrinho.)
+db:c300:e3:M	OPCAO	(Ignorar o carrinho.)
+db:c301:e1:D	FALA:PlayerCharacter	Tem um carrinho de controle remoto no chão aqui.
+db:c301:e2:M	OPCAO	(Ligar o carrinho.)
+db:c301:e3:M	OPCAO	Que divertido.
+db:c301:e7:D	FALA:PlayerCharacter	Paro de pilotar o carrinho?
+db:c301:e8:M	OPCAO	Para.
+db:c301:e9:M	OPCAO	Ainda não.
+db:c302:e1:D	FALA:PlayerCharacter	Eu não entendo o Kevin do jeito que o Nugget entende.
+db:c302:e2:M	OPCAO	Provavelmente é melhor assim.
+db:c304:e1:D	FALA:PlayerCharacter	Esta é a Caverna do Nugget do Amo-
+db:c304:e2:D	FALA:Nugget	NÃO!<kgwait> Esta é uma caverna comum do desespero! O amigo do Nugget que tira gosma e cura veneno não pegou os nuggets.
+db:c304:e3:D	FALA:PlayerCharacter	Esta é uma caverna comum do desespero.

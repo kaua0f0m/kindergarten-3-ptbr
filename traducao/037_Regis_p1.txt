@@ -1,0 +1,200 @@
+db:c44:e6:D	FALA:Regis	É beeeeeem simples, Ms. Applegate. Você só fica sentada aqui e atende o telefone.
+db:c44:e8:D	FALA:Applegate	Certo, mas quando é que eu tenho que gritar com as crianças?
+db:c44:e10:D	FALA:Regis	Não tem! Você só tem que gritar com os pais, se eles ligarem.
+db:c44:e12:D	FALA:Regis	Isso é... <kgwait=0.5>um globo.<kgwait> Você não sabe mesmo o que é isso?
+db:c44:e14:D	FALA:Applegate	Não.
+db:c44:e16:D	FALA:Regis	*Suspiro*... <kgwait=0.5>Bom, se não tiver mais nada, eu tenho umas coisas pra-
+db:c44:e18:D	FALA:Applegate	Só mais uma coisa! Esta bolsa.
+db:c44:e20:D	FALA:Regis	O que tem ela?
+db:c44:e22:D	FALA:Applegate	Tem cheiro de Nugget.
+db:c44:e24:D	FALA:Regis	Deixa aí. Eu cuido disso depois que o sinal tocar. Até logo, Ms. Applegate.
+db:c44:e26:D	FALA:Applegate	Tchauzinho!
+db:c44:e28:D	FALA:Regis	Ah, ótimo. Uma criança na minha sala. Por que você está aqui e não lá fora?
+db:c44:e29:M	OPCAO	Eu comi gosma.
+db:c44:e30:M	OPCAO	Eu tenho um dodói.
+db:c44:e31:M	OPCAO	Ah, é mesmo?!<kgwait> Me diga... <kgwait>como você se sente?
+db:c44:e32:M	OPCAO	Como se eu fosse morrer.
+db:c44:e33:D	FALA:Regis	Argh. Que pena.<kgwait> Muito bem. Vá ver a enfermeira. Ela vai cuidar de você.
+db:c44:e34:M	OPCAO	Tá bom.
+db:c44:e35:D	FALA:Regis	Sim, estou vendo.<kgwait> Tente não sujar tudo de sangue. Já tenho sangue demais pra limp-<kgwait> na verdade, deixa pra lá. Só vá pra enfermeira.
+db:c44:e36:M	OPCAO	Tá bom.
+db:c44:e37:M	OPCAO	Só dando uma olhada.
+db:c44:e38:D	FALA:Regis	Não gosto da sua curiosidade, mas tenho coisas maiores com que me preocupar. Só não toque em nada.
+db:c44:e40:D	FALA:Applegate	Ah, excelente!<kgwait> E que coisa redonda é essa aqui?
+db:c44:e50:D	FALA:Regis	Ah, ótimo. Uma criança no corredor antes do sinal tocar. Por que você está aqui e não lá fora?
+db:c111:e2:D	FALA:Regis	Sim, sim. Eu ia chamar ela agora mesmo.<kgwait> Não, acho que vou só jogar ela lá embaixo, por garantia. Acho que ela não desconfia de nada.
+db:c111:e3:D	FALA:Regis	Vai dar tudo certo. O Kevin era o único que parecia se importar com ela, mesmo.
+db:c111:e4:D	FALA:Regis	Sim, estamos desviando todas as remessas para a Academia, porque duvido que alguém mais esteja confiante em receber alguma depois do que aconteceu esta semana.
+db:c111:e5:D	FALA:Regis	Ei! Nada de crianças aqui na hora do almoço! Volta pro almoço!
+db:c111:e7:M	OPCAO	Tá bom.
+db:c111:e10:D	FALA:Regis	Muito bem. Vou tirar a Alice do caminho agora e cuidar do Kevin depois da aula. Deixe os transportes prontos. Boa sorte.
+db:c111:e11:M	OPCAO	Interessante.
+db:c111:e31:D	FALA:Regis	Atenção! Por favor, mandem a Alice para a sala do diretor! Alice na sala do diretor imediatamente! Obrigado!
+db:c111:e33:D	FALA:Alice	Hummm... <kgwait>oi, Regis.
+db:c111:e34:D	FALA:Regis	É DIRETOR Regis.<kgwait> Por favor, entre, Alice.
+db:c111:e35:D	FALA:Alice	Do que se trata? Eu fiz alguma coisa errada?
+db:c111:e36:D	FALA:Regis	Não, não-<kgwait> Bom, na verdade, sim, mas não se preocupe. Estou prestes a consertar tudo.
+db:c111:e37:D	FALA:Alice	Consertar o quê?
+db:c111:e38:D	FALA:Regis	Só vou digitar o código aqui. Bip bup bup bop bup bup bip.
+db:c111:e40:D	FALA:Regis	Pronto. Feito. Agora vou ver se meu colega está pronto para a remessa.
+db:c111:e42:D	FALA:Regis	Hummm...<kgwait> Que estranho. O fosso devia abrir quando eu faço isso.<kgwait> Fazer o quê. Hora do plano B.
+db:c111:e43:D	FALA:Alice	Do que você está falando?
+db:c111:e44:D	FALA:Regis	Bip bup bup bup bup bop.
+db:c111:e46:D	FALA:Alice	O que-?! Que raios é essa coisa horrível?!
+db:c111:e47:D	FALA:Regis	Só uma coisinha que a gente preparou no laboratório. Chamamos ele de Booboo. 
+db:c111:e48:D	FALA:Alice	O que ele vai fazer comigo?
+db:c111:e49:D	FALA:Regis	<voffset=0.5em>Booboo... </voffset><kgwait> <size=100>MATA!</size>
+db:c111:e51:D	FALA:Alice	<size=100>AAAAAHHHH!!! SOCORRO!!!</size>
+db:c111:e52:M	OPCAO	(Usar o controle remoto.)
+db:c111:e53:M	OPCAO	Vamos ver no que isso vai dar.
+db:c111:e54:D	FALA:Regis	O que significa isso?!<kgwait> Booboo! Mata ela!
+db:c111:e55:D	FALA:Alice	Eu sempre soube que você era um nojento!<kgwait> Vou dar o fora daqui!
+db:c111:e57:D	FALA:Regis	Levanta, Booboo!<kgwait> Ela está fugindo!<kgwait> Atrás dela!
+db:c111:e59:D	FALA:Regis	Não! Não derruba a-<kgwait> *Suspiro*<kgwait> Deixa pra lá. Cachorro idiota.
+db:c111:e60:D	FALA:Regis	Parece que vou dar uma voltinha pelo escorregador. Só preciso pegar os controlezinhos.
+db:c111:e61:D	FALA:Regis	Bip bup bup bop bup bup bop.
+db:c111:e63:D	FALA:Regis	Pronto. Agora é só fechar isto pra-
+db:c111:e64:D	FALA:Applegate_Lunch	Hum... <kgwait>Seu Diretor?
+db:c111:e65:D	FALA:Regis	Hã? O quê? O que foi?
+db:c111:e66:D	FALA:Applegate_Lunch	Acho que o seu cachorro precisa fazer xixi.
+db:c111:e67:D	FALA:Regis	Do que você está falando?
+db:c111:e68:D	FALA:Applegate_Lunch	Ele está arranhando a porta do parquinho.
+db:c111:e69:D	FALA:Regis	Ah, é mesmo!<kgwait> A gente nunca instalou aquelas portinhas de cachorro.<kgwait> Vou soltar ele.<kgwait> Por favor, volte para o refeitório.
+db:c111:e70:D	FALA:Applegate_Lunch	Tá bom. Tchauzinho!
+db:c111:e72:D	FALA:Regis	Pronto. Isso está resolvido.<kgwait> Agora uma voltinha pelo escorregador pra cuidar do Kevin.
+db:c111:e73:D	FALA:Regis	Pronto. Agora é só fechar isto pra ninguém pegar o que sobrou.
+db:c111:e74:D	FALA:Regis	Vou ganhar um bônus e tanto por tudo isso. 
+db:c114:e1:D	FALA:Regis	A-HÁ! Está nesta sala!
+db:c114:e4:D	FALA:Regis	Eu lembro de você. Você estava na sala enquanto eu falava no telefone! Deve ter afanado as chaves enquanto eu não estava olhando!
+db:c114:e5:M	OPCAO	Não peguei, não.
+db:c114:e6:M	OPCAO	Você me pegou.
+db:c114:e7:D	FALA:Regis	Hmmmm...<kgwait> o rastreador parece ter apagado. O que você fez com ele?
+db:c114:e8:D	FALA:Carla	Ele não fez nada com ele. A gente não está com as suas chaves idiotas.
+db:c114:e9:D	FALA:Regis	É mesmo?<kgwait> Bom, você vai pra Sala de Estudos mesmo assim!
+db:c114:e10:M	OPCAO	Quê? Por quê?
+db:c114:e11:D	FALA:Regis	Porque você nem devia estar na sala da diretoria.<kgwait> Aproveite seu tempo na biblioteca.
+db:c114:e12:M	OPCAO	Ah, que saco.
+db:c114:e14:D	FALA:Regis	O que está acontecendo aqui?<kgwait> Cadê as minhas chaves?
+db:c114:e15:D	FALA:Regis	Eu sabia!<kgwait> Sabe o que acontece com crianças que roubam de mim?!
+db:c114:e16:M	OPCAO	Vão pra Sala de Estudos?
+db:c114:e17:D	FALA:Regis	Elas vão conhecer o Kevin.
+db:c114:e18:M	OPCAO	Quem é Kevin?
+db:c114:e19:D	FALA:Janitor	Relaxa, chefe. Eu que mandei esse pirralho buscar elas pra mim. Tenho que entrar no depósito pra enfrentar o jacaré.
+db:c114:e20:D	FALA:Regis	Entendo. <kgwait>De qualquer jeito, crianças não deviam roubar coisas de mim.<kgwait> Você vai pra Sala de Estudos.
+db:c114:e21:D	FALA:Player	Ah, que saco.
+db:c114:e22:D	FALA:Regis	Agora vá destrancar a porta e devolva elas. Tenho assuntos a resolver.
+db:c114:e23:D	FALA:Janitor	Pode deixar, chefia.
+db:c114:e24:D	FALA:Regis	Eu lembro de você. Você estava na sala enquanto eu falava no telefone! Deve ter afanado as chaves enquanto eu não estava olhando!
+db:c163:e2:D	FALA:Regis	Caramba!<kgwait> Onde ela guarda aquele antídoto? <kgwait>Um dos novatos virou um Kev-
+db:c163:e3:D	FALA:Regis	Ei! O que você está fazendo aqui?! 
+db:c163:e4:M	OPCAO	Só de bobeira.
+db:c163:e5:D	FALA:Regis	Você não ouviu nem viu nad-<kgwait> Deixa pra lá.<kgwait> Só vá pra Sala de Estudos.
+db:c163:e6:M	OPCAO	Eu não tenho Sala de Estudos.
+db:c163:e7:D	FALA:Regis	Agora tem.<kgwait> Fora daqui!
+db:c163:e8:M	OPCAO	Chato.
+db:c167:e2:D	FALA:Regis	Vai embora! Tem gente aqui!
+db:c167:e3:M	OPCAO	O zelador precisa de uma chave.
+db:c167:e4:M	OPCAO	(Ir embora.)
+db:c167:e5:D	FALA:Regis	E daí? Ele mesmo pode pegar.
+db:c167:e6:M	OPCAO	Ele não sabe onde está.
+db:c167:e7:D	FALA:Regis	*suspiro* Ele só precisa-<kgwait> Na verdade, antes de eu te contar, vá buscar papel higiênico pra mim.
+db:c167:e8:M	OPCAO	Sério?
+db:c167:e9:D	FALA:Regis	Sim, sério!<kgwait> Esta cabine está sem.
+db:c167:e10:M	OPCAO	Onde tem?
+db:c167:e11:D	FALA:Regis	A enfermeira costuma guardar um pouco a mais na sala dela. Agora vá buscar!
+db:c167:e12:M	OPCAO	Tá bom.
+db:c167:e13:M	OPCAO	Eu de novo.
+db:c167:e14:D	FALA:Regis	Ah, que bom. Está com o papel higiênico?
+db:c167:e15:M	OPCAO	Aham.
+db:c167:e16:D	FALA:Regis	Então anda logo e joga aqui!
+db:c167:e17:M	OPCAO	Lá vai!
+db:c167:e18:M	OPCAO	Ainda não.
+db:c167:e19:D	FALA:Regis	Anda logo! Você está demorando uma eternidade!
+db:c167:e20:M	OPCAO	Onde ele estaria?
+db:c167:e21:M	OPCAO	Tá, tá.
+db:c167:e22:D	FALA:Regis	Até que enfim! Credo, vocês crianças são lentas.
+db:c167:e23:M	OPCAO	Então, sobre a chave...
+db:c167:e24:D	FALA:Regis	Tá, tá. Só diga pra ele executar a manobra de zelador 17. Ele vai saber o que significa.
+db:c167:e25:M	OPCAO	17. Entendi.
+db:c167:e26:D	FALA:Regis	Obrigado pelo papel higiênico, mas um pouco de privacidade seria bom!
+db:c167:e27:M	OPCAO	Ah, é.
+db:c176:e2:D	FALA:Regis	Só pra deixar claro,<kgwait> você já fez isso antes?
+db:c176:e3:D	FALA:Janitor	Ah, claro!<kgwait> Um monte de vezes! Deixa comigo, chefe!<kgwait> Eu dou um jeito nela num instante!
+db:c176:e4:D	FALA:Regis	Obrigado.<kgwait> Agora, se me der licença, tenho outros assuntos para resolver agora.
+db:c176:e6:D	FALA:Regis	Atenção! Por favor, mandem a Alice para a sala do diretor! Alice na sala do diretor imediatamente! Obrigado!
+db:c212:e2:D	FALA:Regis	<size=100>VOLTA AQUI!!</size>
+db:c212:e3:D	FALA:Regis	Argh!<kgwait> Coelhos idiotas!<kgwait> Você não pode se esconder aí pra sempre, mocinha!
+db:c212:e5:D	FALA:Regis	Quase peguei ela.<kgwait> Uma hora eu pego.
+db:c212:e6:M	OPCAO	Quem?
+db:c212:e7:D	FALA:Regis	Parece que uma das suas colegas está matando aula.
+db:c212:e8:M	OPCAO	Entendi.
+db:c212:e9:D	FALA:Regis	Ei!<kgwait> É o sinal!<kgwait> Não vou deixar mais nenhum aluno matar aula. Pra dentro!
+db:c212:e10:M	OPCAO	(Entrar.)
+db:c212:e11:D	FALA:Regis	Bom garoto, Booboo.<kgwait> Uma hora ela tem que sair.<kgwait> Vou cuidar do Kevin. Trate de comer ela inteirinha.
+db:c212:e13:D	FALA:Nugget	Licença pro Nugget. Perdão pro Nugget.
+db:c212:e14:D	FALA:Regis	Ei!<kgwait> Aonde você pensa que vai?!
+db:c212:e15:D	FALA:Nugget	O Nugget está muito atrasado pro encontro com a linda Lily!<kgwait> Por favor, desculpe o Nugget!<kgwait>
+db:c212:e16:D	FALA:Regis	Mas- mas-<kgwait> Os coelhos!<kgwait> Por que os coelhos não estão comendo eles?
+db:c212:e18:D	FALA:Nugget	Xô, coelhinho.
+db:c212:e20:D	FALA:Regis	Ei, você!
+db:c212:e21:M	OPCAO	Eu?
+db:c212:e22:D	FALA:Regis	É!<kgwait> Você é um dos novatos, né?
+db:c212:e23:M	OPCAO	Acho que sim.
+db:c212:e24:D	FALA:Regis	Bom, eu sou o diretor aqui e você tem que fazer o que eu mando! Uns amigos seus estão nesta árvore. Entra aí e manda eles saírem!
+db:c212:e25:M	OPCAO	Eu já ia entrar aí mesmo.
+db:c212:e26:M	OPCAO	E se eu não for?
+db:c212:e27:D	FALA:Regis	Tá vendo o que eu estou segurando?
+db:c212:e28:M	OPCAO	Sei o que é um esfregão.
+db:c212:e29:D	FALA:Regis	Ótimo. Agora entra aí e faz eles saírem!
+db:c212:e30:M	OPCAO	Justo.
+db:c212:e31:D	FALA:Regis	Ótimo!<kgwait> Vou ficar esperando aqui fora.
+db:c212:e32:M	OPCAO	Por que você não vai?
+db:c212:e33:D	FALA:Regis	Eu sou adulto!<kgwait> Eu não fico rastejando dentro de árvore!<kgwait> E não sou muito fã dos coelhos. Eles podem ser meio... cruéis. Agora anda!
+db:c212:e34:M	OPCAO	Claro.
+db:c212:e35:D	FALA:Regis	Entra aí e faz essas crianças saírem!<kgwait> E cuidado com os coelhos.
+db:c212:e36:M	OPCAO	Tá, tá.
+db:c212:e45:D	FALA:Regis	E aí?<kgwait> Cadê eles?
+db:c212:e46:M	OPCAO	Ainda não falei com eles.
+db:c212:e47:D	FALA:Regis	Então volta lá pra dentro! Vai! 
+db:c212:e48:M	OPCAO	Tá, tá.
+db:c212:e49:D	FALA:Regis	Vi que o esquisito saiu. E a menina?
+db:c212:e50:M	OPCAO	Ela não vem.
+db:c212:e51:D	FALA:Regis	Droga!<kgwait> Eu ia ganhar um bônus com certeza se conseguisse pegar-<kgwait> Deixa pra lá. Vai com o seu amigo esquisito. O sinal já vai tocar.
+db:c212:e52:M	OPCAO	(Ir embora.)
+db:c212:e53:D	FALA:Regis	Só vai embora. Eu dou um jeito de tirar ela de lá.
+db:c212:e54:D	FALA:Regis	AAAAHHH!!<kgwait> Pássaro idiota!<kgwait> Xô!<kgwait> Sai de cima de mim!<kgwait> Ai!<kgwait> Corvídeo inútil!
+db:c212:e55:D	FALA:Regis	<size=100>RÁÁÁ!!</size>
+db:c212:e57:D	FALA:Regis	Credo, isso doeu mesmo!<kgwait> Lembrete... <kgwait>tirar os apêndices afiados dos experimentos fracassados. Tomara que a enfermeira tenha ataduras à mão.
+db:c212:e59:D	FALA:Regis	Bom garoto, Booboo! Mantenha ele longe daquela arma! Estou quase na mira!
+db:c212:e60:D	FALA:Nugget	Não, cachorro mau!<kgwait> O Nugget estava tentando ajudar você como ajudou o Passarinho e o Guppy! O Nugget pode te dar uma vida além da gosma!
+db:c212:e61:D	FALA:Regis	O que é isso?<kgwait> Você!<kgwait> A criança que roubou a arma antigosma!
+db:c212:e62:M	OPCAO	Como você sabe?
+db:c212:e63:D	FALA:Regis	Eu tenho câmeras apontadas pra vitrine do laser 24 horas por dia!<kgwait> Eu ia mandar o Booboo te caçar depois que ele terminasse aqui, mas acho que eu mesmo posso resolver isso!
+db:c212:e64:M	OPCAO	Ih, ferrou.
+db:c212:e65:D	FALA:Regis	Crianças miseráveis com esse pássaro miserável!
+db:c212:e66:D	FALA:Regis	Booboo!<kgwait> Pega esse moleque aqui quando acabar com aquele ali! Vou dar o fora antes que aquele pássaro volte!
+db:c212:e68:D	FALA:Regis	Ah, não vai, não! Você não vai fugir de mim!<kgwait> KAWBUMBA!!
+db:c212:e69:M	OPCAO	Você não pode me parar-
+db:c212:e70:D	FALA:Regis	Rá! Agora estou na mira!<kgwait> KABUMBA!!
+db:c212:e71:M	OPCAO	Você não pode me parar-
+db:c212:e72:D	FALA:Regis	Ah, não vai, não! Você não vai fugir de mim!
+db:c212:e73:M	OPCAO	Você não pode me parar-
+db:c212:e75:D	FALA:Regis	Ei!<kgwait> Nada de crianças no parquinho na hora do almoço!<kgwait> Volta pra dentro!
+db:c212:e76:M	OPCAO	O que você está fazendo aqui fora?
+db:c212:e77:M	OPCAO	Tá bom.
+db:c212:e78:D	FALA:Regis	Não é da sua conta!<kgwait> Pra dentro! Já!
+db:c212:e79:D	FALA:Regis	Ei!<kgwait> Não preciso de mais crianças escondidas em árvores. Fica longe daqui!
+db:c212:e80:M	OPCAO	Tá bom.
+db:c238:e2:D	FALA:Regis	Muito bem, Sr. Scippio. Chega. O que está acontecendo com este garoto?
+db:c238:e3:D	FALA:Scippio	Nada, senhor. A gente só estava-
+db:c238:e4:D	FALA:Regis	Me poupe, seu velho pinguço. Eu ouvi você contando pra ele dos meus planos para a Alice. Você sabe que não podemos permitir isso.
+db:c238:e5:D	FALA:Scippio	Desculpe, senhor. Não vai se repetir.
+db:c238:e6:D	FALA:Regis	Não, não vai. E só pra garantir que não fiquem pontas soltas.
+db:c278:e2:D	FALA:Regis	Isso, Kevin.<kgwait> Com calma. Nada de movimentos bruscos.
+db:c278:e3:D	FALA:Principal	Você não vai se safar dessa!<kgwait> Este laboratório foi feito para impedir mutações de gosma, não para causá-las!
+db:c278:e4:D	FALA:Regis	Você pensa pequeno demais, David.<kgwait> É por isso que agora quem manda sou eu.<kgwait> O Kevin com certeza vai me render outra promoção!
+db:c278:e5:D	FALA:Principal	Você é um monstro, Regis. Um MONSTRO!!
+db:c278:e6:D	FALA:Regis	Na verdade, o monstro agora é o Kevin.<kgwait> Enfim, foi bom botar o papo em dia, David. Pena que você não pode vir comigo.
+db:c278:e7:D	FALA:Principal	Não faça isso.
+db:c278:e8:D	FALA:Regis	Tarde demais.<kgwait> Já programei o núcleo de gosma para sobrecarregar depois que eu sair. Não quero deixar nenhuma prova.
+db:c278:e9:D	FALA:Regis	Vou ligar o piso elétrico aqui também, só pra garantir. Sei que você tem uns truques na manga, então não vou arriscar.

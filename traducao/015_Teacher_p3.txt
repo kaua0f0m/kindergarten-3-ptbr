@@ -1,0 +1,200 @@
+db:c97:e83:D	FALA:Teacher	<wave>No pátio tem flores, tem flor de montão.<kgwait><br>Crescem à beça porque a Emmy cuida com atenção.</wave>
+db:c97:e85:M	OPCAO	Peguei as coisas.
+db:c97:e86:D	FALA:Teacher	<wave>Ah, que maravilha! Você cumpriu sua missão!<kgwait><br>Todos aos seus lugares! Vai começar a apresentação!</wave> 
+db:c97:e99:D	FALA:Teacher	<wave>Sim, como você diz: 'Que pena. Que chato.'<kgwait><br>Quem não recruta é expulso da escola no ato!</wave> 
+db:c97:e100:M	OPCAO	Expulso?
+db:c97:e101:D	FALA:Teacher	<wave>Expulso. Jogado fora. É tudo igual, meu bem.<kgwait><br>Na queda, saiba que a culpa não é de mais ninguém!</wave>
+db:c97:e102:M	OPCAO	Você disse jogado?
+db:c98:e2:D	FALA:Teacher	<wave>Sair daqui,<kgwait> não, não, não.<kgwait><br>Só se tiver peça; sem peça, não tem permissão!</wave>
+db:c98:e3:M	OPCAO	Tá bom.
+db:c98:e7:D	FALA:Teacher	<wave>Se vai buscar as coisas, não arrume confusão.<kgwait><br>Pegue este passe do corredor e volte rapidão!
+db:c98:e8:M	OPCAO	Pode deixar.
+db:c98:e10:D	FALA:Teacher	<wave>Pode sair da aula, não sou de prender ninguém.<kgwait><br>Pegue o passe e ache quem faça a avó da Chapeuzinho, meu bem!</wave> 
+db:c98:e11:M	OPCAO	Deixa comigo.
+db:c98:e13:M	OPCAO	Vou ficar aqui.
+db:c98:e14:D	FALA:Teacher	<wave>Você fez o papel do João muito bem, que beleza!<kgwait><br>Tome um passe, mas volte quando bater o sinal, com certeza!</wave>
+db:c98:e15:M	OPCAO	Beleza.
+db:c98:e16:M	OPCAO	Vou ficar aqui.
+db:c98:e18:D	FALA:Teacher	<wave>Pode sair. Sou moderna. Sou legal.<kgwait><br>Mas antes, pelo menos pegue a coroa real!</wave>
+db:c98:e19:M	OPCAO	Já tô adiantado.
+db:c98:e20:M	OPCAO	Tá bom.
+db:c98:e21:D	FALA:Teacher	<wave>Ah, esplêndido! Só não arrume confusão! Agora pegue este passe do corredor e volte rapidão!</wave>
+db:c98:e22:D	FALA:Teacher	<wave>Que bom que você está animado pra recrutar o pessoal.<kgwait><br>Mas antes de ir, pegue o machado, pelo menos, afinal!</wave>
+db:c98:e23:M	OPCAO	Certo.
+db:c98:e24:M	OPCAO	Tô sangrando.
+db:c98:e25:D	FALA:Teacher	<wave>Sangrar não é desculpa pra matar a lição.<kgwait><br>Você fica aqui. E nada de malcriação!
+db:c98:e26:M	OPCAO	(Não ser malcriado.)
+db:c98:e27:D	FALA:Teacher	<wave>Pode sair da aula, vai ser bem bacana.<kgwait><br>Pegue o passe e ache um lençol vermelho de cama!</wave> 
+db:c98:e28:M	OPCAO	Beleza.
+db:c99:e2:D	FALA:Felix	*Aham*...<kgwait> Todas as outras crueldades consentem. Mas hei de ver a vingança alada alcançar tais filhos.
+db:c99:e3:D	FALA:Nugget	O menino rico não verá. Sobre os olhos dele, Nugget põe sua garra!
+db:c99:e5:D	FALA:Felix	<size=100>UAAAAAAHHHHH!!!</size>
+db:c99:e6:D	FALA:Felix	Para, para! Era pra fingir! Meu olho!
+db:c99:e7:D	FALA:Cindy	Cala a boca, Ted!<kgwait> É a minha fala!
+db:c99:e8:D	FALA:Teacher	<wave>Seu olho vai ser limpo, tratado e tapado, enfim!<kgwait><br>Agora, pelo bem do teatro, leve a cena até o fim!</wave>
+db:c99:e9:D	FALA:Cindy	É! Tá, hmmm...<kgwait> Um lado vai zombar do outro! O outro também!
+db:c99:e10:D	FALA:Felix	<size=100>PERA, O QUÊ?!</size>
+db:c99:e11:D	FALA:Nugget	<size=100>NUGGET EXIGE GELEIA!!</size>
+db:c99:e12:D	FALA:Teacher	<wave>A fala certa é "Fora, vil geleia"...<kgwait><br>Mas a sua leitura também foi uma boa ideia.</wave>
+db:c99:e14:D	FALA:Felix	<size=100>AAAAAAHHH!</size>
+db:c99:e15:D	FALA:Felix	Vocês vão pagar por isso! Vou gastar cada centavo da minha fortuna para-
+db:c99:e16:D	FALA:Cindy	Ted, se você não parar de atropelar minhas falas, eu atropelo a sua cara!
+db:c99:e17:D	FALA:Cindy	*Aham*... <kgwait>Joguem-no para fora dos portões e que ele vá farejando até o recreio!
+db:c99:e18:D	FALA:Cindy	Nossa, esse tal de Shakespada era bem pesado.
+db:c99:e19:D	FALA:Felix	Quem pensar em--<kgwait> Espera, você não vai mesmo cravar a garra no meu-
+db:c99:e20:D	FALA:Teacher	<wave>Foi esplêndido! Que espetáculo, que emoção!<kgwait><br>Que atores talentosos! Bravo! Bravo! Que perfeição!
+db:c99:e21:D	FALA:Teacher	<wave>Só falta uma coisa agora, que emoção.<kgwait><br>Venham à frente e façam uma reverência, então!</wave>
+db:c99:e23:D	FALA:Cindy	Cala a boca, Ted!<kgwait> É a minha- *argh*<kgwait>nossa. Eu só-<kgwait> Eu não tô me sentindo bem.
+db:c99:e24:D	FALA:Felix	Claro que não!<kgwait> É a culpa!<kgwait> Meu olho! Meu pobre-
+db:c99:e25:D	FALA:Cindy	Não, com certeza não é culpa. Acho que eu vou-
+db:c101:e2:D	FALA:Teacher	Espero que esteja pronto, porque eu chego quente! Minhas rimas são fogo! Vou tostar esse pirralho de repente!
+db:c101:e3:M	OPCAO	Vai, pode mandar ver, sem temor. Isso não vai trazer de volta o Sr. McLemore.
+db:c101:e4:M	OPCAO	Só isso? Que rima chocha e mixa. Por isso foi embora o Sr. Morhovich.
+db:c136:e1:D	FALA:Teacher	<wave>O dia ainda não acabou, não!<kgwait><br>Vão correr e brincar com animação!</wave>
+db:c136:e2:M	OPCAO	Se é o jeito.
+db:c149:e7:D	FALA:Teacher	<wave>Vamos ver a Mágica! A Mágica que mora na lixeira!<kgwait><br> E ela realiza o desejo de quem pedir, de qualquer manei-</wave>
+db:c149:e8:D	FALA:Teacher	<wave>Parem!<kgwait> Que foi? Alguém quebrou a bacia?<kgwait><br> Aqui não é teatro amador! Nada de andar! Saltitem com alegria!</wave>
+db:c149:e9:D	FALA:Teacher	<wave>E vamos ver a Mágica! A Mágica do fedor de matar!<kgwait><br>E ela vai dar coisas boas pra todos, senão eu vou chorar!</wave>
+db:c150:e2:D	FALA:Teacher	<wave>O show acabou! Já pra casa, é o rumo!<kgwait><br>Antes de ir, deixa eu te dar um tomo!</wave>
+db:c150:e3:M	OPCAO	Um tomo?
+db:c150:e4:M	OPCAO	Forçando a rima, hein...
+db:c150:e5:D	FALA:Teacher	<wave>Sim! Um tomo! Um livro cheio de peças, um montão!<kgwait><br>Por favor, aceite antes da nossa separação!</wave>
+db:c150:e6:D	FALA:Teacher	<wave>Foi um dia longo pra nós dois, que cansaço!<kgwait><br>Então cala a boca, raios, e cada um segue seu passo!</wave>
+db:c150:e7:M	OPCAO	Oba. Mais peças.
+db:c150:e8:D	FALA:Teacher	</wave>Temos tantas outras peças pra fazer, que alegria!<kgwait><br>Chapeuzinho Vermelho e Romeu e Julieta, quem diria!</wave>
+db:c150:e9:M	OPCAO	Mal posso esperar.
+db:c150:e10:M	OPCAO	Tá. Que tomo é esse?
+db:c150:e12:D	FALA:Teacher	<wave>Ah, que horror! *soluço*<kgwait> Que loucura, meu Deus!<kgwait><br>Ele nunca me disse que tinha um- um- um filho seu!</wave>
+db:c150:e13:M	OPCAO	Você tá bem?
+db:c150:e14:D	FALA:Teacher	<wave>Não liga pra mim! *soluço* É só um chilique, tá?<kgwait><br>Num minutinho eu volto pra aula, já!</wave>
+db:c150:e15:M	OPCAO	O que é essa caixa?
+db:c150:e16:M	OPCAO	(Deixar ela chorar.)
+db:c150:e17:M	OPCAO	(Deixar ela chorar.)
+db:c150:e18:D	FALA:Teacher	<wave>Não é nada! Nada mesmo! *soluço*<kgwait> Isso passa, já, já.<kgwait><br>Agora me deixe em paz e volte pra sala, vá!</wave>
+db:c150:e19:M	OPCAO	(Deixar ela chorar.)
+db:c150:e20:D	FALA:Teacher	<wave>AAAAAAAAAHHHHH!!!<br><kgwait>UAAAAAAAHHHHH!!!<wave>
+db:c150:e21:D	FALA:Teacher	<wave>Ai, que dor! Que sofrimento! Que fogaréu!<kgwait><br>Alguém me salve, por favor, antes que eu vá pro céu!!</wave>
+db:c150:e22:D	FALA:Agnes	Ih... <kgwait>é... hehehe. Parece que eu exagerei um pouquinho nesse feitiço.
+db:c150:e23:M	OPCAO	Jura?
+db:c150:e24:D	FALA:Agnes	Bom, parece que vou ter que achar outra sarjeta pra me enfiar.<kgwait> Esses canos devem dar em algum lugar.<kgwait> Adeus!
+db:c150:e25:M	OPCAO	Hã... tchau.
+db:c150:e26:D	FALA:Teacher	<wave>Mas tanta dor me deixou por um fio, que horror!<kgwait><br>Vou atrás do Scippio, que eu preciso de um licor!</wave>
+db:c150:e27:M	OPCAO	Sobre aquela caixa-
+db:c150:e28:D	FALA:Teacher	<wave>Sem tempo pra conversa! Sinto a adrenalina a mil!<kgwait><br>Preciso encher a cara antes que a dor me pegue, viu!</wave>
+db:c150:e29:M	OPCAO	Mas-
+db:c150:e30:D	FALA:Teacher	<wave>Ah, doce alívio! Tava tudo tão ruim, tão feio!<kgwait><br>Ainda bem que esta escola tem um chuveiro aleatório no meio!</wave>
+db:c150:e31:M	OPCAO	Ainda bem.
+db:c150:e32:D	FALA:Teacher	<wave>NÃÃÃÃÃÃO! Não me deixe! Não aguento esse destino!<kgwait><br>Se eu tiver que virar cinza... <kgwait>vamos juntos, menino!
+db:c150:e33:M	OPCAO	Eu preferia que a gente não-
+db:c150:e34:D	FALA:Teacher	<wave>Eu queimei! Torrei! Gritei! Chorei sem parar!<kgwait><br>Você vai ter que vir comigo... pro outro lado de lá!</wave>
+db:c150:e35:M	OPCAO	Eu preferia não-
+db:c150:e36:D	FALA:Teacher	<wave>*snif* Ele devia ter contado! Já amou outra antes de mim!<kgwait><br>Será que estou pronta pra ser madrasta, assim?</wave>
+db:c150:e39:D	FALA:Teacher	<wave>Pronto! Chega! Não vou mais perder a calma.<kgwait><br>Vou aguentar o dia e ligar pra ele depois da aula!</wave>
+db:c150:e40:M	OPCAO	É assim que se fala.
+db:c182:e38:M	OPCAO	(Cantar o lema.)
+db:c182:e39:D	FALA:Teacher	<wave>Amamos nossa escolinha! Um cuida do outro, é o que há. E a gente não vai ter medo quando monstro atacar.</wave>
+db:c182:e40:M	OPCAO	Monstros?
+db:c182:e41:D	FALA:Teacher	<wave>E mesmo que a gente morra e num saco vá parar!</wave>
+db:c182:e42:M	OPCAO	Não quero morrer.
+db:c182:e43:D	FALA:Teacher	<wave>Um patinho morre com honra, e um...</wave>
+db:c182:e44:M	OPCAO	Não quero ser pato.
+db:c182:e45:D	FALA:Teacher	<size=100><wave>QUÁ QUÁ QUÁ!!!</wave></size>
+db:c182:e46:D	FALA:Teacher	<wave>Que encantador! E que profundo, que primor! Adoro quando as crianças cantam! É tão encantador!
+db:c182:e47:M	OPCAO	Você usou 'encantador' duas vezes.
+db:c182:e48:M	OPCAO	Muito encantador.
+db:c182:e49:M	OPCAO	Não vejo crime nenhum, afinal! Viver falando em rima não é nada banal!
+db:c182:e50:D	FALA:Teacher	<wave>Isso aqueceu meu coração, lá no fundo, bem lá!<kgwait> Raios, eu nem ligaria se você saísse daqui já!
+db:c182:e51:M	OPCAO	Talvez eu saia.
+db:c182:e52:M	OPCAO	Beleza, mas não ligo, com certeza.
+db:c182:e53:D	FALA:Teacher	<wave>É um desafio de língua e de esperteza, então? Vamos fazer uma batalha de rap, seu pirralho bobão?</wave>
+db:c182:e54:M	OPCAO	Fechado, seu tapado.
+db:c182:e55:M	OPCAO	Eu tenho cinco anos.
+db:c182:e56:M	OPCAO	A gente nunca devia fazer batalha de rap.
+db:c182:e57:D	FALA:Teacher	<wave>Foi o que pensei. Ninguém me vence, é fato. Agora relaxe e sente no seu lugar, no ato.</wave>
+db:c182:e58:M	OPCAO	Aqui não tem cadeira, mas tá bom.
+db:c182:e59:D	FALA:Teacher	<wave>Está lançado! Rima contra destreza! Batalha no RECREIO, com certeza!</wave>
+db:c182:e60:M	OPCAO	Por que não já, vaca fraca?
+db:c182:e61:M	OPCAO	Adeus, Dona L.
+db:c182:e62:D	FALA:Teacher	<wave>Pra você ter tempo de se preparar direito! Se quer me vencer, tem que estar atento, de qualquer jeito.</wave>
+db:c183:e97:D	FALA:Teacher	<wave>Deixa eu adivinhar: o Davey tá de implicância, é?<kgwait><br>E quer dar o Guppy de comida pro jacaré?</wave>
+db:c183:e98:M	OPCAO	Mais ou menos.
+db:c183:e99:D	FALA:Teacher	<wave>*Suspiro*<kgwait> Acho que ninguém se apegou ainda, não é, gente?<kgwait><br>Vou ter que arrumar outro bichinho da turma, novamente.</wave>
+db:c183:e100:M	OPCAO	Isso é um sim?
+db:c183:e101:D	FALA:Teacher	<wave>Sim, pode levar. Adeus, Guppyzinho.<kgwait><br>Quem sabe da próxima vez a turma ganha um cachorrinho.</wave>
+db:c183:e102:M	OPCAO	(Pegar o peixe.)
+db:c186:e2:D	FALA:Teacher	<wave>Não sei como alimentar essa multidão!<kgwait><br>Cadê a merendeira?! Isso é função dela, então!
+db:c186:e3:M	OPCAO	Você matou ela.
+db:c186:e4:D	FALA:Teacher	<wave>Querer sair não é crime, eu sei!<kgwait><br>Mas um de cada vez é o que eu deixarei!</wave>
+db:c186:e5:M	OPCAO	Tá bom.
+db:c186:e6:D	FALA:Teacher	<wave>Fico feliz que você queira ficar aqui atrás comigo, querido,<kgwait><br>Mas do outro lado destas mesas é o seu lugar devido!</wave>
+db:c186:e7:M	OPCAO	Certo.
+db:c186:e8:D	FALA:Teacher	<wave>Como ninguém mais está correndo por aí,<kgwait><br>Não me importo de deixar você sair daqui.</wave>
+db:c186:e9:M	OPCAO	Valeu.
+db:c186:e10:D	FALA:Teacher	<wave>Foi isso que aconteceu. Por isso eu choro e grito.<kgwait><br>O que eu faço? Como resolvo esse conflito?</wave>
+db:c186:e11:D	FALA:Cindy	É óbvio. Ele é rico. Dá um jeito.
+db:c186:e12:D	FALA:Teacher	<wave>Mas e o amor? E a confiança, afinal?<kgwait><br>Isso importa! Com certeza, é fundamental!</wave>
+db:c186:e13:D	FALA:Cindy	Tá, mas se ele é rico, tem uma boa chance de poder contratar gente pra não ir pra cadeia.
+db:c186:e14:D	FALA:Teacher	<wave>Acho que nossas visões e problemas não são iguais, não.<kgwait><br>Acho seu conselho ruim e sem noção!</wave>
+db:c186:e15:D	FALA:Cindy	É, bom, não sou eu a adulta perguntando pra uma criança de cinco anos como lidar com ser a outra.
+db:c186:e16:D	FALA:Nugget	Nugget conhece os caminhos do amor!
+db:c186:e17:D	FALA:Teacher	<wave>Ah... <kgwait>já que estou raspando o fundo do tacho, então...<kgwait><br>Por minha conta e risco, ouço o menino-gosma, que remédio, não?</wave>
+db:c186:e18:D	FALA:Nugget	Nugget conquistou o coração da linda Lily abrindo heroicamente um buraco num monstro de gosma nojento.
+db:c186:e19:D	FALA:Teacher	<wave>Reconquistar o coração dele com um feito heroico, com valor?<kgwait><br>Como plano, isso é bem mais completo, sim senhor!</wave> 
+db:c186:e20:D	FALA:Nugget	Nugget fica feliz em ajudar...<kgwait> A moça professora cantarolante tem gosma pro Nugget?
+db:c186:e21:D	FALA:Teacher	<wave>Tenho muito o que pensar! Muita coisa pra ponderar!<kgwait><br>Preciso agir depressa pra minha chance não desperdiçar!
+db:c186:e23:D	FALA:Teacher	<wave>Que emoção! Vocês dois formam um belo par!<kgwait><br>Poder fazer esta peça é coisa rara de se achar!</wave> 
+db:c186:e24:D	FALA:Lily	Tudo pra deixar o Nugget fora da Sala de Estudos. Que cena a gente vai fazer?
+db:c186:e25:D	FALA:Teacher	<wave>A cena em que os dois amantes deste mundo partem, que emoção!<kgwait><br>Romeu é envenenado e Julieta apunhala o próprio coração!</wave>
+db:c186:e26:D	FALA:Lily	Hmmm... <kgwait>tá. Escolha interessante.
+db:c186:e27:D	FALA:Nugget	Nugget morreria com prazer pela linda Lily.
+db:c186:e28:D	FALA:Teacher	<wave>Ah, esplêndido! Ouvir isso me enche de alegria!<kgwait><br>Aqui estão os adereços, pra dar mais verdade à magia!</wave>
+db:c186:e29:D	FALA:Lily	Hã... <kgwait>valeu. Ei.<kgwait> Peraí.<kgwait> Essa faca é de verdade!
+db:c186:e30:D	FALA:Teacher	<wave>Não é maravilhoso? Eu acredito em adereço de verdade, sim!<kgwait><br>Deixa o show melhor! Só não contem pra polícia, enfim!</wave>
+db:c186:e31:D	FALA:Lily	Tá, bom, eu não vou me esfaquear de verdade com isso.
+db:c186:e32:D	FALA:Teacher	<wave>Vai, sim! Porque está na peça, oras!<kgwait><br>E se não fizer, é Sala de Estudos por horas e horas! </wave>
+db:c186:e33:D	FALA:Lily	Você é louca!
+db:c186:e34:D	FALA:Teacher	<wave>Todos aos lugares! Estamos em modo atuação!<kgwait><br>Hora de botar este show em ação!</wave>
+db:c186:e36:D	FALA:Lily	Hmmm... <kgwait>na verdade, posso ter uns minutos pra ensaiar minhas falas? Umas partes são meio difíceis.
+db:c186:e37:D	FALA:Teacher	<wave>Muito bem. Se precisa dar mais uma olhada no texto,<kgwait><br>Te dou um tempo pra decorar, sem pretexto!</wave>
+db:c186:e38:D	FALA:Lily	Agradeço.
+db:c186:e39:D	FALA:Teacher	<wave>Já deu o tempo! Você já deve saber de cor!<kgwait><br>Boa sorte! Subam no palco, por favor!</wave>
+db:c186:e40:D	FALA:Lily	*Suspiro* Lá vamos nós. Você primeiro, Nugget.
+db:c186:e42:D	FALA:Lily	Tá. Eu faço a peça, mas não vou me esfaquear.
+db:c186:e43:D	FALA:Teacher	<wave>Tínhamos um trato, e se não vai cumprir, então,<kgwait><br>Os dois vão pra Sala de Estudos! Os dois vão pro caixão!
+db:c186:e44:D	FALA:Lily	Bom, eu não salvo ninguém se for esfaqueada, então pode esquecer.<kgwait> Vou achar outro jeito de entrar no laboratório.
+db:c186:e45:D	FALA:Teacher	<wave>Você não pode sair! Fique aqui e se comporte, já!<kgwait><br>O que está esperando, Ms. Applegate? Segura ela lá!</wave>
+db:c186:e46:D	FALA:Nugget	A linda Lily foi embora...
+db:c186:e47:D	FALA:Teacher	<wave>E sem ela, receio, não há peça pra fazer.<kgwait><br>Você vai passar o recreio aqui, pode crer!</wave>
+db:c186:e48:D	FALA:Nugget	Isso deprime o Nugget.
+db:c186:e50:D	FALA:Teacher	<wave>Bom, se não tem peça, não vou ficar à toa, ora.<kgwait><br>Vou terminar meu almoço na biblioteca, agora!</wave>
+db:c186:e52:D	FALA:Applegate_Lunch	Ela ao menos estuda aqui?
+db:c186:e53:D	FALA:Nugget	Sim. O braço do Nugget foi consertado, ele está pronto pra ser um Romeu galante!
+db:c186:e54:D	FALA:Teacher	<wave>Com licença! Meu contrarregra! Preciso saber, sem demora!<kgwait><br>Cadê minha Julieta? Cadê meu Romeu? Cadê, agora?</wave>
+db:c186:e55:M	OPCAO	Não sei.
+db:c186:e56:D	FALA:Teacher	<wave>Seu trabalho era recrutar meus atores, cada um!<kgwait><br>Achei que pra acompanhante você servia, como nenhum!</wave>
+db:c186:e57:M	OPCAO	O Romeu caiu num alçapão.
+db:c186:e58:D	FALA:Teacher	<wave>Ah, que horror! Que tragédia, que aflição!<kgwait><br>Pobre Romeu! Sozinho num buraco, que solidão!</wave>
+db:c186:e59:M	OPCAO	E agora?
+db:c186:e60:D	FALA:Teacher	<wave>Bom, se não tem peça, não quero saber de você, nem vem.<kgwait><br> Vou ler na biblioteca, como sempre faço também.</wave>
+db:c186:e61:M	OPCAO	Divirta-se.
+db:c186:e62:M	OPCAO	Pensou errado.
+db:c186:e63:D	FALA:Teacher	<wave>Que horror! Que terrível! Estou em choque, sem ar!<kgwait><br>Você não pode ser Romeu! Com essa garra não dá pra atuar!</wave>
+db:c186:e64:D	FALA:Nugget	Sim, Nugget também está bem chateado com isso.<kgwait> A enfermeira nunca veio pelo pobre Nugget.
+db:c186:e65:D	FALA:Teacher	<wave>Então o que faz aqui?! Vá ver ela agora, já!<kgwait><br>Conserte esse braço! Não importa como será!</wave>
+db:c186:e66:D	FALA:Nugget	Hããã...<kgwait> Nugget não confia na própria capacidade de achar a enfermeira.
+db:c186:e67:D	FALA:Teacher	<wave>Então é Sala de Estudos! Você não cumpriu o trato!<kgwait><br>Agora vou pra biblioteca, pra me sentir melhor, de fato!</wave>
+db:c186:e69:D	FALA:Teacher	<wave>Aí está você! Fugiu com o passe, espertinho!<kgwait><br>Era pra ter voltado pra sala direitinho!</wave>
+db:c186:e70:M	OPCAO	Me distraí.
+db:c186:e71:D	FALA:Teacher	<wave>Pois isso não pode! Devolva o passe que pegou, então!<kgwait><br>E agora vou te jogar por este alçapão!</wave>
+db:c186:e72:M	OPCAO	Isso parece meio exagerado-
+db:c186:e73:D	FALA:Teacher	<wave>Ah! Era ela? Aquela peça deu errado, que pena!<kgwait><br>Acho que a culpa é minha e eu mereço essa cena.</wave>
+db:c186:e74:M	OPCAO	Verdade.
+db:c196:e81:D	FALA:Teacher	<wave>Um machado, uma vovó e um lençol vermelhão.<kgwait><br>Por favor, vá buscar! Vá logo, em missão!
+db:c196:e82:M	OPCAO	Tenho o lençol.
+db:c196:e83:M	OPCAO	Deixa comigo.
+db:c196:e85:D	FALA:Teacher	<wave>Agora temos um lençol vermelho, que beleza.<kgwait><br>Só falta o machado e a vovó, com certeza!</wave>
+db:c196:e87:D	FALA:Teacher	<wave>Ela vai ser um lobo e tanto no show, que emoção!<kgwait><br>Ainda falta o machado e o lençol. Vai, vai, vai, campeão! 
+db:c196:e88:D	FALA:Teacher	<wave>Com a vovó aqui e o lençol na mão,<kgwait><br>só falta um machado pro nosso lenhador, então!</wave>
+db:c196:e92:D	FALA:Teacher	<wave>Agora que você tirou o machado da vitrine, que beleza,<kgwait><br>ainda falta achar a vovó e um lençol vermelho, com presteza!</wave>
+db:c196:e93:D	FALA:Teacher	<wave>Agora que temos o machado e o capuz vermelho na mão,<kgwait><br>só falta a vovó e pronto, tudo certo, então!
+db:c196:e95:D	FALA:Teacher	<wave>Agora temos vovó e lenhador. Que bom, que legal!<kgwait><br>Só falta me trazer um capuz vermelho, afinal!

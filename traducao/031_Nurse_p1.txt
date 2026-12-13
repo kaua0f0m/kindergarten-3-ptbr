@@ -1,0 +1,200 @@
+db:c42:e1:D	FALA:Nurse	Ei, garoto! Em que posso-<kgwait> Minha nossa!<kgwait> Você comeu aquela gosma nojenta lá fora? 
+db:c42:e2:M	OPCAO	Comi.
+db:c42:e3:D	FALA:Nurse	Vocês crianças e essa curiosidade. Acho que ainda tenho uma dose de antídoto. Você tem sorte. Ele anda acabando bem rápido.
+db:c42:e4:M	OPCAO	Obrigado.
+db:c42:e5:D	FALA:Nurse	Obrigada por ser um bom paciente, garoto! Pode ir saindo.
+db:c42:e11:D	FALA:Nurse	Não se aflija, Emmy! Vou te deixar novinha em folha! Só vou-
+db:c42:e13:D	FALA:Nurse	Ah, o que foi agora?! Mais um? Vocês estão mesmo brincando com fogo hoje! Só atendo um de cada vez! Volte depois que o sinal tocar!
+db:c42:e14:M	OPCAO	(Dar um minuto a ela.)
+db:c42:e15:M	OPCAO	Não.
+db:c42:e16:M	OPCAO	Olha, garoto, eu trato envenenamento por gosma faz muuuuito tempo. Confia em mim. Você vai querer minha ajuda.
+db:c42:e17:M	OPCAO	Tá bom, tudo bem.
+db:c42:e18:M	OPCAO	Envenenamento por gosma?
+db:c42:e19:D	FALA:Nurse	Isso. Bem comum por estas bandas. Já tenho trabalho de sobra impedindo vocês de morrerem na minha mão.
+db:c42:e20:M	OPCAO	Uau.
+db:c42:e21:D	FALA:Nurse	Eu vou te curar, aliás. Acabaram meus sacos de cadáver.
+db:c42:e29:D	FALA:Nurse	A Emmy aqui tem ajudado muito a cuidar do jardim. Uma das ervas que ela planta é o que eu uso pra manter vocês vivos.
+db:c42:e30:M	OPCAO	Interessante.
+db:c42:e33:M	OPCAO	(Ir saindo.)
+db:c42:e34:D	FALA:Nurse	Bom, pode entrar. Vamos dar uma olhada em você.
+db:c42:e36:D	FALA:Nurse	Hehehe. Tá, tudo bem. Vem cá, garoto.
+db:c42:e38:D	FALA:Nurse	Isso pode arder um pouquinho.
+db:c42:e42:D	FALA:Nurse	Pronto. Novinho em folha. Leva essa bunda pra aula. Vai correndo.
+db:c42:e43:M	OPCAO	(Ir correndo.)
+db:c42:e44:M	OPCAO	Não, obrigado.
+db:c42:e45:D	FALA:Nurse	Puxa, garoto, espero que você seja um dos sortudos que se transformam em vez de explodir. Volta lá pra fora.
+db:c42:e46:M	OPCAO	(Voltar lá pra fora.)
+db:c42:e47:D	FALA:Nurse	Olá! Bem-vindo à--<kgwait> Minha nossa!<kgwait> O que aconteceu com você?
+db:c42:e48:D	FALA:Nurse	Espera... <kgwait>não me conta. A cabeça sangrando e os hematomas... <kgwait>te bateram com um esfregão?
+db:c42:e49:M	OPCAO	Na mosca.
+db:c42:e50:D	FALA:Nurse	É isso aí, caramba! Ainda levo jeito! Entra aí que eu te conserto.
+db:c42:e53:M	OPCAO	Estou melhor.
+db:c42:e54:D	FALA:Nurse	Ótimo! Mais alguma coisa?
+db:c42:e55:M	OPCAO	Pode me dar umas ataduras extras?
+db:c42:e56:D	FALA:Nurse	Ah, boa ideia! Toma aqui! Agora que tal ir saindo?
+db:c42:e57:M	OPCAO	(Ir saindo.)
+db:c42:e58:M	OPCAO	Não, obrigado.
+db:c42:e59:D	FALA:Nurse	Tá bom. Pode ir saindo.
+db:c42:e61:M	OPCAO	É. Eu também.
+db:c42:e62:D	FALA:Nurse	Pronto! Que tal?
+db:c42:e66:D	FALA:Nurse	Ei, crianças!<kgwait> Em que posso-<kgwait> Nossa Senhora!<kgwait> Que diabos aconteceu com você?
+db:c42:e67:D	FALA:Stevie	Ele se cortou num vidro, senhora. Não acho que seja grave, mas eu não queria que ele sujasse de sangue o meu corred-
+db:c42:e68:D	FALA:Nurse	Ele não!<kgwait> Você!<kgwait> Já tratei muito ataque de esfregão na vida, mas o seu é o maldito campeão!
+db:c42:e69:D	FALA:Stevie	Não vim aqui pela sua pena.<kgwait> Só remende esse garoto pra eu poder jogar ele de volta lá fora.
+db:c42:e70:D	FALA:Nurse	Ele só tem um machucadinho. O seu parece bem pior!<kgwait> Sobe na maca.
+db:c42:e71:D	FALA:Stevie	Mas-<kgwait> Quem vai monitorar os corredores?
+db:c42:e72:D	FALA:Nurse	Eles se monitoram sozinhos.<kgwait> Maca. JÁ!
+db:c42:e73:D	FALA:Nurse	Seus machucados não estão tão feios, querido. Pode esperar lá fora até eu terminar com ele.
+db:c42:e74:M	OPCAO	Por mim, tudo bem.
+db:c42:e79:D	FALA:Nurse	<size=100>FICA PARADO!</size>
+db:c42:e80:D	FALA:Stevie	Eu avisei! Ontem fizeram tudo o que podiam! O esfregão infectou meu cérebro!
+db:c42:e81:D	FALA:Nurse	Deixa de ser bebê! Eu conserto-
+db:c42:e82:D	FALA:Nurse	Ei, garoto! Estou meio ocupada agora.<kgwait> Já te atendo. Sai daqui.
+db:c42:e83:M	OPCAO	Tá bom.
+db:c42:e85:D	FALA:Nurse	Ei, crianças!<kgwait> Em que posso-<kgwait> Nossa Senhora!<kgwait> Que diabos aconteceu com você?
+db:c42:e86:D	FALA:Stevie	Parece que bateram nele com um esfregão, senhora. Conheço bem esse tipo de ferimento.
+db:c42:e87:D	FALA:Nurse	Eu também! Vou ter que dar uma olhada em vocês dois!
+db:c42:e88:D	FALA:Stevie	Não será necessário, senhora. Eu tenho um trabalho a fazer.
+db:c42:e89:D	FALA:Nurse	Trabalho coisa nenhuma!<kgwait> Assim que eu terminar com o Sr. Cara de Sangue aqui, vou cuidar de você!
+db:c42:e90:D	FALA:Stevie	Certo...<kgwait> Estarei lá fora.
+db:c42:e91:D	FALA:Nurse	Olá, garoto!<kgwait> Bem-vindo à enfermaria!<kgwait> Em que posso ajudar?
+db:c42:e92:M	OPCAO	Tenho um dodói.
+db:c42:e93:D	FALA:Nurse	Entendi. Bom, vem cá.
+db:c42:e95:D	FALA:Nurse	Só vou enfaixar sua cabeça pra parar o sangramento. É, não está tão feio.<kgwait> Já vi surras de esfregão piores.
+db:c42:e96:D	FALA:Nurse	Só vou enfaixar sua cabeça pra parar o sangramento. É, não está tão feio.<kgwait> Já vi cortes piores.
+db:c42:e97:M	OPCAO	Por ora, estou bem.
+db:c42:e98:D	FALA:Nurse	Ah. Então sai daqui.
+db:c42:e99:M	OPCAO	Tá bom, então.
+db:c42:e104:D	FALA:Nurse	Ora, vejam quem voltou rastejando!<kgwait> Vai me deixar te consertar ou vai deixar a gosma fazer as coisas de gosma dela?
+db:c42:e105:M	OPCAO	Me ajuda, por favor.
+db:c42:e106:M	OPCAO	Vou aguentar firme.
+db:c42:e107:D	FALA:Nurse	Tá bom. Você que sabe. Boa sorte com isso.<kgwait> Sai daqui.
+db:c42:e108:M	OPCAO	(Sair.)
+db:c42:e109:D	FALA:Nurse	Obrigada por ser um bom paciente, garoto! Que tal eu limpar um pouco desse sangue do seu rosto já que estou aqui?
+db:c42:e110:M	OPCAO	Seria ótimo.
+db:c42:e111:M	OPCAO	Mas eu estou sangrando.
+db:c42:e112:D	FALA:Nurse	Então vai se apresentar à sua professora e volta depois.<kgwait> Não vou ser investigada de novo por criança chegando atrasada na aula. Agora vai correndo.
+db:c42:e113:D	FALA:Nurse	Mas que-?!<kgwait> Eu já te remendei uma vez! Pode esquecer que eu faço de novo!
+db:c42:e114:M	OPCAO	Mas é o seu trabalho.
+db:c42:e115:D	FALA:Nurse	É, bom, azar o seu! Se o sangue ainda te incomodar depois que o sinal tocar, eu te remendo. Agora some daqui!
+db:c42:e116:D	FALA:Nurse	Mas que-?!<kgwait> O que você está fazendo rastejando pelos dutos?
+db:c42:e117:M	OPCAO	Só sou aventureiro.
+db:c42:e118:D	FALA:Nurse	Tá bom, então... <kgwait>não faz mais isso.
+db:c42:e119:M	OPCAO	Tá bom.
+db:c42:e120:D	FALA:Nurse	Sai daqui.
+db:c42:e121:M	OPCAO	Tá bom.
+db:c42:e122:M	OPCAO	Pode me dar umas ataduras extras?
+db:c42:e123:D	FALA:Nurse	Não vou gastar curativo com criança que nem está sangrando. Agora pode ir saindo.
+db:c42:e124:M	OPCAO	Não, obrigado.
+db:c105:e2:D	FALA:Nurse	Oi! O que foi, querido?<kgwait> O almoço te deu enjoo? Aquela sua professora era uma enfermeira inútil, então duvido que seja melhor merendeira.
+db:c105:e3:M	OPCAO	Arrancaram os olhos do Felix.
+db:c105:e4:M	OPCAO	Não, estou bem.
+db:c105:e5:D	FALA:Nurse	Ah, não! Ela montou Rei Lear de novo, né?<kgwait> Vou lá remendar ele!
+db:c105:e6:M	OPCAO	Vai com Deus.
+db:c105:e7:M	OPCAO	Achei isto.
+db:c105:e8:D	FALA:Nurse	Ah! Isto é do Sr. Scippio! Melhor eu devolver pra ele. Valeu, garoto!<kgwait> Toma um dólar pelo incômodo!
+db:c105:e9:M	OPCAO	De nada.
+db:c105:e10:D	FALA:Nurse	Ah. Tá bom, então. Hummm... <kgwait>sai daqui.
+db:c105:e11:M	OPCAO	Tá bom.
+db:c105:e12:D	FALA:Nurse	Ah, é o sinal! Pode ir saindo, eu cuido do seu amigo.
+db:c105:e13:M	OPCAO	Tá bom.
+db:c105:e14:D	FALA:Nurse	Ah, é o sinal! Pode ir saindo!
+db:c105:e15:M	OPCAO	(Ir saindo.)
+db:c105:e16:M	OPCAO	Tá bom.
+db:c105:e17:M	OPCAO	(Ir saindo.)
+db:c105:e18:M	OPCAO	O Nugget quebrou as pernas.
+db:c105:e26:M	OPCAO	A porta está destrancada.
+db:c105:e28:M	OPCAO	Eu dou um jeito.
+db:c105:e29:D	FALA:Nurse	Ótimo. Volta quando estiver aberta que eu conserto ele rapidinho.
+db:c105:e30:M	OPCAO	Pode deixar.
+db:c105:e48:D	FALA:Nurse	Ah, oi de novo.<kgwait> Conseguiu abrir aquela porta?
+db:c105:e56:D	FALA:Nurse	Você não está com febre!<kgwait> Davey, tenho quase certeza que é só estresse por causa do sumiço do seu pai.
+db:c105:e57:D	FALA:Davey	Tens certeza?<kgwait> Estou vendo em dobro-<kgwait> não-<kgwait> em triplo!
+db:c105:e58:D	FALA:Nurse	Tá, tá. Deixa eu dar mais uma olhada.
+db:c105:e60:D	FALA:Nurse	Pronto. Não tem nada de errado com você, com certeza.<kgwait> Agora volta pro almoço!
+db:c105:e61:D	FALA:Davey	Hummm... certo. Obrigado mesmo assim.
+db:c105:e62:D	FALA:Nurse	Mas que-?! Como você entrou aqui?!<kgwait> Só um de cada vez! Coisa do juramento do hipopótamo. Agora os dois, saiam daqui!
+db:c105:e63:M	OPCAO	(Sair.)
+db:c105:e64:D	FALA:Nurse	Mas que-?!<kgwait> O que você está fazendo rastejando pelos dutos?
+db:c105:e65:M	OPCAO	Só sou aventureiro.
+db:c105:e66:D	FALA:Nurse	Tá bom, então... <kgwait>não faz mais isso.
+db:c105:e67:M	OPCAO	Tá bom.
+db:c105:e68:D	FALA:Nurse	Sai daqui.
+db:c105:e69:M	OPCAO	Tá bom.
+db:c105:e70:D	FALA:Nurse	Ah, é. Ele te pegou de jeito. <kgwait>Tem que tomar cuidado com esfregão, mesmo mastigado.
+db:c105:e71:D	FALA:Felix	Então, depois de estancar o sangramento, a senhora fará a transfusão?
+db:c105:e72:D	FALA:Nurse	HA!<kgwait> Essa foi boa, garoto. Nada, essas ataduras são o melhor que você vai ter aqui. Agora fica parado.
+db:c105:e74:D	FALA:Nurse	Pronto!<kgwait> Parei o sangramento e tenho quase certeza que o dano é só semipermanente. Já pode ir.
+db:c105:e75:D	FALA:Felix	*Suspiro*<kgwait> Obrigado, sua charlatã sem diploma.
+db:c105:e76:D	FALA:Nurse	De nada!
+db:c105:e78:D	FALA:Nurse	Ei!<kgwait> Você não devia estar aqui dentro-! Está sangrando?
+db:c105:e79:M	OPCAO	Talvez um pouquinho.
+db:c105:e80:D	FALA:Nurse	*Suspiro*<kgwait> Já que estou no clima de enfaixar, acho que posso te remendar também.
+db:c105:e81:M	OPCAO	Valeu!
+db:c105:e82:D	FALA:Nurse	Hoje o dia está bem violento, hein? Vocês, alunos novos, estão se machucando um bocado.
+db:c105:e83:M	OPCAO	Somos uma turma agitada.
+db:c105:e84:D	FALA:Nurse	Ótimo.<kgwait> Tá. Isso deve bastar. Pode ir. Vai saindo.
+db:c105:e85:M	OPCAO	(Ir saindo.)
+db:c105:e86:D	FALA:Nurse	Mas que-?! Como você entrou aqui?!<kgwait> Só um de cada vez! Coisa do juramento do hipopótamo. Agora sai daqui!
+db:c105:e87:M	OPCAO	Tá bom.
+db:c105:e88:D	FALA:Nurse	Foi mal, garotinho. A aula foi cancelada, então legalmente não posso mais te atender.
+db:c105:e89:M	OPCAO	Essa lei existe mesmo?
+db:c105:e90:D	FALA:Nurse	Claro! Agora procura uma enfermeira de verdade pros seus problemas.
+db:c105:e91:M	OPCAO	Provavelmente é melhor assim.
+db:c105:e92:D	FALA:Nurse	Ah, nada disso!<kgwait> Já te vi demais por hoje! Sai daqui!
+db:c105:e93:M	OPCAO	(Sair.)
+db:c112:e1:D	FALA:Nurse	Não se preocupe, querido. Vou te consertar.<kgwait> Acredite ou não, você não é o primeiro garoto a ter os olhos arrancados numa peça aqui.
+db:c112:e4:D	FALA:Nurse	Se você parasse de se dar concussão por um minuto, eu conseguia consertar seu braço!
+db:c112:e5:D	FALA:Nugget	Nugget mudou de ideia! Nugget não gosta de agulha! Nugget gosta de bater a cabeça na parede!
+db:c112:e6:M	OPCAO	(Deixar eles se resolverem.)
+db:c112:e7:D	FALA:Nurse	Dane-se! Vou te espetar e torcer pra dar certo!
+db:c112:e9:D	FALA:Nurse	Pronto!<kgwait> Melhorou?
+db:c112:e10:D	FALA:Nugget	...<kgwait>Sim.<kgwait> Nugget é grato à moça assustadora da agulha.
+db:c112:e11:D	FALA:Nurse	Só não vai comer mais daquela porcaria. Faz mal pra você e aquela era minha última dose da cura.
+db:c112:e12:D	FALA:Nugget	Nugget entende. Nugget vai se abster de gosma no futuro. Nugget agora vai ocupar seu lugar de direito no palco.
+db:c112:e13:D	FALA:Nurse	Divirta-se.
+db:c112:e34:D	FALA:Felix	Ai!<kgwait> Onde a senhora tirou seu diploma de medicina?! Numa caixa de cereal?!
+db:c112:e35:D	FALA:Nurse	Na Escola Veterinária São Labrador-<kgwait> Não interessa onde eu tirei meu diploma! Fica parado!
+db:c112:e36:M	OPCAO	(Deixá-la trabalhar.)
+db:c130:e2:D	FALA:Nurse	Calma, Sr. Scippio. É só o seu cantil! Está vazio!
+db:c130:e3:D	FALA:Scippio	Não!<kgwait> Chega de bebida! Não depois da Alice e do Kevin!
+db:c130:e4:D	FALA:Nurse	Tá bom, tá bom! Credo! Desculpa!
+db:c130:e6:D	FALA:Nurse	Credo! O homem está uma pilha desde que largou a garrafa. Eu falei pra ele que ele é mais divertido quando bebe.
+db:c130:e7:M	OPCAO	Vou ver o que posso fazer.
+db:c130:e8:M	OPCAO	Já estou na frente.
+db:c130:e9:D	FALA:Nurse	Perfeito!
+db:c130:e10:D	FALA:Nurse	E o refrigerante?
+db:c130:e11:M	OPCAO	Aham.
+db:c130:e12:M	OPCAO	Ainda não.
+db:c130:e14:D	FALA:Nurse	Toma, Sr. Scippio. Não tem álcool nisso. Melhorou?
+db:c130:e15:D	FALA:Scippio	U-<kgwait> Um pouquinho. Obrigado. Obrigado, garoto.
+db:c130:e16:M	OPCAO	Preciso da sua chave do armário.
+db:c130:e17:D	FALA:Scippio	Q-<kgwait>quê?! Por quê? Tem mais crianças em perigo?!
+db:c130:e18:M	OPCAO	Vamos matar a Linda.
+db:c130:e19:D	FALA:Scippio	Ah!<kgwait> Sim, acho que a Linda é um perigo para as outras crianças.<kgwait> Muito bem. Tome.
+db:c130:e20:M	OPCAO	Valeu!
+db:c130:e21:D	FALA:Scippio	Agora, se não se importa, <kgwait>por favor, me deixe chafurdar na autopiedade.
+db:c130:e22:M	OPCAO	(Deixá-lo chafurdar.)
+db:c130:e23:M	OPCAO	Você é uma enfermeira duvidosa.
+db:c130:e24:D	FALA:Nurse	E ele é um professor duvidoso! Me faz um favor, corre no refeitório e pega um refrigerante pra ele. Vê se isso acalma ele um pouco.
+db:c130:e25:M	OPCAO	O que a gente faz?
+db:c144:e2:D	FALA:Nurse	Ei, garoto! O que aconteceu?<kgwait> Arrumou um dodói no parquinho?
+db:c144:e3:M	OPCAO	A Cindy foi envenenada.
+db:c144:e4:M	OPCAO	Não.
+db:c144:e5:D	FALA:Nurse	Ah. Tá bom. Sai daqui.
+db:c144:e6:M	OPCAO	(Sair.)
+db:c144:e7:D	FALA:Nurse	Ah, ótimo.<kgwait> Vivo dizendo pra Emmy não deixar ninguém mexer naquelas flores azuis. Melhor eu levar um antídoto pra ela antes que a menina vire adubo.
+db:c144:e8:M	OPCAO	Boa ideia.
+db:c144:e9:D	FALA:Nurse	Ei! Você devia estar na Sala de Estudos! Vou te levar de volta pra biblioteca!
+db:c144:e10:M	OPCAO	Argh. Tá bom.
+db:c144:e11:D	FALA:Nurse	Então, tenho má notícia, garotinho...
+db:c144:e12:M	OPCAO	Foi rápido.
+db:c144:e13:D	FALA:Nurse	Bom, não demora muito olhar um cadáver e, infelizmente, eu não curo a morte.
+db:c144:e14:M	OPCAO	Nem eu.
+db:c144:e15:D	FALA:Nurse	Ótimo.<kgwait> Então, se você não conhece ninguém vivo que precise de ajuda, pode voltar pro recreio.
+db:c144:e16:M	OPCAO	Tá bom.
+db:c144:e17:D	FALA:Nurse	Foi mal, garotinho.<kgwait> Não estou a fim de ajudar mais ninguém hoje. Volta lá pro recreio.
+db:c144:e70:D	FALA:Nurse	Mas que-?!<kgwait> O que você está fazendo rastejando pelos dutos?
+db:c144:e71:M	OPCAO	Só sou aventureiro.
+db:c144:e72:D	FALA:Nurse	Tá bom, então... <kgwait>não faz mais isso.
+db:c144:e73:M	OPCAO	Tá bom.

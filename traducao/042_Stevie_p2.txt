@@ -1,0 +1,66 @@
+db:c128:e146:D	FALA:Stevie	Valeu por cuidar dos cigarros pra mim. Agora volta aí!
+db:c128:e147:M	OPCAO	(Voltar.)
+db:c128:e150:D	FALA:Stevie	Pode passar se quiser, mas é bom você ir na enfermeira antes de sangrar nos meus corredores todos!
+db:c128:e151:M	OPCAO	Boa ideia.
+db:c128:e152:D	FALA:Stevie	Pode passar por aqui se quiser.
+db:c128:e153:M	OPCAO	Valeu, Stevie.
+db:c128:e154:D	FALA:Stevie	Tô ficando de saco cheio de vocês, novatos esquisitos.<kgwait> Virando monstro, me batendo com esfregão...<kgwait> Meu trabalho era tão fácil.
+db:c128:e155:M	OPCAO	Coitadinho.
+db:c128:e156:M	OPCAO	Cadê o Nugget?
+db:c128:e157:D	FALA:Stevie	Ele tentou ir lá pra fora, mas parece que tem um pássaro nojento lá, aí ele arrombou a porta da sala do Scippio.
+db:c128:e158:M	OPCAO	Bom saber.
+db:c155:e2:D	FALA:Stevie	Alto lá!<kgwait> Ninguém pode entrar na escola pela janela. É perigoso.
+db:c155:e3:M	OPCAO	E você lá entende de perigo?
+db:c155:e4:M	OPCAO	Tá bom.
+db:c155:e5:D	FALA:Stevie	Quer dizer...<kgwait> Olha pra mim.
+db:c155:e6:M	OPCAO	O que aconteceu com você?
+db:c155:e7:M	OPCAO	Bem pensado.
+db:c155:e8:D	FALA:Stevie	Só um-<kgwait> um incidente de monitoria... <kgwait>envolvendo um esfregão.
+db:c155:e9:M	OPCAO	Ah, é.
+db:c155:e10:M	OPCAO	Olha o que eu tenho!
+db:c155:e11:D	FALA:Stevie	AH!<kgwait> Tira isso de perto de mim!<kgwait> Eu faço qualquer coisa, só-
+db:c155:e12:D	FALA:Teacher	<wave>Ei! Não ameace ele com esfregão!<kgwait><br>Deixe ele em paz guardando a plantação!</wave>
+db:c155:e13:D	FALA:Stevie	É!<kgwait> O-<kgwait> o que ela disse!
+db:c155:e14:M	OPCAO	Tá bom.
+db:c211:e21:D	FALA:Stevie	Ei! Você não pode sair entrando pela janela assim! Volta lá pra fo-
+db:c211:e22:D	FALA:Stevie	Ai, credo.<kgwait> Você se cortou fazendo isso, seu idiota?<kgwait> Vem.<kgwait> Eu te levo na enfermeira.
+db:c211:e23:M	OPCAO	Valeu, Stevie.
+db:c211:e24:M	OPCAO	Não, obrigado.
+db:c211:e25:D	FALA:Stevie	Tá bom, mas você não pode ficar mexendo com vidro quebrado. Vou te levar de volta lá pra fora.
+db:c211:e26:M	OPCAO	Ah. Tá bom.
+db:c211:e27:M	OPCAO	Valeu, Stevie.
+db:c224:e100:D	FALA:Stevie	Ei, ei, ei!<kgwait> Aonde você pensa que vai?<kgwait> Não pode ficar aqui fora sem passe!
+db:c224:e101:M	OPCAO	Eu tenho um.
+db:c224:e102:M	OPCAO	Ah. Deixa pra lá.
+db:c224:e103:D	FALA:Stevie	Ah.<kgwait> Então pode seguir.
+db:c224:e104:M	OPCAO	Valeu, Stevie.
+db:c224:e106:D	FALA:Stevie	Opa, opa, garoto!<kgwait> Volta aí!<kgwait> Tenho ordens rígidas do diretor pra não deixar ninguém sair pro parquinho!
+db:c224:e107:M	OPCAO	Por quê?
+db:c224:e108:D	FALA:Stevie	Sei lá. O diretor não disse e eu não sou pago pra fazer perguntas!
+db:c224:e109:M	OPCAO	Você recebe salário?
+db:c224:e110:M	OPCAO	Mas eu tenho passe.
+db:c224:e111:D	FALA:Stevie	Ah, caramba. Essa é difícil. Por um lado eu tenho que respeitar a autoridade dos adultos e, por outro, tenho que respeitar o passe. Que dilema e tanto.
+db:c224:e112:M	OPCAO	Você respeita o passe.
+db:c224:e113:D	FALA:Stevie	É! Eu respeito o passe! Posso te deixar passar porque ele não falou nada do passe especificamente, então eu posso alegar que não sabia.
+db:c224:e114:M	OPCAO	Pode, sim.
+db:c224:e115:D	FALA:Stevie	Só... <kgwait>se você puder dar um jeito naquele bicho horrível de cachorro lá fora, eu ia agradecer muito.
+db:c224:e116:M	OPCAO	Você respeita adultos.
+db:c224:e117:D	FALA:Stevie	É! Eu respeito a autoridade dos adultos! Volta aí!
+db:c224:e118:M	OPCAO	Voltar.
+db:c224:e119:M	OPCAO	Deixa comigo.
+db:c224:e120:D	FALA:Stevie	Hmmm... Não confirmo nem nego! Agora volta aí!
+db:c224:e121:D	FALA:Stevie	A gente já falou disso, garoto. A vontade do diretor supera o poder do passe do corredor! Volta aí!
+db:c224:e122:M	OPCAO	Concordo.
+db:c224:e123:M	OPCAO	Tem certeza disso?
+db:c224:e124:D	FALA:Stevie	Não muito. A constituição do monitor do corredor é meio ambígua sobre o que fazer nesse caso.
+db:c224:e125:M	OPCAO	Respeite o passe.
+db:c224:e126:M	OPCAO	Respeite os adultos.
+db:c224:e127:D	FALA:Stevie	Por favor, dá um jeito naquele bicho de cachorro lá fora. Ele me dá arrepio.
+db:c224:e128:M	OPCAO	Deixa comigo.
+db:c224:e129:M	OPCAO	Tem cigarro aí?
+db:c224:e130:M	OPCAO	Olha o que eu tenho!
+db:c224:e131:D	FALA:Stevie	Tá bom!<kgwait> Pode passar!<kgwait> Só mantém essa coisa longe de mim!
+db:c224:e132:D	FALA:Stevie	Valeu por cuidar dos cigarros pra mim. Agora volta aí!
+db:c224:e133:M	OPCAO	(Voltar.)
+db:c340:e2:D	FALA:Stevie	Vou só voltar ao meu posto depois que o sinal tocar.
+db:c340:e3:M	OPCAO	Provavelmente é uma boa ideia.

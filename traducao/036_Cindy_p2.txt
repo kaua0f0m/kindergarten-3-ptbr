@@ -1,0 +1,118 @@
+db:c71:e149:M	OPCAO	Eu sobrevivo.
+db:c71:e150:M	OPCAO	Deus me livre.
+db:c71:e151:M	OPCAO	Achei sua caneta, Alice.
+db:c71:e152:D	FALA:Alice	Minha caneta?<kgwait> Desculpa, minha memória tá meio nublada desde segunda. Quem é você?
+db:c71:e153:M	OPCAO	A gente conversou antes.
+db:c71:e154:D	FALA:Alice	Ah. Bom, valeu por devolver a caneta.<kgwait> Vou voltar a brincar de casinha agora.
+db:c71:e155:M	OPCAO	Hã... tá bom, então.
+db:c72:e2:D	FALA:Cindy	Outra escola. Outro cardápio de almoço horroroso.
+db:c72:e3:M	OPCAO	Quer fazer outra peça?
+db:c72:e4:D	FALA:Cindy	Acho que meu foguete rumo ao estrelato precisa de outro empurrão. Você sabe o meu preço.
+db:c72:e5:M	OPCAO	Mais flores?
+db:c72:e6:D	FALA:Cindy	Isso! Traga pra mim no recreio que eu viro a estrela principal de novo.
+db:c72:e7:M	OPCAO	Por mim, tudo bem.
+db:c72:e8:M	OPCAO	Tem coisa que nunca muda.
+db:c72:e9:D	FALA:Cindy	Ora, ora, ora...<kgwait> parece que você achou mais flores. Que boba eu, achando que essas eram especiais.
+db:c72:e10:D	FALA:Emmy	Elas SÃO especiais!<kgwait> Só porque tem mais delas não quer-
+db:c72:e11:D	FALA:Cindy	Me poupe.<kgwait> E o que é isso que você tá comendo aí?
+db:c72:e12:D	FALA:Emmy	Ah, é uma salada!<kgwait> Eu sou vegana, então a escola faz uma refeição especial pra mim todo-
+db:c72:e13:D	FALA:Cindy	Você disse vegana?!<kgwait> Eu sou vegana!
+db:c72:e14:D	FALA:Emmy	Ah, é mesmo?<kgwait> Que legal!<kgwait> Talvez a gente tenha mais coisa em comum e possa ser amiga-
+db:c72:e15:D	FALA:Cindy	Então, por respeito às minhas necessidades alimentares, vou pegar a sua comida agora.
+db:c72:e16:D	FALA:Emmy	Espera, não!<kgwait> É a única salada que fizeram hoje! 
+db:c72:e17:D	FALA:Cindy	Tchauzinho, Faminta Fabiana!
+db:c72:e19:D	FALA:Cindy	Eu já disse que vou fazer a próxima peça. Agora me deixa em paz pra eu entrar na personagem.
+db:c72:e20:M	OPCAO	Tá bom.
+db:c72:e21:M	OPCAO	Trouxe as flores.
+db:c72:e22:D	FALA:Cindy	Nossa, essa foi rápida.<kgwait> Só guarda elas até o recreio. Ainda tô entrando na personagem.
+db:c72:e23:M	OPCAO	Ah. Tá bom.
+db:c72:e24:D	FALA:Cindy	Tô começando a achar que esse negócio de vegana não é pra mim. Se eu tiver que comer mais uma salada, eu vou chorar.
+db:c72:e25:M	OPCAO	A Emmy tá chorando.
+db:c72:e26:D	FALA:Cindy	E as lágrimas dela dão um ótimo molho.<kgwait> Agora some, garoto.<kgwait> O que rola entre mim e a Chorona Cristina não é da sua conta.
+db:c72:e27:M	OPCAO	(Sumir.)
+db:c72:e28:D	FALA:Cindy	Ei!<kgwait> Cadê a Lentilha Letícia?<kgwait> Eu queria zoar ela mais um pouco.
+db:c72:e29:D	FALA:Austin	Ah.<kgwait> Hã.<kgwait> Eu vi ela correr chorando pro banheiro.<kgwait> Alguma coisa sobre não ter flores.
+db:c72:e30:D	FALA:Cindy	Argh.<kgwait> As meninas desta escola são fracas.<kgwait> A Lily pelo menos aguentaria até o recreio.
+db:c72:e32:D	FALA:Cindy	Não acredito que a Batata Beatriz já tá jogando a toalha. Não dá mais pra torturar menina como antigamente.
+db:c72:e33:M	OPCAO	(Eu quero muito parar de falar com a Cindy.)
+db:c73:e3:D	FALA:Cindy	Valeu por me ajudar com a Tomate Tatiana. Essas flores são tão lindas!<kgwait> Mas... <kgwait>elas têm um cheiro meio esquisito.
+db:c73:e4:M	OPCAO	Foi um prazer ajudar.
+db:c73:e5:D	FALA:Cindy	Eu... <kgwait>eu não tô muito be-
+db:c73:e7:D	FALA:PlayerCharacter	A Cindy parece estar se sacudindo no chão.
+db:c73:e8:M	OPCAO	Acho que é convulsão.
+db:c73:e9:D	FALA:PlayerCharacter	Então é assim que isso fica.
+db:c73:e10:M	OPCAO	(Ir embora.)
+db:c73:e11:D	FALA:PlayerCharacter	Parece que aquelas flores azuis eram mesmo mortais e venenosas.
+db:c73:e12:M	OPCAO	É.
+db:c73:e14:D	FALA:Cindy	Não acredito que eu quase morri e ainda tenho que fazer essa peça idiota.
+db:c73:e15:M	OPCAO	Bem lembrado.
+db:c73:e17:D	FALA:Cindy	Eu sei que fiquei com o seu irmão ontem, mas sempre achei que você era o bonitinho, Teddy.
+db:c73:e18:D	FALA:Felix	Pela última vez... <kgwait>EU SOU O FELIX! Nós namoramos ontem!
+db:c73:e19:D	FALA:Cindy	Certo. Aham. Claro, Ted.<kgwait> Então, que tal me ajudar com aquelas bruxas ali? Eu viro sua namorada!
+db:c73:e20:D	FALA:Felix	*Suspiro*<kgwait> Não. Este dia já foi um desperdício tremendo.
+db:c73:e21:D	FALA:Cindy	Por favoooooooooooor?
+db:c73:e22:D	FALA:Felix	Se eu lhe der um dólar, você vai embora?
+db:c73:e23:D	FALA:Cindy	Quer dizer... um dólar não vai machucar elas do jeito que eu quero, mas talvez eu possa pagar alguém pra fazer isso por mim.
+db:c73:e24:D	FALA:Felix	Pois bem.<kgwait> Tome. Agora vá embora.
+db:c73:e25:D	FALA:Cindy	Valeu, docinho!
+db:c73:e27:D	FALA:Cindy	Não... não... não. Nenhuma dessas serve!
+db:c73:e28:M	OPCAO	O que você tá fazendo?
+db:c73:e29:M	OPCAO	Eu não quero mesmo falar com a Cindy.
+db:c73:e30:D	FALA:Cindy	Tô procurando uma pedra bem grande e bonita pra arrebentar aquelas meninas, mas não acho nenhuma boa.
+db:c73:e31:M	OPCAO	Usa isto aqui.
+db:c73:e32:D	FALA:Cindy	Ai, meu Deus! É perfeito!<kgwait> Me dá, me dá!
+db:c73:e33:M	OPCAO	É seu por um dólar.
+db:c73:e34:D	FALA:Cindy	Que conveniente!<kgwait> Meu namorado acabou de me dar um dólar porque me ama muito!<kgwait> Fechado.
+db:c73:e35:M	OPCAO	Valeu.
+db:c73:e36:D	FALA:Cindy	Aquelas meninas vão ter um despertar daque-<kgwait> EI! Isso é só uma daquelas coisas de andar que o monitor do corredor bocó usava!
+db:c73:e37:M	OPCAO	Uma muleta?
+db:c73:e38:M	OPCAO	Boa sorte com isso.
+db:c73:e39:D	FALA:Cindy	Não acredito que você achou que eu ia querer essa coisa de andar idiota.<kgwait> Você acha que eu sou o quê?!
+db:c73:e41:D	FALA:Cindy	É isso que eu acho de você<kgwait> e das suas<kgwait> flores<kgwait> azuis<kgwait> idiotas!
+db:c73:e42:D	FALA:Cindy	Agora me dá as vermelhas!
+db:c73:e44:D	FALA:Cindy	Vou levar essas. Nunca é demais ter as coisas dos outros!
+db:c73:e45:D	FALA:Emmy	Tá. Pode levar.
+db:c73:e46:D	FALA:Cindy	Ei!<kgwait> Qual é, Flávia Sem-Flor?<kgwait> Não vai chorar?
+db:c73:e47:D	FALA:Emmy	Não. Cansei de chorar por sua causa.
+db:c73:e48:D	FALA:Cindy	*Argh*<kgwait> Sem graça. Tanto faz. Eu vou levar essas mesmo assim.
+db:c73:e49:D	FALA:Emmy	Fique à vontade.
+db:c73:e50:D	FALA:Cindy	Tá, agora perdeu a graça. Tanto faz. Vou encher o saco de outra pessoa.
+db:c73:e52:D	FALA:Cindy	Não acredito que ela não chora mais! Qual é?
+db:c73:e53:M	OPCAO	Acho que ela cansou de você.
+db:c73:e54:D	FALA:Cindy	Ninguém nunca cansa de mim!<kgwait> Você tá errado e é burro e idiota e-<kgwait> e-<kgwait> VAI EMBORA!
+db:c73:e55:M	OPCAO	(Ir embora.)
+db:c73:e56:D	FALA:Cindy	É! Não posso ser vista com isso! Me devolve o meu dólar!
+db:c73:e57:M	OPCAO	Nem pensar.
+db:c73:e58:D	FALA:Cindy	Todo mundo nesta escola é horrível. Eu odeio isso aqui.
+db:c73:e59:M	OPCAO	Eu também.
+db:c73:e60:M	OPCAO	Não vou responder isso.
+db:c73:e61:D	FALA:Cindy	Não acredito que ela nem resistiu. Essas flores vermelhas não estão preenchendo o vazio.
+db:c73:e62:M	OPCAO	Acho que você quebrou ela.
+db:c73:e63:D	FALA:Cindy	Quebrei?<kgwait> Nossa.<kgwait> A Lily normalmente demorava o dobro. As meninas desta escola são fracas.
+db:c73:e64:M	OPCAO	(Eu não quero mais falar com a Cindy mesmo.)
+db:c73:e65:D	FALA:Cindy	Não acredito que tenho que me contentar com flores vermelhas. Que piada é esta escola.
+db:c73:e66:M	OPCAO	Calma, calma.
+db:c73:e67:D	FALA:Cindy	Não tem menina suficiente por aqui pra torturar, sério.
+db:c73:e68:M	OPCAO	Você precisa de ajuda.
+db:c73:e69:D	FALA:Cindy	Não me diga como lidar com os meus problemas!<kgwait> Vai embora!
+db:c73:e70:M	OPCAO	(Ir embora.)
+db:c73:e71:D	FALA:Cindy	Essas flores azuis são iguaizinhas a mim.<kgwait> Tão lindas, mas muito perigosas.
+db:c73:e72:M	OPCAO	É, elas são HORRÍVEIS.
+db:c213:e54:D	FALA:Cindy	Olá, Pé-de-Feijão Paula.<kgwait> Me deram a dica de que você tem uma coisa grande e pesada pra eu bater numa pirralha boca-aberta.
+db:c213:e55:D	FALA:Emmy	Você pode bater na sua própria cara com ela à vontade,<kgwait> mas fora isso eu preciso dela pra cuidar das minhas plantas.
+db:c213:e56:D	FALA:Cindy	Sorte sua que eu já tenho outra pessoa em mente.<kgwait> Agora me dá esse regador!
+db:c213:e57:D	FALA:Emmy	Não! É meu!
+db:c213:e58:D	FALA:Alice	Ela... <kgwait>ela tá mesmo roubando isso pra bater na minha cara?
+db:c213:e59:M	OPCAO	Você deve ser nova aqui.
+db:c213:e60:D	FALA:Alice	Não sou, não!<kgwait> Vocês é que são os novatos!
+db:c213:e61:M	OPCAO	Ah, é.
+db:c213:e62:D	FALA:Cindy	Rá! Peguei!<kgwait> Até mais, Árida Ariana!
+db:c213:e63:D	FALA:Emmy	Por que você é assim?!<kgwait> O que eu te fiz pra-
+db:c213:e64:D	FALA:Cindy	Tá, tá.<kgwait> Chora pro seu terapeuta. Se ele for bom, já sabe de mim.
+db:c213:e65:D	FALA:Cindy	E quanto a você...
+db:c213:e66:D	FALA:Alice	Opa, calma aí!<kgwait> Esquece. Pode ficar com essa casinha de bonecas idiota. Vou brincar em outro lugar.
+db:c213:e67:D	FALA:Cindy	Ai, querida...<kgwait> A hora de fazer isso era antes de eu roubar isto.<kgwait> Agora eu tenho que usar.<kgwait> São as regras.
+db:c213:e68:D	FALA:Alice	Que tipo de regras doidas te ensinaram-
+db:c213:e70:D	FALA:Emmy	<size=100>BUÁÁÁÁÁÁÁÁÁÁ</size>
+db:c213:e71:D	FALA:Cindy	Nossa, ela é quase tão divertida de torturar quanto a Lily era... <kgwait>*suspiro*<kgwait> Quase.
+db:c213:e72:D	FALA:Cindy	Ai, querida...<kgwait> A hora de fazer isso era antes do meu homem me armar.<kgwait> Agora eu tenho que usar.<kgwait> São as regras.

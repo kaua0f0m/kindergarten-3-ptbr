@@ -1,0 +1,203 @@
+tt:1018:Chill Stump	UI:Monstermon	Ele é tão de boa que é convidado pra todas as festas. Pena que não pode ir, porque está preso no chão.
+tt:1018:Mystical Tomato	UI:Monstermon	O ingrediente principal do ketchup místico.
+tt:1018:Meatball	UI:Monstermon	Se arremessa nos oponentes, deixando um resíduo vermelho que pode ser sangue ou molho de tomate.
+tt:1018:Tricerabottom	UI:Monstermon	Isso não é uma terceira perna... é um braço.
+tt:1018:Brain Dragon	UI:Monstermon	Capaz de resolver a fusão a frio e de te comer vivo.
+tt:1018:Sword Pig	UI:Monstermon	Dizem que quem tirar a espada do porco será rei da Baconlândia.
+tt:1018:Tough Bunny	UI:Monstermon	Ele provavelmente nem é o pior coelho que você conheceu hoje.
+tt:1018:Wonder Bird	UI:Monstermon	Dizem que quem consegue ouvir o piado dele não é surdo.
+tt:1018:Golden Dewdrop	UI:Monstermon	Ele não surgiu de nenhum tipo de chuva.
+tt:1018:Forbidden Book	UI:Monstermon	Contém as respostas de qualquer prova que você fizer, ao custo da sua alma.
+tt:1018:Pot of Grease	UI:Monstermon	Permite comprar dois infartos para o seu corpo.
+tt:1018:Mr. Nice Guy	UI:Monstermon	Ele é um cara legal, capaz de cortejar a milady.
+tt:1018:Egg Head	UI:Monstermon	A cabeça dele só está presa aí dentro ou o quê?
+tt:1018:Snuggly Bear	UI:Monstermon	Vai lá. Dá um abraço nele... alguém tem que dar.
+tt:1018:Froyo Ghost	UI:Monstermon	Aquele friozinho no ar é só esse espírito saboroso.
+tt:1018:Dank Magician	UI:Monstermon	O mago supremo em matéria de drogas e memes.
+tt:1018:Sock Spirit	UI:Monstermon	É um espírito que assombra todas as meias sem par.
+tt:1018:Caterpillar Dog	UI:Monstermon	Ele se transforma em... Gato Borboleta?
+tt:1018:Mysterious Package	UI:Monstermon	Você provavelmente saberia o que tem dentro se não tivesse roubado da varanda de alguém.
+tt:1018:Killer Eye	UI:Monstermon	Ele tudo vê, tudo sabe, mas não pode contar nada, pois não tem boca.
+tt:1018:Mole Mole	UI:Monstermon	É uma toupeira que mora em pintas. Que nojo.
+tt:1018:Evil Thwarter	UI:Monstermon	Ele não frustra o mal, ele é um frustrador que É mau.
+tt:1019:Slurpolotl	UI:MonstermonLocations	Escondido embaixo da sua cama.
+tt:1019:Bung Deetle	UI:MonstermonLocations	Escondido no fundo da caixa do Booboo.
+tt:1019:Stoic Seagull	UI:MonstermonLocations	O pássaro deixa cair no recreio.
+tt:1019:Bloaty	UI:MonstermonLocations	Ganha ao começar a missão da Carla tendo o mapa dos dutos dela.
+tt:1019:Disappointed Snake	UI:MonstermonLocations	Obtida ao completar Pais Helicóptero sem contar ao Monty da traição que está por vir.
+tt:1019:Petty Piranha	UI:MonstermonLocations	Tente dar descarga no Guppy.
+tt:1019:Carnivorous Nimbus	UI:MonstermonLocations	Escondida no andaime perto do heliponto.
+tt:1019:Dumb Fish	UI:MonstermonLocations	Tente devolver o Guppy ao aquário.
+tt:1019:Hard Boogar	UI:MonstermonLocations	Escondida embaixo de uma carteira na sala do Sr. Scippio.
+tt:1019:Ultralodon	UI:MonstermonLocations	Seja devorado pela Linda.
+tt:1019:Birb	UI:MonstermonLocations	No parapeito com vista para a frente da escola.
+tt:1019:Suspicious Lion	UI:MonstermonLocations	Obtida ao completar a missão da Carla.
+tt:1019:Balloon Boar	UI:MonstermonLocations	Encontrada no corpo da enfermeira depois que o Nugget a ataca.
+tt:1019:Bullzerker	UI:MonstermonLocations	Seja cortado ao meio pelo Kevin.
+tt:1019:Man On Fire	UI:MonstermonLocations	Morra queimado pela Ms. Lovelett.
+tt:1019:Cigaretmon	UI:MonstermonLocations	Escondida atrás da placa de proibido fumar na enfermaria.
+tt:1019:Cyclops Duckling	UI:MonstermonLocations	Revelada ao resolver o quebra-cabeça dos patos no refeitório.
+tt:1019:Hearty Heart	UI:MonstermonLocations	Interrompa três vezes a ligação da Ms. Applegate com o Bob.
+tt:1019:Jawless Dog	UI:MonstermonLocations	Seja mordido pelo Booboo.
+tt:1019:Chair of Spikes	UI:MonstermonLocations	Caia num alçapão.
+tt:1019:Frowny Frog	UI:MonstermonLocations	Obtida ao completar a missão do zelador
+tt:1019:Mean Green Penguin	UI:MonstermonLocations	Atrás das mesas na sala da câmara de reversão.
+tt:1019:Tree Froggy	UI:MonstermonLocations	Leve um chute do Monty contra a parede por empurrar ele no recreio.
+tt:1019:Thikorita	UI:MonstermonLocations	Complete o desafio do carrinho de controle no depósito do zelador.
+tt:1019:Shrewd Goblin	UI:MonstermonLocations	Revelada depois de contar ao Monty que o Felix vai traí-lo.
+tt:1019:Literally Grass	UI:MonstermonLocations	Passe por cima de si mesmo com o cortador de grama.
+tt:1019:Ohfaka Tornado	UI:MonstermonLocations	Obtida ao completar a missão da professora
+tt:1019:Monstrous Flytrap	UI:MonstermonLocations	Obtida ao completar a missão da Emmy
+tt:1019:Chill Stump	UI:MonstermonLocations	Escondido na árvore do parquinho.
+tt:1019:Mystical Tomato	UI:MonstermonLocations	Dê ketchup para o Sr. Scippio beber no almoço.
+tt:1019:Meatball	UI:MonstermonLocations	Complete Nuggeu e Lilieta.
+tt:1019:Tricerabottom	UI:MonstermonLocations	Seja atingido por um meteoro ao ficar tempo demais no telhado depois que o Birdy te deixa lá.
+tt:1019:Brain Dragon	UI:MonstermonLocations	Tire nota máxima dando aula de reforço para a filha da Cindy.
+tt:1019:Sword Pig	UI:MonstermonLocations	Obtida ao completar a missão do zelador
+tt:1019:Tough Bunny	UI:MonstermonLocations	Seja atacado por um coelho.
+tt:1019:Wonder Bird	UI:MonstermonLocations	Dê à Linda o nugget de jacaré dela em vez do pato no fim de Nuggeu e Lilieta.
+tt:1019:Golden Dewdrop	UI:MonstermonLocations	Devolva o troféu à estante de troféus do corredor.
+tt:1019:Forbidden Book	UI:MonstermonLocations	Escondido na estante escura da biblioteca.
+tt:1019:Pot of Grease	UI:MonstermonLocations	Dê um comprimido para a Ms. Applegate no almoço.
+tt:1019:Mr. Nice Guy	UI:MonstermonLocations	Obtida ao completar a missão da Alice
+tt:1019:Egg Head	UI:MonstermonLocations	Dada pelo diretor verdadeiro por dizer que você gosta de 'OOG'.
+tt:1019:Snuggly Bear	UI:MonstermonLocations	Dê um nugget ao Nugget depois que ele quebra as pernas.
+tt:1019:Froyo Ghost	UI:MonstermonLocations	Revelado ao digitar o código da página roxa no telhado.
+tt:1019:Dank Magician	UI:MonstermonLocations	Invocado pela Mágica ao tentar recrutá-la para uma peça.
+tt:1019:Sock Spirit	UI:MonstermonLocations	Use a chave do telhado para abrir os achados e perdidos.
+tt:1019:Caterpillar Dog	UI:MonstermonLocations	Encontrado no Booboo depois que ele desce o escorregador.
+tt:1019:Mysterious Package	UI:MonstermonLocations	Confira a caixa que o zelador entrega durante a missão do Felix.
+tt:1019:Killer Eye	UI:MonstermonLocations	Examine o robô derrotado na sala de aula.
+tt:1019:Mole Mole	UI:MonstermonLocations	Arranque a tiro a pinta da cara do Regis na missão final.
+tt:1019:Evil Thwarter	UI:MonstermonLocations	Zere o jogo.
+tt:1020:Slurpolotl	UI:MonstermonNames	Sugaxolote
+tt:1020:Bung Deetle	UI:MonstermonNames	Bosouro Besteiro
+tt:1020:Stoic Seagull	UI:MonstermonNames	Gaivota Estoica
+tt:1020:Bloaty	UI:MonstermonNames	Inchadinho
+tt:1020:Disappointed Snake	UI:MonstermonNames	Cobra Decepcionada
+tt:1020:Petty Piranha	UI:MonstermonNames	Piranha Mesquinha
+tt:1020:Carnivorous Nimbus	UI:MonstermonNames	Nimbo Carnívoro
+tt:1020:Dumb Fish	UI:MonstermonNames	Peixe Burro
+tt:1020:Hard Boogar	UI:MonstermonNames	Meleca Dura
+tt:1020:Ultralodon	UI:MonstermonNames	Ultralodonte
+tt:1020:Birb	UI:MonstermonNames	Passarim
+tt:1020:Suspicious Lion	UI:MonstermonNames	Leão Desconfiado
+tt:1020:Balloon Boar	UI:MonstermonNames	Javali Balão
+tt:1020:Bullzerker	UI:MonstermonNames	Tourserker
+tt:1020:Man On Fire	UI:MonstermonNames	Homem em Chamas
+tt:1020:Cigaretmon	UI:MonstermonNames	Cigarrimon
+tt:1020:Cyclops Duckling	UI:MonstermonNames	Patinho Ciclope
+tt:1020:Hearty Heart	UI:MonstermonNames	Coração Coraçudo
+tt:1020:Jawless Dog	UI:MonstermonNames	Cão Sem Mandíbula
+tt:1020:Chair of Spikes	UI:MonstermonNames	Cadeira de Espinhos
+tt:1020:Frowny Frog	UI:MonstermonNames	Sapo Carrancudo
+tt:1020:Mean Green Penguin	UI:MonstermonNames	Pinguim Verde Malvado
+tt:1020:Tree Froggy	UI:MonstermonNames	Pererequinha
+tt:1020:Thikorita	UI:MonstermonNames	Parrudorita
+tt:1020:Shrewd Goblin	UI:MonstermonNames	Goblin Astuto
+tt:1020:Literally Grass	UI:MonstermonNames	Literalmente Grama
+tt:1020:Ohfaka Tornado	UI:MonstermonNames	Tornado de Tapora
+tt:1020:Monstrous Flytrap	UI:MonstermonNames	Dioneia Monstruosa
+tt:1020:Chill Stump	UI:MonstermonNames	Toco de Boa
+tt:1020:Mystical Tomato	UI:MonstermonNames	Tomate Místico
+tt:1020:Meatball	UI:MonstermonNames	Almôndega
+tt:1020:Tricerabottom	UI:MonstermonNames	Tricerabunda
+tt:1020:Brain Dragon	UI:MonstermonNames	Dragão Cérebro
+tt:1020:Sword Pig	UI:MonstermonNames	Porco Espada
+tt:1020:Tough Bunny	UI:MonstermonNames	Coelho Casca-Grossa
+tt:1020:Wonder Bird	UI:MonstermonNames	Pássaro Maravilha
+tt:1020:Golden Dewdrop	UI:MonstermonNames	Orvalho Dourado
+tt:1020:Forbidden Book	UI:MonstermonNames	Livro Proibido
+tt:1020:Pot of Grease	UI:MonstermonNames	Pote de Gordura
+tt:1020:Mr. Nice Guy	UI:MonstermonNames	Sr. Bonzinho
+tt:1020:Egg Head	UI:MonstermonNames	Cabeça de Ovo
+tt:1020:Snuggly Bear	UI:MonstermonNames	Urso Fofinho
+tt:1020:Froyo Ghost	UI:MonstermonNames	Fantasma de Frozen
+tt:1020:Dank Magician	UI:MonstermonNames	Mago Brisado
+tt:1020:Sock Spirit	UI:MonstermonNames	Espírito da Meia
+tt:1020:Caterpillar Dog	UI:MonstermonNames	Cão Lagarta
+tt:1020:Mysterious Package	UI:MonstermonNames	Pacote Misterioso
+tt:1020:Killer Eye	UI:MonstermonNames	Olho Assassino
+tt:1020:Mole Mole	UI:MonstermonNames	Toupeira Pinta
+tt:1020:Evil Thwarter	UI:MonstermonNames	Frustrador do Mal
+tt:1021:SchoolyardTime	UI:TimePeriods	Antes da Aula
+tt:1021:MorningTime	UI:TimePeriods	Aula da Manhã
+tt:1021:LunchTime	UI:TimePeriods	Almoço
+tt:1021:RecessTime	UI:TimePeriods	Recreio
+tt:1021:AfterSchool	UI:TimePeriods	Depois da Aula
+tt:1021:HomeTime	UI:TimePeriods	Em Casa
+tt:1021:NuggetTime	UI:TimePeriods	Caverna do Nugget
+tt:1021:Home	UI:TimePeriods	Casa
+tt:1021:TrueEndTime	UI:TimePeriods	Fim
+tt:1022:Paused	UI:UITable	Pausado
+tt:1022:Restart	UI:UITable	Recomeçar
+tt:1022:Quit	UI:UITable	Sair
+tt:1022:MissionMap	UI:UITable	Mapa de Missões
+tt:1022:Assignments	UI:UITable	Tarefas
+tt:1022:Back	UI:UITable	Voltar
+tt:1022:None	UI:UITable	Nenhum
+tt:1022:Apply	UI:UITable	Aplicar
+tt:1022:Options	UI:UITable	Opções
+tt:1022:Video	UI:UITable	Vídeo
+tt:1022:Audio	UI:UITable	Áudio
+tt:1022:Resolution	UI:UITable	Resolução
+tt:1022:FullScreen	UI:UITable	Tela Cheia
+tt:1022:Resume	UI:UITable	Continuar
+tt:1022:Music	UI:UITable	Música
+tt:1022:SFX	UI:UITable	SFX
+tt:1022:UI	UI:UITable	Interface
+tt:1022:Try Again	UI:UITable	Tentar de Novo
+tt:1022:YouDied	UI:UITable	Você morreu.
+tt:1022:Wednesday	UI:UITable	Quarta-feira
+tt:1022:NewFile	UI:UITable	Novo Jogo
+tt:1022:EraseData	UI:UITable	Apagar Dados
+tt:1022:AreYouSure	UI:UITable	Tem certeza de que quer apagar os dados do Jogo {0}? Você vai perder todos os itens desbloqueados e Monstermon!
+tt:1022:Play	UI:UITable	Jogar
+tt:1022:File#1	UI:UITable	Jogo 1
+tt:1022:File#2	UI:UITable	Jogo 2
+tt:1022:File#3	UI:UITable	Jogo 3
+tt:1022:YesDelete	UI:UITable	Sim. Apague os dados.
+tt:1022:NoDelete	UI:UITable	Não. Não apague.
+tt:1022:Wednesday#	UI:UITable	Quarta-feira #{0}
+tt:1022:Again	UI:UITable	(de novo)
+tt:1022:AgainX	UI:UITable	(de novo x{0})
+tt:1022:MovingDialogueText	UI:UITable	Texto de Diálogo Animado
+tt:1022:MovingDialogueTip	UI:UITable	Ativa/desativa o movimento do texto quando personagens como a professora falam.
+tt:1022:ColorBlindAssistance	UI:UITable	Assistência para Daltonismo
+tt:1022:ColorBlindTip	UI:UITable	Ativa/desativa rótulos nos objetos citados pela cor.
+tt:1022:Accessibility	UI:UITable	Acessibilidade
+tt:1022:Red	UI:UITable	Vermelho
+tt:1022:Blue	UI:UITable	Azul
+tt:1022:Green	UI:UITable	Verde
+tt:1022:Yellow	UI:UITable	Amarelo
+tt:1022:Orange	UI:UITable	Laranja
+tt:1022:Purple	UI:UITable	Roxo
+tt:1022:Black	UI:UITable	Preto
+tt:1022:White	UI:UITable	Branco
+tt:1022:WhatShouldIBring	UI:UITable	O que devo levar para a escola hoje?
+tt:1022:ItemsRemaining	UI:UITable	Itens Restantes:
+tt:1022:NewMonstermonDiscovered	UI:UITable	Novo Monstermon Descoberto
+tt:1022:Monstermon	UI:UITable	Monstermon
+tt:1022:Pink	UI:UITable	Rosa
+tt:1022:Controls	UI:UITable	Controles
+tt:1022:Move	UI:UITable	Mover
+tt:1022:Interact	UI:UITable	Interagir
+tt:1022:EatApple	UI:UITable	Comer Maçã
+tt:1022:SpaceBar	UI:UITable	Barra de Espaço
+tt:1022:SkipDialogue	UI:UITable	Pular Diálogo
+tt:1022:G	UI:UITable	G
+tt:1022:R	UI:UITable	R
+tt:1022:B	UI:UITable	B
+tt:1022:Controller	UI:UITable	Controle
+tt:1022:Keyboard	UI:UITable	Teclado
+tt:1022:Kindergarten	UI:UITable	Kindergarten
+tt:1022:DayComplete	UI:UITable	Dia Concluído!
+tt:1022:Language	UI:UITable	Idioma
+tt:1023:Playbook	UI:UnlockedItems	<size=60>O Livro de Peças da Professora</size><br>Um livro com várias peças que a professora talvez queira montar. Também pode ser mostrado à Agnes como sinal de coragem.
+tt:1023:VentMap	UI:UnlockedItems	<size=60>Mapa dos Dutos da Carla</size><br>Um mapa do sistema de ventilação desenhado pela Carla. Levá-lo para a escola libera todos os dutos.
+tt:1023:Mop	UI:UnlockedItems	<size=60>O Esfregão do Zelador</size><br>Um esfregão com uma história brutal e sangrenta. Assusta crianças e cabe direitinho nos buracos de golfe.
+tt:1023:GatorNugget	UI:UnlockedItems	<size=60>O Nugget da Linda</size><br>Um Nugget da Amizade<sup>TM</sup> especial que mostra que você é amigo da Linda. Mostre a ela e ela te leva ao covil secreto dela.
+tt:1023:WhiteFlower	UI:UnlockedItems	<size=60>A Flor Branca</size><br>Uma flor rara cultivada no jardim da Emmy. Anula por pouco tempo os efeitos da gosma. Os coelhos também odeiam ela.
+tt:1023:SuperCure	UI:UnlockedItems	<size=60>A Cura Especial</size><br>Uma substância secreta produzida pela Applesoft. Pode anular as mutações da gosma se você tiver o equipamento certo.
+tt:1023:Decoder	UI:UnlockedItems	<size=60>O Decodificador da Alice</size><br>Um vidro decodificador roxo. Consegue ler os códigos secretos do laboratório.
+tt:1023:CarRemote	UI:UnlockedItems	<size=60>O Controle dos Carrinhos</size><br>Controla todos os carrinhos de controle remoto da escola.

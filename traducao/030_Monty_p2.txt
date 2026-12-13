@@ -1,0 +1,163 @@
+db:c69:e84:M	OPCAO	Ah, é.
+db:c69:e85:M	OPCAO	Consegue ler isto?
+db:c69:e86:D	FALA:Monty	Qual é, garoto. Você sabe que eu não faço nada de gra-<kgwait> Ei!<kgwait> Essa é a letra do Jerome!
+db:c69:e87:M	OPCAO	É mesmo?
+db:c69:e88:D	FALA:Monty	É!<kgwait> É mais um daqueles enigmas idiotas dele.
+db:c69:e89:M	OPCAO	O que diz aí?
+db:c69:e90:D	FALA:Monty	"Na hora antes do último sinal tocar.<kgwait><br> Fale com os patos e trate de escutar.
+db:c69:e91:M	OPCAO	Continua.
+db:c69:e92:D	FALA:Monty	Pato do meio, pato da direita, pato da gosma, e tal.<kgwait><br>Pato amarelo, pato vermelho, pato da esquerda, azul.
+db:c69:e93:M	OPCAO	Entendi.
+db:c69:e94:D	FALA:Monty	Tá. Claro que entendeu.<kgwait> Tem mais umas baboseiras sobre sacudir a máquina de refrigerante pra conferir o código e sair da sala pra reiniciar. Seja lá o que isso quer dizer.
+db:c69:e95:M	OPCAO	Interessante.
+db:c69:e96:D	FALA:Monty	Vou deixar esta página na máquina pra você conferir "na hora antes do último sinal tocar."
+db:c69:e97:M	OPCAO	Agradeço por isso.
+db:c69:e98:D	FALA:Monty	Some daqui, garoto. Tô comendo.
+db:c69:e99:M	OPCAO	(Sumir daqui.)
+db:c69:e100:M	OPCAO	Qual era o código mesmo?
+db:c86:e2:D	FALA:Monty	Aula da manhã idiota. Não dá pra tocar meu negócio sem os braços.
+db:c86:e3:M	OPCAO	Tem cigarro aí?
+db:c86:e4:D	FALA:Monty	Normalmente eu teria, mas vendi tudo pro inspetor ontem.
+db:c86:e5:M	OPCAO	Droga.
+db:c86:e6:M	OPCAO	(Deixar ele remoendo.)
+db:c86:e7:M	OPCAO	Me dá aula de matemática?
+db:c86:e8:D	FALA:Monty	Claro que dou. Eu sou mais inteligente que todos vocês, crianças, juntos.
+db:c86:e9:M	OPCAO	Legal. Valeu.
+db:c86:e10:D	FALA:Monty	Qual é, garoto. Você já me conhece melhor que isso. Vai te custar.
+db:c86:e11:M	OPCAO	Quanto?
+db:c86:e12:D	FALA:Monty	 Vai te custar um... <kgwait>comprimido.
+db:c86:e13:M	OPCAO	Um comprimido?
+db:c86:e14:D	FALA:Monty	É! Você me arruma um comprimido, eu te ensino matemática.
+db:c86:e15:M	OPCAO	Vou ver o que dá pra fazer.
+db:c86:e16:M	OPCAO	Aqui está.
+db:c86:e17:D	FALA:Monty	Bom fazer negócio com você. Então, quem é que eu vou ensinar?
+db:c86:e19:D	FALA:Monty	Já pegou o comprimido?
+db:c86:e20:M	OPCAO	Ainda não.
+db:c86:e21:M	OPCAO	A filha da Cindy.
+db:c86:e22:M	OPCAO	Uma boneca.
+db:c86:e23:D	FALA:Monty	Bom, tomara que esse fruto tenha caído muito, muito, muito longe do pé.
+db:c86:e24:M	OPCAO	Acho que não caiu.
+db:c86:e25:D	FALA:Monty	Boneca não faz conta.
+db:c86:e26:M	OPCAO	Nem a Cindy.
+db:c86:e27:D	FALA:Monty	Quer saber?<kgwait> Toma. Pega isto.
+db:c86:e28:M	OPCAO	O que é isso?
+db:c86:e34:D	FALA:Monty	Você é tão burro quanto a Cindy?<kgwait> É uma calculadora! Ela faz as contas por você.
+db:c86:e35:M	OPCAO	Uma calculadora?
+db:c86:e36:D	FALA:Monty	É! Ela faz as contas por você. Acho que é uma solução bem melhor do que eu ter um aneurisma tentando ensinar matemática pra Cindy.
+db:c86:e37:M	OPCAO	Bem pensado.
+db:c86:e38:M	OPCAO	Boa ideia.
+db:c86:e39:D	FALA:Monty	É! Acho que é uma solução bem melhor do que eu ter um aneurisma tentando ensinar matemática pra vocês, seus bobocas.
+db:c86:e40:D	FALA:Monty	Divirta-se ensinando matemática pra Cindy. Gente mais corajosa e mais inteligente que você já tentou.
+db:c86:e41:M	OPCAO	Agradeço por isso.
+db:c86:e42:D	FALA:Monty	Ela sabe de alguma coisa. Tô te falando, tem algo de errado com ela.
+db:c86:e43:M	OPCAO	Deve ter mesmo.
+db:c86:e44:D	FALA:Monty	Ah, não, nada disso. Você não vai me arrastar pra isso. Eu saqueio as peças com prazer quando você terminar, mas não vou me meter entre você e a bola da morte.
+db:c86:e45:M	OPCAO	Faz sentido.
+db:c86:e46:D	FALA:Monty	Mal posso esperar pra pôr as mãos nessas peças de robô suculentas!<kgwait> Talvez eu até faça meus braços funcionarem!
+db:c86:e47:M	OPCAO	Pode pegar isto?
+db:c86:e48:D	FALA:Monty	Se eu posso?!<kgwait> Você sabe o que é isso?!<kgwait> Claro que eu pego, caramba!<kgwait> Enfia com um tapa na entradinha das minhas costas!
+db:c86:e49:M	OPCAO	(Plaft, plaft.)
+db:c86:e50:D	FALA:Monty	Vamos, braços! Mexam!<kgwait> MEXAM!
+db:c86:e52:D	FALA:Monty	Não acredito!<kgwait> Não fico feliz assim desde-
+db:c86:e53:M	OPCAO	Que fechou aquele negócio em Bangkok?
+db:c86:e54:D	FALA:Monty	É!<kgwait> Pera... <kgwait>como você sabe disso?
+db:c86:e55:M	OPCAO	Chute de sorte.
+db:c86:e56:D	FALA:Monty	Bom, enfim, eu normalmente não faço nada de graça, mas acho que isso pede um favor especial. Pode ficar com uma dessas belezinhas.
+db:c86:e57:M	OPCAO	Um comprimido?
+db:c86:e58:D	FALA:Monty	É! É a minha receita especial de ontem. A Applegate adora. Agora, se me der licença, eu tenho um robô pra saquear!
+db:c86:e59:M	OPCAO	Divirta-se.
+db:c86:e61:D	FALA:Monty	Ótimo. Ele caiu.<kgwait> Vem me chamar quando ele apagar.
+db:c86:e62:M	OPCAO	Tá bom.
+db:c86:e63:M	OPCAO	Fico feliz por você.
+db:c86:e64:D	FALA:Monty	Ei!<kgwait> Tem um negocinho de controle aqui dentro. Acho que é só eu apertar este botão e...
+db:c86:e66:D	FALA:Monty	Isso!<kgwait> Ah, isso é muito legal!<kgwait> Eu podia passar o dia todo fazendo isso!
+db:c86:e68:D	FALA:Regis	Atenção, alunos!<kgwait> Atenção, alunos!<kgwait> Devido a circunstâncias imprevistas, a aula vai terminar mais cedo hoje! Por favor, dirijam-se para fora.
+db:c86:e69:D	FALA:Austin	A aula acabou mais cedo?!<kgwait> Uhuu!<kgwait> Deve ser nossa recompensa por matar aquele robô!
+db:c86:e70:D	FALA:Alice	Acho que não.<kgwait> Alguma coisa deu errado, ele está tentando esconder e precisa que todo mundo saia daqui.
+db:c86:e71:D	FALA:Felix	Bem, eu não passo nem mais um minuto neste lugar horroroso. Eu planejava uma fuga, e eis a oportunidade!<kgwait> Adeus.
+db:c86:e72:D	FALA:Carla	Ainda bem que eu não perdi tempo preparando atalhos. Tenho a impressão de que a gente não volta aqui amanhã.<kgwait> Tô fora, amigos.
+db:c86:e73:D	FALA:Emmy	Acho que posso passar mais tempo na horta.
+db:c86:e74:D	FALA:Cindy	É, acho que o riquinho tem razão. Quem sabe ele me deixa andar na limusine dele.
+db:c86:e75:D	FALA:Alice	Eu lembro de alguma coisa sobre aquele robô. Já vi ele antes. O Regis tem alguma coisa a ver com isso. Vou dar uma olhada na sala do diretor.
+db:c86:e76:D	FALA:Austin	Me espera, Alice!<kgwait> Eu vou com você!
+db:c86:e78:D	FALA:Monty	Tem tanta coisa legal aqui dentro!<kgwait> A Penny não chega nem perto disso aqui!
+db:c86:e79:M	OPCAO	Isso é meio mórbido.
+db:c86:e80:D	FALA:Monty	O cadáver sem cabeça da nossa professora está apodrecendo ali no canto e ninguém disse uma palavra. Me perdoe por não derramar uma lágrima pela garota laser cujo vestido eu estou usando.
+db:c86:e81:M	OPCAO	Justo.
+db:c86:e82:M	OPCAO	(Deixar ele saquear o robô.)
+db:c86:e83:D	FALA:Monty	É bom ter os braços E as pernas funcionando de novo.<kgwait> Valeu, garoto.
+db:c86:e84:M	OPCAO	De nada.
+db:c87:e2:D	FALA:Monty	Ei! Pra trás, garoto! É a minha vez de subir no forte e descer no escorregador.
+db:c87:e3:M	OPCAO	Então vai.
+db:c87:e4:D	FALA:Monty	Eu tô tentando! É difícil subir uma escada com os braços assim!
+db:c87:e5:M	OPCAO	Então sai.
+db:c87:e6:D	FALA:Monty	Tá... <kgwait>se você me pagar.
+db:c87:e7:M	OPCAO	Sério?
+db:c87:e8:D	FALA:Monty	Os tempos são difíceis quando você não consegue mexer os braços. Me arruma uma grana que eu saio.
+db:c87:e9:M	OPCAO	Vou te empurrar.
+db:c87:e10:M	OPCAO	Tá bom.
+db:c87:e11:D	FALA:Monty	Hehehe!<kgwait> Boa sorte!<kgwait> Meus braços podem não funcionar, mas minhas pernas foram aprimoradas bionicamente. Eu não saio daqui.
+db:c87:e12:M	OPCAO	Onde arrumo uma grana?
+db:c87:e13:D	FALA:Monty	Eu diria pra falar com o ricaço ali.<kgwait> O garoto tem um fundo fiduciário. Aposto que ele tem um dólar pra te emprestar.
+db:c87:e14:D	FALA:Monty	E aí? Trouxe meu dinheiro?
+db:c87:e15:M	OPCAO	Toma. Agora sai.
+db:c87:e16:M	OPCAO	Ainda não.
+db:c87:e17:D	FALA:Monty	Bom fazer negócio com você.
+db:c87:e18:M	OPCAO	'Bom' é exagero.
+db:c87:e19:D	FALA:Monty	Mesmo sem braços, eu ainda consigo lucrar no dia só ficando parado em algum lugar.<kgwait> Cara, como eu sou bom.
+db:c87:e20:M	OPCAO	Bom demais.
+db:c87:e21:M	OPCAO	Que tal isto aqui?
+db:c87:e22:D	FALA:Monty	Se fosse ontem, eu diria que sim, mas agora eu tô andando bem. São os meus braços que não funcionam.
+db:c87:e23:M	OPCAO	E o Stevie?
+db:c87:e24:D	FALA:Monty	Quer dizer... <kgwait>a gente ia fazer nosso grupo de apoio na biblioteca, mas, como você ajudou o assassinozinho do machado ali, não tem ninguém pra tomar conta da Sala de Estudos.
+db:c87:e25:M	OPCAO	(Empurrar mesmo assim.)
+db:c87:e26:D	FALA:Monty	Ah, é?!<kgwait> Então vai ser assim!<kgwait> TODA A ENERGIA PARA AS PERNAS!!
+db:c87:e27:M	OPCAO	Do que você tá falando?
+db:c100:e2:D	FALA:Monty	Muito bem. Vamos ver o que temos aqui.<kgwait>Nossa, ela até escreve rimando!
+db:c100:e3:M	OPCAO	O que diz aí?
+db:c100:e4:D	FALA:Monty	"Meu coração arde e se parte, minha fúria em fogo faz tremer toda parte."
+db:c100:e5:D	FALA:Monty	"Que megera maldita, que vadia, que horror, ela roubou o meu Sr. McLemore!"
+db:c100:e6:D	FALA:Monty	Opa, isso tá ficando picante!
+db:c100:e7:M	OPCAO	Continua lendo!
+db:c100:e8:D	FALA:Monty	"A pele tão clara, o cabelo tão escuro.<kgwait> Peguei os dois aos beijos no parque, eu juro!"
+db:c100:e9:D	FALA:Monty	"Eu gritei! Perguntei a razão!<kgwait> Ele disse que eu não o satisfaço, não!"
+db:c100:e10:M	OPCAO	O que isso quer dizer?
+db:c100:e11:D	FALA:Monty	Sei lá, caramba. A mulher é completamente desequilibrada.
+db:c100:e12:M	OPCAO	Continua lendo!
+db:c100:e13:D	FALA:Monty	"Eu não podia acreditar. Mal conseguia olhar.<kgwait> E aí ele disse que eu não sei cozinhar!"
+db:c100:e14:D	FALA:Monty	"E o prego final, o pior do seu mal! Disse que odeia que eu fale rimando, afinal!"
+db:c100:e15:D	FALA:Monty	Era de se esperar que isso tivesse aparecido antes do casamento.
+db:c100:e16:M	OPCAO	Né?
+db:c100:e17:D	FALA:Monty	Parece que você tem bastante material pra usar. É só lembrar de tudo isso que vai dar certo.
+db:c100:e18:M	OPCAO	Valeu, Monty.
+db:c100:e19:D	FALA:Monty	Ei, um dólar é um dólar.
+db:c100:e20:M	OPCAO	(Ir embora.)
+db:c265:e2:D	FALA:Monty	Tá bom, garoto.<kgwait> Seja sincero comigo. Ele tá planejando me apunhalar pelas costas?
+db:c265:e3:M	OPCAO	Tá, sim.
+db:c265:e4:M	OPCAO	Que eu saiba, não.
+db:c265:e5:D	FALA:Monty	Foi o que eu imaginei. Vai lá fazer aquele seu lance do fio...<kgwait> Eu...<kgwait> alcanço vocês depois.
+db:c265:e6:M	OPCAO	Tá bom, Monty.
+db:c265:e7:D	FALA:Monty	Hmmm...<kgwait> Se você insiste.<kgwait> Parece que eu tenho um helicóptero pra pegar.
+db:c265:e8:M	OPCAO	Parece que sim.
+db:c265:e9:D	FALA:Monty	A gente só tá esperando você abrir este portão.
+db:c265:e10:M	OPCAO	Então continuem esperando.
+db:c265:e11:D	FALA:Monty	Pode ir na frente. Eu tenho umas coisas pra planejar.
+db:c265:e12:M	OPCAO	Tá bom.
+db:c266:e2:D	FALA:Monty	Biblioteca padrão
+db:c266:e3:M	OPCAO	Aham.
+db:c266:e4:D	FALA:Monty	Ela não vai deixar a gente passar. Precisamos de uma distração.
+db:c266:e5:M	OPCAO	Eu vou dar um jeito.
+db:c270:e2:D	FALA:Monty	Que emoção! Mal posso esperar pra começar meu negócio novo!
+db:c270:e3:M	OPCAO	Que ótimo, Monty.
+db:c270:e4:D	FALA:Monty	Quer me apunhalar pelas costas...<kgwait> Ele vai ver.
+db:c270:e5:M	OPCAO	O que você fez?
+db:c270:e6:D	FALA:Monty	Eu consertei o lança-mísseis. Não gosto de deixar gente de má-fé invadir o meu território.
+db:c270:e7:M	OPCAO	Ah.
+db:c270:e8:D	FALA:Monty	Vamos ver se o Felix gosta de ficar aleijado, pra variar.
+db:c270:e9:M	OPCAO	Sim. Vamos ver.
+db:c270:e10:D	FALA:Monty	Pronto...<kgwait> Um babaca a menos no mundo. Tô me sentindo melhor.
+db:c270:e11:M	OPCAO	Eu também.
+db:c270:e12:D	FALA:Monty	Imagino que a professora não está aqui pra mandar a gente pra casa.
+db:c270:e13:M	OPCAO	Ela está à nossa volta.
+db:c270:e14:D	FALA:Monty	Eca.<kgwait> Acho que é a nossa deixa pra ir embora mesmo.
+db:c270:e15:M	OPCAO	Boa ideia.

@@ -1,0 +1,200 @@
+db:c20:e1:D	FALA:Alice	É meio estranho estar de volta aqui.
+db:c20:e2:M	OPCAO	Por quê?
+db:c20:e3:M	OPCAO	Que legal, Alice.
+db:c20:e4:D	FALA:Alice	Porque anteontem eu fui sequestrada e ontem me transformaram num monstro.
+db:c20:e5:M	OPCAO	Foi uma semana estranha.
+db:c20:e6:D	FALA:Alice	É. Só tô feliz de ter escapado. Acho que o Kevin e o nosso antigo diretor não tiveram a mesma sorte.
+db:c20:e7:M	OPCAO	Quem é Kevin?
+db:c20:e8:M	OPCAO	Cadê o seu antigo diretor?
+db:c20:e9:D	FALA:Alice	Outro menino que estudava aqui. A gente era bem amigo. Pelo jeito, a gente sumiu no mesmo dia.
+db:c20:e10:D	FALA:Alice	Sei lá. Ele tava aqui na segunda, mas pelo jeito sumiu desde então.
+db:c20:e17:M	OPCAO	Estranho.
+db:c20:e18:D	FALA:Alice	É, com certeza tem alguma coisa rolando nesta escola. Eu só queria lembrar o que aconteceu na segunda.
+db:c20:e19:M	OPCAO	Segunda?
+db:c20:e20:D	FALA:Alice	É. Foi o dia em que me levaram. Não lembro de nada. Eu costumo escrever num diário, mas ele também sumiu.
+db:c20:e21:M	OPCAO	Vou ficar de olho.
+db:c20:e22:M	OPCAO	Isso é seu?
+db:c20:e23:D	FALA:Alice	Você achou meu diário!<kgwait> Onde ele tava?
+db:c20:e24:M	OPCAO	Num covil secreto.
+db:c20:e25:D	FALA:Alice	Você sabe o que isso significa, né?
+db:c20:e26:M	OPCAO	Que você vive perdendo as coisas?
+db:c20:e27:M	OPCAO	Não.
+db:c20:e28:D	FALA:Alice	Não!...<kgwait> Bom, sim, acho. Mas também posso descobrir o que aconteceu comigo na segunda!
+db:c20:e29:M	OPCAO	Ah, que bom.
+db:c20:e30:D	FALA:Alice	Ah, espera um pouco.<kgwait> A caneta roxa sumiu! É a única coisa que abre o diário.
+db:c20:e31:M	OPCAO	Onde ela estaria?
+db:c20:e32:D	FALA:Alice	Sinceramente, não faço ideia.
+db:c20:e33:M	OPCAO	Ótimo.
+db:c20:e34:D	FALA:Alice	Talvez eu pudesse procurar perto dos achados e perdidos na sala do diretor, mas eu-<kgwait> eu não quero ver o Regis de novo.
+db:c20:e35:M	OPCAO	Eu procuro pra você.
+db:c20:e37:D	FALA:Alice	Significa que finalmente vou poder lembrar o que aconteceu comigo na segunda!
+db:c20:e43:D	FALA:Alice	Ele disse que topa?
+db:c20:e44:M	OPCAO	Sim, mas...
+db:c20:e45:D	FALA:Alice	Mas ele quer que eu veja ele jogar uma pedra?
+db:c20:e46:M	OPCAO	Bingo.
+db:c20:e47:D	FALA:Alice	Os meninos conseguem ser tão bobos. Pelo menos ele é meio fofo nisso.
+db:c20:e48:M	OPCAO	Pelo menos isso.
+db:c20:e49:M	OPCAO	Ainda não.
+db:c20:e50:M	OPCAO	Qual o problema do Regis?
+db:c20:e51:D	FALA:Alice	Sei lá. O cara é meio sinistro. Não tenho como provar, mas acho que ele teve alguma coisa a ver com o meu sumiço.
+db:c20:e52:D	FALA:Alice	Sério?!<kgwait> Ah, obrigada!<kgwait> Leva isto, caso a coisa fique feia.
+db:c20:e53:M	OPCAO	Uma faca?
+db:c20:e54:D	FALA:Alice	Todo cuidado é pouco. Ainda mais depois de ontem.
+db:c20:e55:M	OPCAO	Bem lembrado.
+db:c20:e56:M	OPCAO	Eu procuro a caneta.
+db:c20:e57:D	FALA:Alice	Você achou a caneta?
+db:c20:e58:M	OPCAO	Ainda não.
+db:c20:e59:M	OPCAO	Aham!
+db:c20:e60:D	FALA:Alice	Isso!<kgwait> Obrigada!<kgwait> Agora eu posso ler o que escrevi na segunda!
+db:c20:e61:M	OPCAO	O que diz aí?
+db:c20:e62:D	FALA:Alice	Hmmm...<kgwait> Que estranho. Parece que eu brinquei de casinha com o Kevin na sala do Sr. Scippio, mas depois disso arrancaram todas as páginas.
+db:c20:e63:M	OPCAO	Interessante.
+db:c20:e64:D	FALA:Alice	É. Tem alguma coisa que não bate aqui. 
+db:c20:e65:M	OPCAO	E o que a gente faz?
+db:c20:e66:D	FALA:Alice	Deve ter alguma coisa que eu não tô lembrando. Talvez se a gente refizer meus passos daquele dia, eu lembre o que aconteceu depois que fui pra diretoria!
+db:c20:e67:M	OPCAO	Pode dar certo.
+db:c20:e68:D	FALA:Alice	Então só precisamos de alguém que seja o Kevin e brinque de casinha comigo.
+db:c20:e69:M	OPCAO	Tipo quem?
+db:c20:e70:D	FALA:Alice	Bom, o Davey é um esquisitão fedorento total, então só sobra... o Austin.
+db:c20:e71:M	OPCAO	Vou ver se ele topa.
+db:c20:e74:M	OPCAO	Eu faço o Kevin.
+db:c20:e75:D	FALA:Alice	Não é a pior ideia, mas acho que seria melhor escolher alguém mais familiar pra mim.
+db:c20:e76:M	OPCAO	Quem é Kevin?
+db:c20:e77:D	FALA:Alice	Outro menino que estudava aqui. A gente era bem amigo. Pelo jeito, a gente sumiu no mesmo dia.
+db:c20:e102:D	FALA:Alice	Ei, Austin!<kgwait> Quero te pedir um favor.
+db:c20:e103:D	FALA:Austin	Ah!<kgwait> Hã...<kgwait> *aham*<kgwait> Oi, Alice!<kgwait> E aí?
+db:c20:e104:D	FALA:Alice	Preciso da sua ajuda pra recriar o meu dia. Quer brincar de casinha comigo na aula da manhã?
+db:c20:e105:D	FALA:Austin	<size=100>Hã, quero!<kgwait> Claro!</size>
+db:c20:e106:D	FALA:Austin	Quer dizer... <kgwait>é, acho que seria legal.
+db:c20:e107:D	FALA:Alice	Legal! Valeu!
+db:c20:e108:D	FALA:Austin	Ei! Quer me ver jogar esta pedra naquela janela?
+db:c20:e109:D	FALA:Alice	Hmmmm... não muito...
+db:c20:e112:D	FALA:Austin	Ei! Você me viu jogar aquela pedra mais cedo?
+db:c20:e113:D	FALA:Alice	Foi por isso que a Emmy tava chorando?
+db:c20:e114:D	FALA:Austin	Hããã...<kgwait> Não! Aquilo foi outra coisa!<kgwait> Enfim, te vejo na aula da manhã!
+db:c20:e116:D	FALA:Alice	Valeu, mas eu mesma resolvo isso. Te vejo na aula da manhã.
+db:c20:e117:M	OPCAO	Tá bom, então.
+db:c20:e118:M	OPCAO	Quer fazer uma peça?
+db:c20:e119:D	FALA:Alice	Hã... <kgwait>não?
+db:c20:e120:M	OPCAO	Por que não?
+db:c20:e121:M	OPCAO	Tá bom.
+db:c20:e122:D	FALA:Alice	Minha memória tá meio embaralhada, mas tenho a impressão de que as crianças sempre se machucam nessas peças, sei lá? Não sei.<kgwait> A Ms. Lovelett às vezes é meio doida.
+db:c20:e123:M	OPCAO	Entendi.
+db:c20:e124:M	OPCAO	Quer ajudar no jardim?
+db:c20:e125:D	FALA:Alice	*Suspiro*<kgwait> A Emmy e o jardim dela.<kgwait> Aquela menina é meio obcecada pelas plantas. Eu tento não me meter.
+db:c20:e126:M	OPCAO	Anotado.
+db:c66:e1:D	FALA:Applegate_Lunch	O diretor acabou de ligar e disse que quer ver a Alice na sala dele!<kgwait> Qual de vocês, crianças, é a Alice?
+db:c66:e2:D	FALA:Alice	Hã?<kgwait> O que eu fiz?
+db:c66:e4:D	FALA:Alice	Hmmm... <kgwait>acho que não foi aqui que aconteceu.
+db:c66:e5:M	OPCAO	O que aconteceu?
+db:c66:e6:D	FALA:Applegate_Lunch	Ele não disse. Só some daqui!
+db:c66:e7:D	FALA:Alice	Hmmm...<kgwait> tá, né.
+db:c66:e9:D	FALA:Regis	Atenção! Por favor, mandem a Alice para a sala do diretor! Alice na sala do diretor imediatamente! Obrigado!
+db:c66:e10:D	FALA:Alice	Hã?<kgwait> Que estranho. Eu não fiz nada. Acho melhor eu ir logo.
+db:c66:e11:D	FALA:Alice	Que bom, você veio. Vamos falar com o Sr. Scippio.
+db:c66:e12:M	OPCAO	Como a gente vai chegar lá?
+db:c66:e13:D	FALA:Austin	Eu posso jogar um hambúrguer na merendeira!<kgwait> Eu adoro jogar coisas!
+db:c66:e14:D	FALA:Alice	Vamos segurar essa de jogar coisas. Não queremos que você vá pra Sala de Estudos de novo.
+db:c66:e15:D	FALA:Austin	Ah, cara.<kgwait> Então como eu distraio ela?
+db:c66:e16:D	FALA:Alice	Você podia só... <kgwait>conversar com ela.
+db:c66:e17:D	FALA:Austin	Ah, é. Pode dar certo.
+db:c66:e18:D	FALA:Alice	Legal. Mãos à obra. Vamos, garoto.
+db:c66:e19:M	OPCAO	Tô logo atrás.
+db:c66:e20:D	FALA:Alice	O Scippio não quis abrir a porta. Vou tentar de novo no recreio.
+db:c66:e21:M	OPCAO	Se você diz.
+db:c66:e22:D	FALA:Alice	Nosso próximo passo tem que ser examinar o escorregador. A gente só espera o sinal tocar.
+db:c66:e23:M	OPCAO	Vão te chamar na diretoria.
+db:c66:e25:D	FALA:Alice	O quê? Por quê?
+db:c66:e26:M	OPCAO	O Regis vai te jogar num poço.
+db:c66:e27:D	FALA:Alice	É. Isso é meio... <kgwait>nada bom. Foi o Scippio que te contou?
+db:c66:e28:M	OPCAO	Mais ou menos.
+db:c66:e29:D	FALA:Alice	Bom, então é melhor eu começar a planejar minha fuga.
+db:c66:e30:M	OPCAO	O Scippio disse que você tem que ir.
+db:c66:e31:D	FALA:Alice	E daí? Você espera que eu me deixe jogar num poço?
+db:c66:e32:M	OPCAO	Vou cortar a energia.
+db:c66:e33:D	FALA:Alice	Argh...<kgwait> Isso não é nada bom. Tá. Vou ver se consigo fazer o Regis falar antes de ele tentar me jogar, mas é melhor você garantir que o que ele tá tentando fazer não funcione!
+db:c66:e34:M	OPCAO	Deixa comigo.
+db:c66:e35:D	FALA:Alice	É melhor você cortar a energia antes de me chamarem na diretoria.
+db:c66:e36:M	OPCAO	Pode deixar.
+db:c66:e37:M	OPCAO	Você devia levar isto.
+db:c66:e38:D	FALA:Alice	Uau... <kgwait>essa coisa me deixa estranha. Não quero isso.
+db:c66:e39:M	OPCAO	Você que sabe.
+db:c66:e40:D	FALA:Alice	Mas tenta ficar escondido na diretoria com isso quando me chamarem.
+db:c66:e41:M	OPCAO	Boa ideia.
+db:c66:e42:D	FALA:Austin	O quê?!<kgwait> Ele não pode fazer isso!
+db:c66:e43:D	FALA:Austin	É! A gente tem que te tirar daqui!
+db:c66:e44:D	FALA:Applegate_Lunch	Espera um segundo, Carla.<kgwait> Ei!<kgwait> O diretor acabou de ligar e disse que quer ver a Alice na sala dele!<kgwait> Qual de vocês, crianças, é a Alice?
+db:c66:e45:D	FALA:Alice	Só tô tentando lembrar o que aconteceu comigo na segunda.<kgwait> Nada que seja da sua conta.
+db:c66:e46:M	OPCAO	Se você diz.
+db:c66:e47:D	FALA:Regis	Atenção! Por favor, mandem a Alice para a sala do diretor! Alice na sala do diretor imediatamente! Obrigado!
+db:c66:e48:D	FALA:Alice	Hmmm...<kgwait> Acho que essa é uma boa hora pra arrancar umas respostas daquele sinistro.
+db:c66:e49:D	FALA:Austin	Só toma cuidado, Alice.
+db:c66:e50:D	FALA:Alice	Vou tomar.<kgwait> Me deseja sorte!
+db:c88:e3:D	FALA:Alice	Ai! Ai! Ai!<kgwait> Ai, que dor!<kgwait> Eu tô sangrando?
+db:c88:e4:D	FALA:Cindy	Se essa coisa verde saindo de você é o que você chama de sangue, então tá.
+db:c88:e5:D	FALA:Alice	Acho que eu devia ir... <kgwait><size=30>pro... <kgwait>escorregador.</size>
+db:c88:e6:D	FALA:Cindy	É, jura?<kgwait> Nem acredito que precisou de um regador na cara pra você sacar isso.
+db:c88:e8:D	FALA:Alice	Ei!<kgwait> O que você tá fazendo aqui?!<kgwait> Não tá vendo que eu tô tentando brincar de casinha?!
+db:c88:e9:D	FALA:Cindy	Me poupe.<kgwait> A única que brinca de casinha por aqui sou eu e quem tiver a sorte de ser meu namorado!
+db:c88:e10:D	FALA:Austin	Bom, na verdade, parece que nessa casinha de boneca cabem duas famílias!<kgwait> Acho que dá pra todo mundo brincar junto... <kgwait>se você achar um marido.
+db:c88:e23:D	FALA:Alice	Tomara que voltem logo! Saudade dos meus meninos!
+db:c88:e24:M	OPCAO	Isso tá te ajudando a lembrar?
+db:c88:e25:M	OPCAO	Imagino que sim.
+db:c88:e26:D	FALA:Alice	Tá!<kgwait> Sinto que alguma coisa vai acontecer logo. Vamos continuar brincando!
+db:c88:e27:M	OPCAO	Tá bom.
+db:c88:e28:D	FALA:Alice	Oba!<kgwait> Meu filho chegou!<kgwait> Agora a gente pode ajudar ele com a lição de casa!
+db:c88:e29:D	FALA:Cindy	Sem problema!<kgwait> Os meninos vivem atrás de mim mesmo.
+db:c88:e30:D	FALA:Alice	Duvido.
+db:c88:e31:D	FALA:Cindy	Cala a boca!<kgwait> Se eu não arrumar um homem, ninguém vai brincar de casinha! Pode apostar!
+db:c88:e33:D	FALA:Cindy	Lição de casa?!<kgwait> Que tipo de perdedor brinca de casinha pra fazer lição de casa?!
+db:c88:e34:D	FALA:Alice	Nosso filho faz a lição pra ter sucesso na vida, mas não se preocupa...<kgwait> Tenho certeza que ele vai dar uma boa gorjeta pra sua filha.
+db:c88:e35:D	FALA:Cindy	Ah, é?! Minha filha vai deixar seu filho quase morto de tanto apanhar! Fisicamente e academicamente!
+db:c88:e36:D	FALA:Cindy	Que raios o vagabundo do meu marido tá fazendo?
+db:c88:e37:D	FALA:Alice	Ele deve ter feito o mesmo que os seus últimos doze namorados e te largou por alguém que não fede e que consegue sair de casa.
+db:c88:e38:D	FALA:Cindy	Tá bom! Bom, se ele não sabe brincar de casinha direito, então ninguém mais brinca de casinha!
+db:c88:e40:D	FALA:Cindy	Amor! A gente tem que botar a burra da nossa filha em dia!
+db:c88:e41:M	OPCAO	Hmmm... tá?
+db:c88:e42:D	FALA:Cindy	Ela tem que gabaritar essa lição idiota de matemática! Você é bom em matemática?
+db:c88:e43:M	OPCAO	Tenho cinco anos.
+db:c88:e44:D	FALA:Cindy	Tá, então...<kgwait> é mais ou menos até aí que eu sei contar. A gente vai precisar de ajuda.
+db:c88:e45:M	OPCAO	De quem?
+db:c88:e46:D	FALA:Cindy	Sei lá! Escolhe um nerd!<kgwait> Com certeza alguém aqui é bom com números!
+db:c88:e47:M	OPCAO	Tá bom.
+db:c88:e48:D	FALA:Alice	Ótimo. Agora eu nunca vou saber o que esqueci. Muito obrigada, Maria-chiquinha.
+db:c88:e49:M	OPCAO	Ela vive estragando tudo.
+db:c88:e50:D	FALA:Alice	Pronto! Acabou!<kgwait> Obrigada por ajudar com a lição, Austin! Tenho certeza que o nosso filho vai tirar nota boa.
+db:c88:e51:D	FALA:Austin	De nada! Vamos pedir pra professora corrigir e ver como a gente foi.
+db:c88:e52:D	FALA:Cindy	É, bom, a gente também acabou de terminar a nossa! 
+db:c88:e53:D	FALA:Cindy	O quê?! Vocês já terminaram?! A gente nem começou!<kgwait> Vocês devem ter colado!
+db:c88:e54:D	FALA:Alice	A gente não colou! Sua filha que é burra!
+db:c88:e55:D	FALA:Cindy	Chega!<kgwait> Vocês brincam de casinha tudo errado! Ninguém ajuda os filhos com a lição! Isso é idiota! Acabou a brincadeira!
+db:c88:e56:D	FALA:Alice	A gente tá ajudando nosso filho com a lição agora. É melhor vocês começarem logo a de vocês se quiserem terminar a tempo!
+db:c88:e57:M	OPCAO	Certo.
+db:c88:e58:D	FALA:Alice	Aposto que a burra da sua filha errou tudo.
+db:c88:e60:D	FALA:Cindy	Aposto que o seu filho não para em emprego nenhum.
+db:c88:e61:D	FALA:Austin	Moças! Moças!<kgwait> Vamos só pedir pra professora conferir a lição. O sinal já vai tocar.
+db:c88:e62:D	FALA:Cindy	Tá bom.
+db:c88:e63:D	FALA:Alice	Tá bom.
+db:c88:e65:D	FALA:Alice	Oi, Ms. Lovelett. Pode corrigir esta lição pra gente?
+db:c88:e66:D	FALA:Teacher	<wave>Hã? O que é isso? Conta eu não mandei fazer!<kgwait><br>Era As Vinhas da Ira que vocês tinham que ler!
+db:c88:e67:D	FALA:Alice	Nenhum de nós sabe o que é isso. Dá pra só corrigir essas folhas? Tô tentando provar uma coisa.
+db:c88:e68:D	FALA:Teacher	<wave>*suspiro* Ser chata eu não quero, então vou ceder.<kgwait><br>Me passem as folhas, que a lição eu vou rever.</wave>
+db:c88:e69:D	FALA:Teacher	<wave>Alice, a sua foi boa, mostrou capacidade.<kgwait><br> Só errou uma questão, essa é a verdade!</wave>
+db:c88:e70:D	FALA:Teacher	<wave>Mas Austin, me espanta você ter feito a lição.<kgwait><br>Sua Sala de Estudos eu cancelo, então!</wave>
+db:c88:e71:D	FALA:Teacher	<wave>Foi tudo brincadeira, você é só um pirralho!<kgwait><br>Agora a próxima folha. Vamos ver o seu trabalho!</wave>
+db:c88:e72:D	FALA:Teacher	<wave>Quanto a você, sua folha é um tormento!<kgwait><br>Nenhuma certa! É ZERO, cem por cento!</wave>
+db:c88:e73:D	FALA:Teacher	<wave>Pra você, a matemática é menos animada.<kgwait><br>De todas as respostas, só uma foi acertada!</wave>
+db:c88:e74:D	FALA:Teacher	<wave>Ora, que interessante! Que coincidência, então!<kgwait><br>Vocês dois tiraram a mesma nota na lição!</wave>
+db:c88:e75:D	FALA:Teacher	<wave>Nunca vi conta assim! Que cuidado, que astúcia!<kgwait><br>Folha perfeita merece um Monstermon de pelúcia!</wave>
+db:c88:e77:D	FALA:Austin	Ah, valeu, Ms. L!
+db:c88:e78:D	FALA:Cindy	Rá!<kgwait> Chupa, sua troll sem cérebro!
+db:c88:e79:D	FALA:Alice	Tanto faz. Ainda não tô lembrando o que aconteceu comigo. Tem que ter alguma coisa...
+db:c88:e80:D	FALA:Cindy	É. Que ótimo. Não ligo.
+db:c88:e81:D	FALA:Cindy	Quanto a você, meu querido marido, pode ficar com isto de volta.
+db:c88:e82:M	OPCAO	O que é isso?
+db:c88:e83:D	FALA:Cindy	É uma bebida que os pais gostam! Acho que se chama uísque. Minha mãe esconde do meu pai e só devolve se a luz continuar acesa.
+db:c88:e84:D	FALA:Alice	Uísque?<kgwait> Por que isso parece tão...
+db:c88:e85:D	FALA:Alice	<size=100>SR. SCIPPIO!!</size>
+db:c88:e86:D	FALA:Alice	Lembrei! Passei o almoço na sala dele! Ele tinha uma coisa importante pra me contar! Só não lembro o que era.
+db:c88:e87:D	FALA:Austin	Então vamos perguntar pra ele!
+db:c88:e89:D	FALA:Cindy	Quase isso. Pelo menos a nossa filha é burra do mesmo jeito que as outras crianças.

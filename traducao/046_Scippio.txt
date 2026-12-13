@@ -1,0 +1,180 @@
+db:c127:e2:D	FALA:Scippio	Triste Alice. Triste Timmy. Triste eu. Mais triste eu. Triste... <kgwait>triste... <kgwait>trago... TRAGO!<kgwait> Eu bem que tomaria um trago!
+db:c127:e4:M	OPCAO	Tem a chave do depósito?
+db:c127:e5:M	OPCAO	(Deixar ele falar sozinho.)
+db:c127:e6:D	FALA:Scippio	Ah!<kgwait> Tenho, sim. Você é o zelador novo?
+db:c127:e7:M	OPCAO	Tenho cinco anos.
+db:c127:e8:M	OPCAO	Não.
+db:c127:e9:M	OPCAO	Sou.
+db:c127:e10:D	FALA:Scippio	Ah, excelente.<kgwait> Aqui está. Boa sorte limpando toda a gosma e cuidado com os monstros.
+db:c127:e11:M	OPCAO	Valeu.
+db:c127:e12:M	OPCAO	Vai me dar assim, fácil?
+db:c127:e13:D	FALA:Scippio	Você disse que é o zelador novo.<kgwait> Essa é a chave.
+db:c127:e14:M	OPCAO	Eu sou qualificado?
+db:c127:e15:D	FALA:Scippio	Mais do que eu!<kgwait> Eu só vou ficar sentado aqui e continuar meu pequeno colapso nervoso.
+db:c127:e16:M	OPCAO	Pode continuar.
+db:c127:e17:D	FALA:Scippio	Tem certeza?<kgwait> Você tem cara de zelador.
+db:c127:e18:D	FALA:Scippio	Minha nossa, cada vez contratam gente mais nova. Bom, de qualquer jeito, não cabe a mim dizer.
+db:c127:e19:M	OPCAO	Tenho certeza.
+db:c127:e20:D	FALA:Scippio	Ah... <kgwait>Você sabe onde está o zelador?
+db:c127:e21:M	OPCAO	Ele está esmurrando a porta.
+db:c127:e22:D	FALA:Scippio	Ah, entendi!<kgwait> Bom, toma.<kgwait> Pega isso e entrega pra ele.
+db:c127:e23:D	FALA:Scippio	Por favor, faça essa chave ter bom uso. Eu vou ficar aqui pensando em como sou uma pessoa horrível.
+db:c127:e24:M	OPCAO	Faça isso.
+db:c127:e25:M	OPCAO	Continuo não sendo o zelador.
+db:c127:e48:D	FALA:Scippio	Ótimo.<kgwait> Ela foi embora.<kgwait> AGORA ESTOU SOZINHO.
+db:c127:e49:M	OPCAO	Eu ainda estou aqui.
+db:c127:e50:D	FALA:Scippio	*Hic*<kgwait> Claro!<kgwait> E AGORA VOCÊ ESTÁ SAINDO E AGORA FOI EMBORA E ESTOU SOZINHO ENTÃO POSSO FALAR SOZINHO.
+db:c127:e51:M	OPCAO	Eu ainda estou aqui.
+db:c127:e52:D	FALA:Scippio	Puxa, que pena da Alice. Queria poder IMPEDIR QUE ELA CAÍSSE NO BURACO DA SALA DO DIRETOR.
+db:c127:e53:M	OPCAO	(Piscar.)
+db:c127:e54:D	FALA:PlayerCharacter	Mesmo dormindo, ele continua em posição fetal.
+db:c127:e55:M	OPCAO	(Deixar ele dormir.)
+db:c127:e56:D	FALA:Scippio	Ainda bem que tenho a chave do depósito onde ficam os fios do alçapão!<kgwait> Não tem como alguém CORTAR O FIO AZUL antes do sinal tocar.
+db:c127:e57:M	OPCAO	(Assentir.)
+db:c127:e58:D	FALA:Scippio	Também não estou dizendo que, se o buraco não abrir, o Regis vai usar a arma secreta dele! Ainda bem que os professores recebem esses controles pra ficarmos protegidos dela!
+db:c127:e59:M	OPCAO	...
+db:c127:e60:D	FALA:Scippio	Ah, nem tinha te visto aí. Tchau, tchau. Bom almoço.<kgwait> AGORA ESTOU SOZINHO.
+db:c127:e61:M	OPCAO	Não entendi.
+db:c127:e62:D	FALA:Scippio	Não entendeu?! Eles estão ouvindo! Estou tentando te ajudar a salvar-
+db:c127:e64:M	OPCAO	(Piscar duas vezes.)
+db:c127:e65:D	FALA:Scippio	ISSO! A ALICE VAI PRA SALA QUANDO FOR CHAMADA. EU FICARIA SUSPEITO E EM PERIGO SE ELA NÃO FOSSE.
+db:c127:e66:M	OPCAO	(Joinha.)
+db:c127:e67:D	FALA:Scippio	Ih. Acho que bebi demais de verdade. Vou desmaiar agora.
+db:c127:e68:M	OPCAO	(Deixar ele desmaiar.)
+db:c127:e69:D	FALA:Scippio	Só tem mais uma carga, então eu só devia usar se alguém estiver literalmente prestes a morrer!
+db:c127:e70:M	OPCAO	(Continuar assentindo.)
+db:c127:e71:D	FALA:Scippio	Pra trás, crianças monstruosas!<kgwait> Pra trás, eu disse!<kgwait> Me deixem em paz!
+db:c127:e72:M	OPCAO	Toma.
+db:c127:e73:M	OPCAO	(Recuar.)
+db:c127:e74:D	FALA:Scippio	CANTILZINHO!!<kgwait> Não!<kgwait> Eu me livrei de você depois do que aconteceu com a pobre Alice! Não podemos mais ficar juntos!
+db:c127:e75:D	FALA:Scippio	O que foi?<kgwait> Não. Não foi nada que você fez. A culpa foi minha.<kgwait> Hã?<kgwait> Acho que dava, pelos velhos tempos.
+db:c127:e77:D	FALA:Scippio	Nada como uma bebida boa em temperatura ambiente que passou o dia no lixo pra me lembrar do tipo de pessoa que eu sou.
+db:c127:e78:D	FALA:Lily	Não seja tão duro consigo mesmo. Fácil, você é um dos três melhores adultos com quem lidei esta semana.
+db:c127:e79:D	FALA:Scippio	Isso me faz sentir um pouquinho melhor.
+db:c127:e80:D	FALA:Nugget	Você ainda tem medo do Nugget?
+db:c127:e81:D	FALA:Scippio	Nem tanto. A birita está me acalmando.<kgwait> Agora estou mais perturbado do que com medo.
+db:c127:e82:D	FALA:Lily	É uma reação bem natural a ficar perto do Nugget.<kgwait> Acho que está funcionando.<kgwait> Antes de continuar, esta sala não tem escuta nem nada, né?
+db:c127:e83:D	FALA:Scippio	Ah, certo.<kgwait> O Dr. Danner e eu fizemos faculdade juntos.<kgwait> Descobrimos um gene que só se manifesta em crianças de cinco anos. Depois disso, o gene não é mais detectável.
+db:c127:e84:D	FALA:Lily	Aham. E o que esse gene faz?
+db:c127:e85:D	FALA:Scippio	Quando as crianças são expostas à gosma, o processo de mutação começa. Ele é muito acelerado por trauma físico.
+db:c127:e86:D	FALA:Lily	Certo, mas ontem vimos um adulto sofrer mutação.<kgwait> Como fica isso?
+db:c127:e87:D	FALA:Scippio	A quantidade de gosma pra mutar um adulto deve ter sido astronômica!
+db:c127:e88:M	OPCAO	Tinha uma piscina inteira dela.
+db:c127:e89:D	FALA:Scippio	Acho que isso explicaria, mas o resultado deve ter sido muito instável!
+db:c127:e90:M	OPCAO	Pode-se dizer que sim.
+db:c127:e91:D	FALA:Nugget	Nugget fez um furo na cabeça dele com uma furadeira.
+db:c127:e92:D	FALA:Lily	E depois todas as crianças foram curadas!<kgwait> Como isso funciona?
+db:c127:e93:D	FALA:Scippio	O único jeito que conheço de curar as crianças é um químico exclusivo feito pela Applesoft. Quanto mais avançada a mutação, mais cura é necessária. 
+db:c127:e94:D	FALA:Nugget	Nugget queria uma cura. Nugget não consegue cavar uma Caverna do Amor do Nugget sem os dois braços.
+db:c127:e95:D	FALA:Scippio	A enfermeira deve ter mais uma dose da cura. Deve bastar pra te consertar.
+db:c127:e96:D	FALA:Lily	E o Kevin?<kgwait> Dá pra salvar ele?
+db:c127:e97:M	OPCAO	Dr. Danner?
+db:c127:e98:D	FALA:Nugget	O homem da ciência cabeçudo de ontem!
+db:c127:e99:D	FALA:Scippio	Não sei.<kgwait> Faz alguns dias que levaram ele.<kgwait> Se agora ele for um mutante de aparência maluca, vocês vão precisar de uma dose caprichada da cura.
+db:c127:e100:D	FALA:Lily	Obrigada pela informação. Já estamos indo.
+db:c127:e101:D	FALA:Scippio	É. *hic* Eu também já vou!<kgwait> Pra terra dos sonhos.<kgwait> Nada como desmaiar depois de uma boa bebida.
+db:c127:e102:M	OPCAO	Boa noite.
+db:c127:e103:D	FALA:Lily	Precisamos de algo pra acalmar ele. Ele falou de algum tipo de bebida. Alguma ideia? 
+db:c127:e104:M	OPCAO	Vou pensar em algo.
+db:c127:e105:D	FALA:Scippio	Ah, tem, sim, mas o Regis está no banheiro agora, então não vai estar ouvindo.
+db:c127:e106:D	FALA:Lily	Tá, ótimo. Agora pode continuar de onde parou?
+db:c127:e107:D	FALA:Lily	Por favor, só me conta qualquer coisa sobre o-
+db:c127:e108:D	FALA:Scippio	<size=100>ATIVAR ALÇAPÃO!!</size>
+db:c127:e110:D	FALA:Scippio	*Ufa* Essa foi por pouco. Monstros dão medo.
+db:c127:e111:M	OPCAO	Acho que dão.
+db:c127:e112:M	OPCAO	Que alçapão foi esse?
+db:c127:e113:D	FALA:Scippio	Ah, aquilo?<kgwait> Tem desses armados pela escola toda. Ajuda a manter as crianças na linha.
+db:c127:e114:M	OPCAO	Uau.
+db:c127:e115:D	FALA:Scippio	Chega! Estou com medo e sóbrio e não quero mais lidar com você! 
+db:c127:e116:M	OPCAO	Pra onde foram o Nugget e a Lily?
+db:c127:e117:D	FALA:Scippio	Ah! Eu abri um alçapão debaixo dos pés do monstro. A menina foi embora depois de ver isso.
+db:c127:e118:M	OPCAO	Uau.
+db:c127:e119:D	FALA:Scippio	*Ufa* Essa foi por pouco. Monstros dão medo.
+db:c127:e120:D	FALA:Scippio	Ah, não! Fui encontrado!<kgwait> Por favor, não me coma!<kgwait> Eu devo ter um gosto horrível! Eu bebo muito!
+db:c127:e121:M	OPCAO	Não vou te comer.
+db:c127:e122:M	OPCAO	Eu também.
+db:c127:e123:M	OPCAO	Você acabou de... rolar?
+db:c127:e124:D	FALA:Scippio	Ah, você não é um monstro!<kgwait> Que alívio!<kgwait> Já vi monstros demais esta semana.
+db:c127:e125:M	OPCAO	Acabou de ver um?
+db:c127:e126:D	FALA:Scippio	Sim!<kgwait> Ele acabou de arrombar a porta, quebrar a janela e descer pelo escorregador!
+db:c127:e127:D	FALA:Scippio	Ah, você não é um monstro-<kgwait> É só uma criança! O que você poderia estar bebendo na sua idade?!
+db:c127:e128:M	OPCAO	Suco.
+db:c127:e129:D	FALA:Scippio	Aaaaaah!<kgwait> Puxa, eu tenho mesmo um problema!<kgwait> Na verdade, tenho dois! Acabei de ver outro monstro!
+db:c127:e130:M	OPCAO	Viu mesmo?
+db:c127:e131:D	FALA:Scippio	Ah, você não é um monstro-<kgwait> E daí se eu rolei? Vi muita coisa assustadora ultimamente e a posição fetal me faz sentir seguro!
+db:c127:e132:M	OPCAO	Que coisa assustadora?
+db:c127:e133:M	OPCAO	O escorregador?
+db:c127:e134:D	FALA:Scippio	Tantos monstros!<kgwait> Acabei de ver um!
+db:c127:e135:M	OPCAO	Você tem alguma chave?
+db:c127:e136:D	FALA:Scippio	Ah, é. Você é novo aqui.<kgwait> Não desça pelo escorregador.
+db:c127:e137:D	FALA:Scippio	Hummm...<kgwait> Digamos que eu não sei... <kgwait>Mas acho que muitas crianças desceram por ele e não voltaram... <kgwait>tipo a Alice.<kgwait> É tudo culpa minha.
+db:c127:e138:D	FALA:Scippio	O quê?<kgwait> Ah, sim!<kgwait> O Regis me deu uma chave do depósito do zelador depois que foi promovido a diretor.
+db:c127:e139:M	OPCAO	Por quê?
+db:c127:e140:D	FALA:Scippio	Ele disse que, se não sei ensinar, sei limpar.<kgwait> Mas isso foi ontem. Por sorte, um zelador novo foi transferido pra cá.
+db:c127:e141:M	OPCAO	A Alice está aqui.
+db:c127:e142:M	OPCAO	Então você não limpa?
+db:c127:e143:D	FALA:Scippio	Ah, é.<kgwait> Então acho que não preciso desta chave. Pode entregar pro zelador novo?<kgwait> Eu mesmo entregaria, mas teria que sair da posição fetal.
+db:c127:e144:M	OPCAO	Aí não dá...
+db:c127:e145:D	FALA:Scippio	Valeu!<kgwait> Agora, com licença, vou voltar a me esconder antes que os monstros voltem.
+db:c127:e146:M	OPCAO	Divirta-se.
+db:c127:e147:D	FALA:Scippio	Ah, sim. Claro que está. A Alice está em toda parte. Ela está nas árvores, na grama e na gosma.
+db:c127:e148:M	OPCAO	Prazer em conhecer.
+db:c127:e149:D	FALA:Scippio	Igualmente! Cuidado com os monstros!
+db:c127:e150:M	OPCAO	Pode deixar.
+db:c127:e151:M	OPCAO	Por que não?
+db:c127:e152:D	FALA:Scippio	Ah, não! Fui encontrado! Por favor, não me acerte com uma bala de canhão!
+db:c127:e153:M	OPCAO	Eu não tenho canhão.
+db:c127:e154:D	FALA:Scippio	Ah!<kgwait> Que bom.<kgwait> Estou meio nervoso desde a falha de segurança. Achei que o Regis com certeza ia começar a apagar os rastros.
+db:c127:e155:M	OPCAO	Acho que ele está.
+db:c127:e156:D	FALA:Scippio	Então é melhor eu me esconder de novo. Não quero ser pego por um daqueles robôs.
+db:c127:e157:M	OPCAO	O Nugget está brigando com o Booboo.
+db:c127:e158:D	FALA:Scippio	Entendi.<kgwait> Eu tenho um negocinho de choque pra ele, mas e se o Booboo vier atrás de mim?
+db:c127:e159:M	OPCAO	Você ia ser comido.
+db:c127:e160:D	FALA:Scippio	Exatamente!<kgwait> Não vou trocar.
+db:c127:e161:M	OPCAO	E alguma coisa pra beber?
+db:c127:e162:D	FALA:Scippio	CANTILZINHO!!<kgwait> Não!<kgwait> Eu me livrei de você depois do que aconteceu com a pobre Alice! Não podemos mais ficar juntos!
+db:c127:e163:D	FALA:Scippio	O que foi?<kgwait> Não. Não foi nada que você fez. A culpa foi minha.<kgwait> Hã?<kgwait> Acho que dava, pelos velhos tempos.
+db:c127:e165:M	OPCAO	Não troca por nada?
+db:c127:e166:D	FALA:Scippio	Hummm... <kgwait>bom... se vamos todos morrer, eu preferia morrer meio altinho.
+db:c127:e167:M	OPCAO	Altinho?
+db:c127:e168:D	FALA:Scippio	É. Já que é pra ir, que seja nas alturas... ou no fundo do poço, do ponto de vista do meu padrinho.
+db:c127:e169:M	OPCAO	Toma.
+db:c127:e170:M	OPCAO	Vou ver o que posso fazer.
+db:c127:e171:D	FALA:Scippio	Ótimo!<kgwait> Vou estar aqui. Atrás das caixas.
+db:c127:e172:M	OPCAO	Imaginei.
+db:c127:e173:D	FALA:Scippio	Olá de novo. Que bom que você não é um robô assassino.
+db:c127:e174:M	OPCAO	Eu também.
+db:c127:e175:D	FALA:Scippio	Achou alguma coisa pra mim?
+db:c127:e176:M	OPCAO	Ainda estou procurando.
+db:c127:e177:D	FALA:Scippio	Nada como uma bebida gostosa em temperatura ambiente pescada do lixo pra me lembrar do tipo de pessoa que eu sou.
+db:c127:e178:M	OPCAO	Já conheci piores.
+db:c127:e179:D	FALA:Scippio	É! Mas pelo menos não estou bebendo sozinho!
+db:c127:e180:M	OPCAO	Está, sim.
+db:c127:e181:D	FALA:Scippio	Ah, é.<kgwait> Estou ótimo. Se a minha terceira ex-mulher me visse agora!
+db:c127:e182:M	OPCAO	Então, sobre o Booboo...
+db:c127:e183:D	FALA:Scippio	Ah, é! O Booboo que me coma, tô nem aí!<kgwait> Ele é um bom cachorrinho.
+db:c127:e184:M	OPCAO	Claro que é.
+db:c127:e185:D	FALA:Scippio	Mas aposto que ele não me acha nessas caixas! Ele é só um filhotinho bobo!
+db:c127:e186:M	OPCAO	Com certeza.
+db:c127:e187:D	FALA:Scippio	Dá pra me ver?
+db:c127:e188:M	OPCAO	Dá.
+db:c127:e189:D	FALA:Scippio	E agora?
+db:c127:e190:M	OPCAO	Não.
+db:c127:e191:D	FALA:Scippio	Tá, ótimo.<kgwait> Agora vai embora antes que ele ache a gente!
+db:c127:e192:M	OPCAO	(Ir embora.)
+db:c127:e193:D	FALA:Scippio	Ah! Olá de novo. Sempre fico feliz de ver alguém que não é monstro.
+db:c127:e194:M	OPCAO	Deixa pra lá.
+db:c127:e195:D	FALA:Scippio	Tá bom!<kgwait> Vou estar aqui atrás se precisar de algo!
+db:c127:e196:M	OPCAO	Bom saber.
+db:c127:e197:M	OPCAO	Bebe isso!
+db:c127:e198:D	FALA:Scippio	Ah, obrigado!<kgwait> Eu agradeço-<kgwait> Isso era ketchup.
+db:c127:e199:M	OPCAO	Era!
+db:c127:e200:D	FALA:Scippio	Bom, com certeza não é a pior coisa que eu bebi na última semana.
+db:c127:e201:M	OPCAO	Nem quero saber.
+db:c127:e202:M	OPCAO	Bebe isso!
+db:c127:e203:D	FALA:Scippio	Ah, obrigado!<kgwait> Eu agradeço-<kgwait> Isso era ketchup.
+db:c127:e204:M	OPCAO	Era!
+db:c127:e205:D	FALA:Scippio	Bom, com certeza não é a pior coisa que eu bebi na última semana.
+db:c127:e206:M	OPCAO	Nem quero saber.
+db:c127:e207:D	FALA:Scippio	Bom, como eu dizia antes de beber...<kgwait>ketchup.<kgwait> Não vou trocar o controle.
+db:c127:e208:M	OPCAO	E alguma OUTRA coisa pra beber?

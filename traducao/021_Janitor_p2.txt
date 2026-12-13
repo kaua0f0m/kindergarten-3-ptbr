@@ -1,0 +1,200 @@
+db:c119:e94:D	FALA:Janitor	É, isso ela pegou também.
+db:c119:e95:M	OPCAO	E seu braço.
+db:c119:e96:D	FALA:Janitor	Ela vai pegar meu 'filho' também se você não calar a boca e me ajudar.
+db:c119:e97:M	OPCAO	Como pegamos a chave?
+db:c119:e98:D	FALA:Janitor	O diretor novo deve ter uma reserva. Vi ele entrando na latrina antes de eu, do nada, te adotar.
+db:c119:e99:M	OPCAO	Vai pegar ela.
+db:c119:e100:D	FALA:Janitor	Eu iria, mas, ao contrário de você, eu tenho emprego. Tenho umas sujeiras pra limpar pro chefe novo.
+db:c119:e101:M	OPCAO	E o que eu faço?
+db:c119:e102:D	FALA:Janitor	Só entra no banheiro e pergunta onde ele guarda a reserva. Vou estar na diretoria cuidando dos negócios.
+db:c119:e103:M	OPCAO	Bom trabalho hoje, pai.
+db:c119:e104:D	FALA:Janitor	Fácil, essa é a coisa mais ridícula que já me aconteceu.
+db:c119:e105:M	OPCAO	Comeram seu braço hoje.
+db:c119:e106:M	OPCAO	O que foi?
+db:c119:e108:D	FALA:Janitor	Tá, tudo bem.<kgwait> Essa é a SEGUNDA coisa mais ridícula. 
+db:c119:e109:D	FALA:Janitor	Não consigo entrar no meu depósito com a chave que pegamos antes. Deve ser de outra coisa.
+db:c119:e110:M	OPCAO	E por que estamos aqui?
+db:c119:e111:D	FALA:Janitor	Parece que o professor que dava aula nesta sala foi promovido a zelador ontem. O chefe novo disse que ele deve ter uma chave.
+db:c119:e112:M	OPCAO	E a porta está trancada.
+db:c119:e113:D	FALA:Janitor	Na mosca.<kgwait> Vou continuar esmurrando esta porta.<kgwait> Por que você não vê se tem outro jeito de entrar?
+db:c119:e114:M	OPCAO	Vou ver o que dá pra fazer.
+db:c119:e119:D	FALA:Janitor	E aí?<kgwait> Achou um jeito de entrar?<kgwait> Pegou a chave?
+db:c119:e120:M	OPCAO	Peguei.
+db:c119:e121:M	OPCAO	Ainda tô vendo isso.
+db:c119:e122:D	FALA:Janitor	Olha, tô impressionado, garoto!<kgwait> Ainda vamos pegar aquele lagarto!<kgwait> Para o arsenal!
+db:c119:e123:M	OPCAO	(Para o arsenal.)
+db:c119:e124:D	FALA:Janitor	Opa, opa, opa!<kgwait> Aonde você pensa que vai?!<kgwait> Você ainda tem que me trazer aquela chave!
+db:c119:e125:M	OPCAO	Ah, é. 
+db:c119:e126:D	FALA:Janitor	Credo, Dona Peitãozão... <kgwait>*ofega*<kgwait> Eu sempre soube que você ia ser pesada se eu tivesse que dar um sumiço em você, mas isso é meio *ofega*<kgwait> exagerado.
+db:c119:e127:D	FALA:Janitor	Ora, ora, ora!<kgwait> Olha só quem é!<kgwait> Uma dupla de fãs da Linda!<kgwait> Espero que tenham se despedido da lagartixa gigante, porque ela vai ficar igual a velha Applegate aqui quando eu acabar com ela!
+db:c119:e128:D	FALA:Davey	A gente vai salvar a Linda! Você vai ver!<kgwait> Vamos, garoto! Vamos voltar pro almoço.
+db:c119:e129:M	OPCAO	Bem atrás de você.
+db:c119:e130:D	FALA:Janitor	*ofega*<kgwait> Só mais um pouquinho.<kgwait>*ofega*<kgwait>Ah, você tá sangrando pra todo lado...<kgwait> Ótimo.<kgwait> Mais trabalho pro velho zelador.
+db:c119:e131:M	OPCAO	(Deixar ele arrastar o corpo.)
+db:c119:e132:D	FALA:Janitor	Eu sabia que ela tinha muito sangue... <kgwait>mas isso é muito até pra mim.
+db:c119:e134:M	OPCAO	Você chegou a fazer alguma coisa?
+db:c119:e135:D	FALA:Janitor	Muito bem!<kgwait> Isso vai ser uma ótima sala de guerra!<kgwait> Temos que bolar um plano pra derrubar o inimigo!
+db:c119:e136:D	FALA:Austin	Hummm... <kgwait>é. Sobre isso.<kgwait> Eu tava pensando e-
+db:c119:e137:D	FALA:Janitor	Não me diga que tá amarelando!
+db:c119:e138:D	FALA:Austin	Bom, na verdade, o sinal vai tocar, e a saída é bem ali, e você é meio velho, e eu roubei a chave do seu bolso, então tenho quase certeza que consigo sair daqui antes de você me pegar.
+db:c119:e139:D	FALA:Janitor	Entendi-<kgwait=1>
+db:c119:e140:D	FALA:Austin	<size=100>TCHAU!!</size>
+db:c119:e142:D	FALA:Janitor	Eu devia ter previsto essa...
+db:c119:e144:D	FALA:Janitor	Pivete idiota de cabelo roxo. Desertando bem antes da batalha...
+db:c119:e145:M	OPCAO	(Deixar ele resmungar sozinho.)
+db:c119:e146:M	OPCAO	Pra onde ele foi?
+db:c119:e147:D	FALA:Janitor	Ele saiu correndo!<kgwait> Roubou a chave da porta da frente e disse que eu não ia pegar ele!
+db:c119:e148:M	OPCAO	Ele tinha razão.
+db:c119:e149:D	FALA:Janitor	Mesmo assim, foi falta de educação.
+db:c119:e150:M	OPCAO	Tá bom, então.
+db:c119:e151:M	OPCAO	Quer atuar no Mágico de Oz?
+db:c119:e154:D	FALA:Janitor	Eu atuaria, mas me lembra demais a guerra.
+db:c119:e155:M	OPCAO	Como?
+db:c119:e156:M	OPCAO	Nem quero saber.
+db:c119:e157:D	FALA:Janitor	Bom, entre o povo do pirulito e os leões, parece mais que a história toda foi baseada na minha vida!
+db:c119:e158:M	OPCAO	Então é um 'não'?
+db:c119:e159:D	FALA:Janitor	Na mosca.
+db:c119:e160:M	OPCAO	Então eu vou indo.
+db:c119:e161:M	OPCAO	Eu também.
+db:c119:e162:D	FALA:Janitor	O quê?!<kgwait> Claro que fiz!<kgwait> Joguei um saco num buraco, tentei limpar gosma no refeitório e, mais importante, EU LUTEI COM UM JACARÉ!
+db:c119:e163:M	OPCAO	Justo.
+db:c119:e165:M	OPCAO	Peguei ele.
+db:c119:e166:D	FALA:Janitor	Então o que tá fazendo parado aqui?!<kgwait> Vai pegar meu braço de volta!
+db:c119:e167:M	OPCAO	Ah, é.
+db:c119:e168:D	FALA:Janitor	Vai dar pra aquele lagarto gigante o peixe que você acabou de sequestrar pra eu ter meu braço de volta!
+db:c119:e169:M	OPCAO	Certo.
+db:c121:e13:D	FALA:Janitor	Some daqui, garoto. Tô ocupado.
+db:c121:e14:D	FALA:Janitor	Me dá a droga de um minuto, garoto. Tenho que levar este saco pro buraco.
+db:c121:e15:M	OPCAO	Divirta-se com isso.
+db:c121:e16:D	FALA:Janitor	Agora que isso acabou,<kgwait> qual a novidade sobre aquela chave?
+db:c121:e17:M	OPCAO	Ainda tô vendo isso.
+db:c121:e18:M	OPCAO	Ele mandou fazer a manobra do zelador #17.
+db:c121:e19:M	OPCAO	Ele mandou fazer a manobra do zelador #71.
+db:c121:e20:M	OPCAO	Ele mandou fazer a manobra do zelador #7.
+db:c121:e21:D	FALA:Janitor	Aaaaah!<kgwait> É, faz sentido.
+db:c121:e22:M	OPCAO	Faz?
+db:c121:e23:D	FALA:Janitor	Garoto burro.<kgwait> Não aprendeu nada no dia de levar o filho ao trabalho?
+db:c121:e24:M	OPCAO	Você não me ensinou nada.
+db:c121:e25:D	FALA:Janitor	Tá, tudo bem. Aqui vai a manobra #17.
+db:c121:e28:D	FALA:Janitor	Hehehe!<kgwait> Fazia tempo que eu não usava a #17.<kgwait> Bom trabalho, garoto.
+db:c121:e29:M	OPCAO	Posso voltar pra aula agora?
+db:c121:e30:D	FALA:Janitor	Não!<kgwait=1>
+db:c121:e31:M	OPCAO	Droga.
+db:c121:e32:D	FALA:Janitor	Quando você tava conversando com o amiguinho da Linda mais cedo, ele falou de alguma coisa que ela gosta de comer?
+db:c121:e33:M	OPCAO	Além do seu braço?
+db:c121:e34:M	OPCAO	Ele falou de um coelho.
+db:c121:e35:D	FALA:Janitor	É. Além do meu braço.
+db:c121:e36:D	FALA:Janitor	Ah, isso é perfeito! Parece que vamos ter que pegar um coelho! Deixei a porta da frente aberta pra você. Vai achar comida de coelho ou sei lá o quê e eu te encontro no almoço.
+db:c121:e37:M	OPCAO	Mal posso esperar.
+db:c121:e38:M	OPCAO	(Sumir daqui.)
+db:c121:e42:M	OPCAO	Que cê tá fazeeeendo?
+db:c121:e43:D	FALA:Janitor	Meu trabalho! Limpando a sujeira de vocês, pirralhos, enxugando sangue, carregando corpos! Coisas de zelador!
+db:c121:e44:M	OPCAO	O que tem no saco?
+db:c121:e45:M	OPCAO	Divirta-se com isso.
+db:c121:e46:D	FALA:Janitor	Por que você não põe um chapeuzinho de detetive e descobre sozinho?
+db:c121:e50:D	FALA:Janitor	Pronto!<kgwait> Finalmente!<kgwait> Agora é só jogar essa porcaria.
+db:c121:e52:D	FALA:Janitor	Tá, só tenho que digitar o codiguinho que o Regis me deu. Bip bup bup bop bup bup bip.
+db:c121:e54:D	FALA:Janitor	#7?<kgwait> Bom, tá. Não vejo como isso vai ajudar, mas vou tentar.
+db:c121:e55:D	FALA:Janitor	#71?<kgwait> Se você insiste...
+db:c121:e56:D	FALA:Janitor	É melhor correr!<kgwait> O relógio tá correndo!
+db:c121:e57:M	OPCAO	(Correr.)
+db:c121:e58:D	FALA:Janitor	Lá vai a #71! Cuidado aí embaixo!
+db:c121:e62:D	FALA:Janitor	Executando a manobra de zelador #7! RRAH!
+db:c121:e64:D	FALA:Janitor	Peguei a chave. Agora vai buscar comida de coelho pra gente!
+db:c121:e65:M	OPCAO	Ah, é.
+db:c121:e66:D	FALA:Janitor	Pelo jeito ser zelador dá um trabalhão quando eu não tenho esfregão... <kgwait>nem braço.
+db:c121:e67:M	OPCAO	Aposto.
+db:c121:e68:M	OPCAO	Acho que não vou.
+db:c121:e69:D	FALA:Janitor	Garoto esperto. Agora dá no pé.
+db:c121:e70:M	OPCAO	(Dar no pé.)
+db:c121:e71:M	OPCAO	É um corpo!
+db:c121:e72:D	FALA:Janitor	*Pff*<kgwait> Isso já tá meio clichê a essa altura, não acha?
+db:c121:e73:M	OPCAO	Verdade.
+db:c121:e74:D	FALA:Janitor	Agora dá no pé.
+db:c121:e75:M	OPCAO	É um cachorrinho!
+db:c121:e76:D	FALA:Janitor	Hehehe.<kgwait> Ainda tô levando bronca da mãe daquela menina miserável, a Cindy, pelo que aconteceu com o último cachorrinho.
+db:c121:e77:M	OPCAO	Então não é cachorro?
+db:c121:e78:D	FALA:Janitor	Não.<kgwait> Não é um cachorrinho. Agora dá no pé.
+db:c121:e79:M	OPCAO	Desisto. O que é?
+db:c121:e80:D	FALA:Janitor	E eu lá sei, raios!<kgwait> Não sou pago pra fuçar no lixo. Sou pago pra me livrar dele.<kgwait> Agora dá no pé!
+db:c131:e2:D	FALA:Janitor	Cadeado idiota! Tô vendo o esfregão bem ali! Já achou a chave reserva?
+db:c131:e3:M	OPCAO	Aqui.
+db:c131:e4:D	FALA:Janitor	Uhuu! Bom trabalho, garoto!<kgwait> Agora, se não se importa, abre aquele portão ali, que eu tô com as mãos ocupadas.
+db:c131:e12:M	OPCAO	Ainda tô vendo isso.
+db:c131:e16:M	OPCAO	Tá bom.
+db:c131:e17:M	OPCAO	Mão.
+db:c131:e18:D	FALA:Janitor	O quê?
+db:c131:e19:M	OPCAO	Você não tem mais mãos. É só uma.
+db:c131:e20:D	FALA:Janitor	Só preciso de uma pra matar jacaré... <kgwait>e criancinha linguaruda também, aliás. Agora abre essa porta!
+db:c131:e21:D	FALA:Janitor	Funcionou! Me segue, garoto!
+db:c131:e22:M	OPCAO	(Seguir ele.)
+db:c131:e23:D	FALA:Janitor	Ah, que saudade de ter um esfregão!
+db:c131:e24:M	OPCAO	E de mim?
+db:c131:e25:D	FALA:Janitor	Agora vamos ver se essa porcaria funciona.
+db:c131:e27:D	FALA:Janitor	Lá vai!
+db:c131:e31:D	FALA:Janitor	Toma! <kgwait>Pega esta armadilha e vai caçar uma isca pra gente!<kgwait> Você pegou alguma coisa pra atrair aquele coelho, né?
+db:c131:e32:M	OPCAO	Aham!
+db:c131:e33:D	FALA:Janitor	Ótimo! Vou começar a subir esta escada. Deve demorar um pouco, porque perdi o quadril na guerra.
+db:c131:e34:M	OPCAO	Claro que perdeu.
+db:c131:e35:D	FALA:Janitor	Leva a isca pra frente da escola. Deixei a porta aberta pra você. Tá quase na hora da minha vingança! Agora anda!
+db:c131:e36:M	OPCAO	(Andar.)
+db:c131:e37:M	OPCAO	Você teve que pegar o elevador ontem.
+db:c131:e38:D	FALA:Janitor	VoCê TeVe QuE pEgAr O eLeVaDoR oNtEm.<kgwait> É assim que você soa.
+db:c131:e39:M	OPCAO	Tá bom, então.
+db:c131:e40:M	OPCAO	Hã... não.
+db:c131:e41:D	FALA:Janitor	Bom, isso vai deixar o resto do seu dia bem difícil.
+db:c131:e42:M	OPCAO	Difícil quanto?
+db:c131:e43:D	FALA:Janitor	Difícil tipo esfregão no seu crânio.
+db:c131:e44:D	FALA:Janitor	Muito bem!<kgwait> Todo mundo tem seu trabalho. Vou trancar a porta depois que você sair.<kgwait> Agora vai pegar aquele coelho pra mim!
+db:c131:e45:M	OPCAO	Deixa comigo.
+db:c131:e46:M	OPCAO	Isso parece bem difícil.
+db:c131:e47:M	OPCAO	Como levo a isca até a Linda?
+db:c131:e48:D	FALA:Janitor	Hmmm...<kgwait> você provavelmente vai ter que criar algum tipo de distração pra aquela vedete da professora te deixar entrar de volta.
+db:c131:e49:M	OPCAO	Tipo o quê?
+db:c131:e50:D	FALA:Janitor	E eu lá sei, raios!<kgwait> Uma emergência médica de algum tipo costuma resolver.
+db:c131:e51:M	OPCAO	Vou lembrar disso.
+db:c131:e52:D	FALA:Janitor	Ótimo!<kgwait> Agora me traz aquele coelho!
+db:c138:e2:D	FALA:Janitor	Ei, garoto!<kgwait> Aqui em cima!<kgwait> Pegou alguma isca pra gente?
+db:c138:e3:M	OPCAO	Aham.
+db:c138:e4:D	FALA:Janitor	Ótimo! Põe naquele 'X' ali.
+db:c138:e5:M	OPCAO	Tá bom.
+db:c138:e6:M	OPCAO	Ainda não.
+db:c138:e7:D	FALA:Janitor	O quê?!<kgwait> Volta lá pra dentro e acha uma isca pra mim!
+db:c138:e8:M	OPCAO	Tá bom, credo.
+db:c138:e9:D	FALA:Janitor	<size=100>ELA TÁ EM POSIÇÃO!!</size>
+db:c138:e11:D	FALA:Janitor	<size=100>MORRA! MORRA, SUA FERA LINDA!!</size>
+db:c138:e13:D	FALA:Janitor	Essa é pelo meu esfregão!<kgwait> E pelo meu braço!<kgwait> E por me deixar sozinho no deserto sem quadril na guerraaaaaaaa!
+db:c138:e14:M	OPCAO	Acho que você pegou ela.
+db:c138:e15:D	FALA:Janitor	Sim! Peguei, sim!<kgwait> Nossa, crânio de jacaré é bem mais difícil de rachar do que eu tô acostumado!
+db:c138:e16:M	OPCAO	Imagino...
+db:c138:e17:D	FALA:Davey	<size=100>LINDA! NÃÃÃÃÃO!</size>
+db:c138:e18:D	FALA:Davey	Seus monstros!<kgwait> Como puderam?!
+db:c138:e19:D	FALA:Janitor	Hehehe. Olho por... <kgwait>braço. Hehehe. A velha Linda aqui aprendeu do jeito difícil. Ainda peguei meu esfregão velho de volta!
+db:c138:e20:D	FALA:Davey	Você vai pagar por isso!
+db:c138:e21:D	FALA:Janitor	Hehehe. Eu nunca pago! Agora dá no pé! Já tenho um corpo pra limpar.<kgwait> Você não quer que eu tenha que limpar dois!
+db:c138:e22:D	FALA:Davey	Você vai se arrepender deste dia!<kgwait> Eu juro!
+db:c138:e24:D	FALA:Janitor	Ei!<kgwait> Sabe o que eu acabei de perceber?<kgwait> Agora eu tenho dois esfregões!
+db:c138:e25:M	OPCAO	Que bom pra você.
+db:c138:e26:D	FALA:Janitor	Bom, eu não preciso dos dois.<kgwait> Que tal eu te nomear zelador honorário e você fica com este?<kgwait> Tá, ele passou o dia dentro da Linda, mas deve funcionar ainda.
+db:c138:e27:M	OPCAO	Nossa. Valeu.
+db:c138:e28:M	OPCAO	Posso ficar com o outro?
+db:c138:e29:D	FALA:Janitor	Não.<kgwait=1>
+db:c138:e30:D	FALA:Janitor	Agora por que não dá no pé pra casa?<kgwait> Tenho um jacaré pra limpar.
+db:c138:e31:M	OPCAO	Leu meus pensamentos.
+db:c138:e35:D	FALA:Janitor	Tá, chegou a hora! Vai dar um bup no nariz dela e depois dá o fora daí, diabos!
+db:c138:e36:M	OPCAO	'Dar um bup' nela?
+db:c138:e37:M	OPCAO	Ai, ai.
+db:c138:e38:D	FALA:Janitor	É! Sabe?<kgwait> Vai lá e... cutuca o nariz dela de leve.<kgwait> Deixa ela meio irritadinha!
+db:c138:e39:D	FALA:Janitor	Ei, garoto! Vem cá!
+db:c138:e40:M	OPCAO	Hã... tá bom.
+db:c138:e42:M	OPCAO	Não fiz.
+db:c138:e43:D	FALA:Janitor	Bom, e vai fazer?
+db:c138:e44:M	OPCAO	Acho que não tenho tempo.
+db:c138:e45:D	FALA:Janitor	É, acho que não. Seu tempo acaboooooou.
+db:c138:e46:M	OPCAO	O que isso quer dizer?
+db:c138:e47:D	FALA:Janitor	Quer dizer que este meu esfregão novo vai atravessar o crânio de alguém hoje e, a essa altura, não ligo de quem!
+db:c138:e48:M	OPCAO	Eita.
+db:c138:e49:D	FALA:Janitor	Não pude deixar de notar que você ainda não deu o bup no nariz da Linda.
+db:c138:e50:D	FALA:Janitor	Não pude deixar de notar que não tem isca nenhuma no lugar.
+db:c138:e51:M	OPCAO	Bem observado.
+db:c138:e52:D	FALA:Janitor	Valeu! Sou muito observador!<kgwait> Sabe o que mais eu tô vendo?

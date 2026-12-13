@@ -1,0 +1,200 @@
+db:c90:e51:D	FALA:Austin	E aí, cara.<kgwait> Dá pra gente não fazer aquela coisa de 'rei' hoje? A Alice finalmente me chamou pra brincar de casinha e eu quero fazer direito. Pode só me dar uma boneca?
+db:c90:e52:D	FALA:Davey	Silêncio!<kgwait> Ousas vir a mim atrás dos meus tesouros?!<kgwait> Só meus cavaleiros leais e fiéis receberão tais dádivas!
+db:c90:e53:D	FALA:Austin	Argh. O que você acha, garoto?<kgwait> Acho que a gente devia. Sabe? Pela Alice? 
+db:c90:e54:M	OPCAO	Eu vou ser cavaleiro.
+db:c90:e55:M	OPCAO	Vamos achar outro jeito.
+db:c90:e56:D	FALA:Davey	Muito bem! Abrirei mão de alguns dos meus tesouros!<kgwait> Voltem a mim no recreio!
+db:c90:e57:M	OPCAO	Sim, meu senhor.
+db:c90:e58:D	FALA:Davey	Retornai-vos a mim no recreio! Partireis numa nobre missão pelo vosso rei!
+db:c90:e59:M	OPCAO	"Retornai-vos?"
+db:c90:e60:M	OPCAO	Sim, ó grande rei.
+db:c90:e61:D	FALA:Davey	Entra no clima ou eu vou pegar meu tesouro de volta.
+db:c90:e62:D	FALA:Davey	Ih, cara. Agora você tá encrencado. Esses robôs não estão de brincadeira.
+db:c90:e63:M	OPCAO	Seu pai queria que isso ficasse com você.
+db:c90:e64:M	OPCAO	Como assim?
+db:c90:e65:M	OPCAO	Obrigado pelo voto de confiança.
+db:c90:e66:D	FALA:Davey	Já vi esses aí flutuando por aqui algumas vezes depois da aula, quando meu pai ainda estava por perto. Eles são bem desagradáveis.
+db:c90:e67:M	OPCAO	Imaginei.
+db:c90:e68:D	FALA:Davey	Mas o quê-?!<kgwait> Como você conseguiu isso? ONDE você achou isso? Você viu meu pai?!
+db:c90:e69:M	OPCAO	Ele disse que você ia saber o que significa.
+db:c90:e70:D	FALA:Davey	É, acho que eu sei.<kgwait> Acho que isso não vai te salvar de levar um tiro na cara agora, mas valeu.
+db:c90:e71:M	OPCAO	De nada.
+db:c90:e72:D	FALA:Davey	Uau.<kgwait> Não acredito que você derrubou aquela coisa. Nunca vi um tão vulnerável.
+db:c90:e73:M	OPCAO	Ele disse que você ia saber o que significa.
+db:c90:e74:D	FALA:Davey	É. Eu sei.<kgwait> Acho melhor eu te ajudar.
+db:c90:e75:M	OPCAO	Sério?
+db:c90:e76:D	FALA:Davey	É. Esse pato muda tudo, mas depois que a gente sair daqui, você tem que me levar até meu pai.
+db:c90:e77:M	OPCAO	Fechado.
+db:c90:e78:D	FALA:Davey	MORRE, ROBÔ MAU!!!
+db:c90:e80:M	OPCAO	Mandei bem.
+db:c90:e81:D	FALA:Davey	Você precisa achar um jeito de impedir que aquela coisa exploda. Já fiz tudo que eu consegui pensar.
+db:c90:e82:M	OPCAO	E fez tudo maravilhosamente.
+db:c90:e84:M	OPCAO	O que eu faço com isso?
+db:c90:e85:D	FALA:Davey	Ah! Esse é um dos núcleos de energia do meu pai! Lembro que ele falou alguma coisa sobre eles. Hum... eles explodem se não estiverem alimentando alguma coisa.
+db:c90:e86:M	OPCAO	Isso não é nada bom.
+db:c90:e87:D	FALA:Davey	E com o robô destruído, não sei se tem alguma coisa aqui onde você possa ligar ele.
+db:c90:e88:M	OPCAO	Eu vou achar alguma coisa.
+db:c90:e89:D	FALA:Davey	Não acredito que você conseguiu. Esses robôs sempre me deram medo.
+db:c90:e90:M	OPCAO	Viva eu.
+db:c90:e91:D	FALA:Davey	Vou ver se consigo fazer a Linda voltar. Me encontra antes do sinal tocar de novo.
+db:c90:e92:M	OPCAO	Pode deixar.
+db:c90:e93:D	FALA:Davey	E então?<kgwait> Vós mudastes de ideia? Tu sereis cavaleiros?
+db:c91:e2:D	FALA:Davey	Alto lá, plebeu! O Rei do Parquinho não está recebendo seus súditos a esta hora. Some daqui!
+db:c91:e3:M	OPCAO	Rei?
+db:c91:e5:M	OPCAO	(Sumir daqui.)
+db:c91:e6:D	FALA:Davey	Eu sou o Rei do Parquinho!<kgwait> Dá pra ver pela minha coroa brilhante.<kgwait> Agora some daqui, plebeu!
+db:c91:e7:D	FALA:Davey	E então?<kgwait> Você cortou o fio azul? O machado ainda vai estar lá?
+db:c91:e8:M	OPCAO	Pode apostar!
+db:c91:e9:M	OPCAO	Não vai.
+db:c91:e10:D	FALA:Davey	Demais!<kgwait> Agora só falta tirar o machado da sua antiga professora.<kgwait> Vamos ter que fazer isso juntos. Não consegui tirar sozinho mais cedo.
+db:c91:e11:M	OPCAO	E o que a gente faz?
+db:c91:e12:D	FALA:Davey	Nós dois precisamos entrar e chegar até a diretoria. 
+db:c91:e13:M	OPCAO	Como a gente faz isso?
+db:c91:e14:D	FALA:Davey	Hmmm... <kgwait>Vamos ter que distrair a professora.
+db:c91:e15:M	OPCAO	Eu dou um jeito.
+db:c91:e16:D	FALA:Davey	Olha só eles ali.<kgwait> Babacas cruéis!
+db:c91:e17:M	OPCAO	Do que você tá falando?
+db:c91:e18:D	FALA:Davey	Parece que o Austin se aliou àquele zelador nojento!<kgwait> Não acredito nessa traição!
+db:c91:e19:M	OPCAO	Você devia impedir ele.
+db:c91:e20:D	FALA:Davey	É! Posso não conseguir impedir aquele zelador, mas pelo menos posso ser muito chato com o ajudante dele!
+db:c91:e21:M	OPCAO	Vai pra cima!
+db:c91:e22:D	FALA:Davey	<size=100>PELA LINDAAAAAAA!!!</size>
+db:c91:e24:M	OPCAO	Não tô interessado.
+db:c91:e25:M	OPCAO	É, que chato. Tchau!
+db:c91:e26:D	FALA:Davey	Austin!<kgwait> O que você tá fazendo?!<kgwait> Como você pôde trair a Linda desse jeito?!<kgwait> Ela foi a daminha no casamento da sua irmã!
+db:c91:e27:D	FALA:Austin	Eu sei, cara. Foi mal.<kgwait> Esse velho esquisito e sinistro tá me obrigando, e eu tenho mais medo dele do que da maioria das outras coisas por aqui.
+db:c91:e28:D	FALA:Janitor	Vamos não ofender ninguém.
+db:c91:e29:D	FALA:Davey	Alta traição!<kgwait> Como ousas?!
+db:c91:e31:D	FALA:Austin	Ai! Isso doeu!
+db:c91:e33:D	FALA:Davey	<size=100>MORRE, TRAIDOR!!</size>
+db:c91:e35:D	FALA:Davey	Não!<kgwait> Cheguei tarde demais!<kgwait> Tomara que a Linda fique bem.
+db:c91:e36:M	OPCAO	Eu também.
+db:c91:e37:D	FALA:Davey	Não acredito que você faria isso!<kgwait> Você merece virar comida da Linda!
+db:c91:e38:D	FALA:Austin	Eu não quero fazer isso!<kgwait> Mas também não quero acabar naquele grupo de apoio em que estão as crianças da outra escola!
+db:c91:e39:M	OPCAO	(Deixar eles brigarem.)
+db:c91:e43:D	FALA:Davey	Trazei-me a cabeça da fera!
+db:c91:e44:M	OPCAO	Sim, meu rei.
+db:c91:e45:D	FALA:Davey	A fera está em nossos portões!<kgwait> Façam alguma coisa!
+db:c91:e46:D	FALA:Davey	A fera foi abatida!<kgwait> O reino está salvo!<kgwait> Salve o rei!
+db:c91:e47:D	FALA:Austin	O rei?!<kgwait> Você não fez nada!
+db:c91:e48:D	FALA:Davey	É isso que faz de mim um rei tão bom. 
+db:c91:e49:D	FALA:Austin	Tanto faz.<kgwait> A gente devia ir buscar a Alice.
+db:c91:e50:D	FALA:Davey	Ah, sim!<kgwait> Por favor, resgatai a bela donzela e trazei-a até mim!
+db:c91:e51:D	FALA:Austin	Vem, garoto. Agora deve estar seguro pra ela.
+db:c91:e52:M	OPCAO	Logo atrás de você.
+db:c91:e53:D	FALA:Davey	Ah, caramba!<kgwait> Acabei de perceber que tô sem defesa!<kgwait> Vou trancar os portões até a donzela ser resgatada!<kgwait> Boa sorte, nobres cavaleiros!
+db:c91:e54:M	OPCAO	Nossa, valeu.
+db:c91:e55:D	FALA:Davey	Os portões vão continuar fechados até a bela donzela ser devolvida a nós!
+db:c91:e56:M	OPCAO	Sim, meu rei.
+db:c91:e57:D	FALA:Davey	A bela donzela foi devolvida ao castelo! O dia está salvo! Muito bem, meus cavaleiros.
+db:c91:e58:D	FALA:Alice	Cala a boca, Davey. Eu não sou sua bela donzela.
+db:c91:e59:D	FALA:Austin	É, cara. A gente brincou do seu jogo idiota. Agora vaza.
+db:c91:e60:D	FALA:Davey	Quanta insolência no meu próprio castelo!
+db:c91:e61:D	FALA:Alice	É, bom, a gente tem coisa pra fazer.
+db:c91:e62:D	FALA:Davey	Tanto faz. Já cansei de brincar com vocês mesmo.
+db:c91:e64:D	FALA:Davey	Plebeus idiotas. Eu levo eles à vitória e aí eles tomam meu castelo.
+db:c91:e65:M	OPCAO	Calma, calma, meu Rei.
+db:c91:e66:D	FALA:Davey	A gente tem que voltar lá pra dentro. Tem que ter alguma coisa que a gente possa fazer pra distrair a professora!
+db:c91:e67:M	OPCAO	Alguma ideia?
+db:c91:e68:M	OPCAO	Eu vou pensar em alguma coisa.
+db:c91:e69:D	FALA:Davey	Bom...<kgwait> O Austin não perdeu tempo e tomou o forte. Ele provavelmente vai tentar quebrar aquela janela, mas se acertar o passarinho, ele é um homem morto.
+db:c91:e70:M	OPCAO	Interessante.
+db:c91:e71:D	FALA:Davey	Pera, quê?!<kgwait> O machado sumiu?!
+db:c91:e72:M	OPCAO	Tenho quase certeza que sim.
+db:c91:e73:D	FALA:Davey	Não! Não! Não!<kgwait> A Linda não vai ter como se defender! Parece que vou ter que proteger ela à moda antiga.
+db:c91:e74:M	OPCAO	Boa sorte com isso.
+db:c91:e75:D	FALA:Davey	Vou ter que defender a Linda à moda antiga.<kgwait> Me deseja sorte.
+db:c91:e76:M	OPCAO	Boa sorte.
+db:c91:e77:D	FALA:Davey	Não!<kgwait> Fugiram, que horror!<kgwait> Linda, fique bem, por favor!
+db:c91:e78:M	OPCAO	Ei, isso rimou!
+db:c91:e79:M	OPCAO	Ela vai ficar bem.
+db:c91:e80:D	FALA:Davey	Quê?<kgwait> E quem liga pra isso?! A Linda tá correndo perigo de verdade!
+db:c91:e81:M	OPCAO	Deixa pra lá.
+db:c91:e82:D	FALA:Davey	Meu reino está ocupado se preparando pra guerra com o zelador.<kgwait> Você se mostrou um súdito inútil!<kgwait> Cai fora!
+db:c91:e83:M	OPCAO	Você nem tem coroa.
+db:c91:e84:D	FALA:Davey	E daí?!<kgwait> Fui ungido pela Linda para ser rei enquanto ela viver e respirar. Agora sai de perto do meu castelo!
+db:c91:e85:M	OPCAO	Tá bom, credo.
+db:c91:e86:D	FALA:Davey	Ei! Plebeus!<kgwait> Estão prontos pra-<kgwait> O que deu no Austin?
+db:c91:e87:M	OPCAO	A Alice sumiu.
+db:c91:e88:D	FALA:Davey	Ah.<kgwait> Bom, que chato.<kgwait> Eu precisava mesmo de dois cavaleiros.
+db:c91:e89:M	OPCAO	Eu ainda tô aqui.
+db:c91:e90:D	FALA:Davey	É, sem ofensa, mas o Austin tem o braço de atirar pedra que eu queria. Eu não ligo muito pra você.
+db:c91:e91:M	OPCAO	Ah. Valeu.
+db:c91:e92:D	FALA:Davey	Fazer o quê.<kgwait> Quem sabe amanhã. Vou voltar pro meu castelo.
+db:c91:e93:M	OPCAO	Faz isso aí.
+db:c91:e94:D	FALA:Davey	Ninguém pode entrar no meu castelo!<kgwait> Some daqui!
+db:c91:e95:M	OPCAO	(Sumir daqui.)
+db:c91:e96:M	OPCAO	Era pra eu ser cavaleiro.
+db:c91:e97:D	FALA:Davey	É, mas o outro cavaleiro tá na Sala de Estudos!<kgwait> Esquece isso!<kgwait> Ninguém pode subir aqui!
+db:c91:e98:M	OPCAO	Tá bom.
+db:c178:e60:D	FALA:Davey	Viu? Ela adorou. Agora entra lá e pega aquele peixe!
+db:c178:e61:M	OPCAO	Como eu volto lá pra dentro?
+db:c178:e62:D	FALA:Davey	Hmmm...<kgwait> Bom, parece que você já se machucou hoje. Vamos tirar essas ataduras e ver se a professora te deixa voltar pra ver a enfermeira.
+db:c178:e63:M	OPCAO	Vamos nessa.
+db:c178:e64:M	OPCAO	Não, obrigado.
+db:c178:e65:D	FALA:Davey	Tá bom. Boa sorte pra pegar o braço de volta, então.
+db:c178:e66:M	OPCAO	Valeu.
+db:c178:e67:D	FALA:Davey	Mudou de ideia sobre pegar aquele peixe? Posso tirar suas ataduras pra você.
+db:c178:e68:D	FALA:Davey	Demais. Deixa eu só desenrolar isso aqui...
+db:c178:e69:D	FALA:Davey	Pronto!<kgwait> Você parece pronto pra outra visita à enfermeira, mas não vai até ela.<kgwait> Vai pegar o peixe na sala de aula.
+db:c178:e70:M	OPCAO	Tá, tá.
+db:c178:e72:D	FALA:Davey	Ela disse que topa trocar carne por carne.
+db:c178:e73:M	OPCAO	Você entende ela?
+db:c178:e74:M	OPCAO	Não gostei de como isso soou.
+db:c178:e75:D	FALA:Davey	Claro, dã. Ela é uma criatura inteligente e eloquente. Por isso a gente tem que proteger ela a qualquer custo!
+db:c178:e76:D	FALA:Davey	É, ela pode ser bem negociante. O importante é tirar aquele braço de dentro dela.
+db:c178:e77:M	OPCAO	Você quer o braço?
+db:c178:e78:D	FALA:Davey	Quê?! Não!<kgwait> Braço de zelador não faz bem pra Linda! Ela precisa de uma carne melhor.
+db:c178:e79:M	OPCAO	Você disse 'carne por carne'?
+db:c178:e80:M	OPCAO	Onde eu arranjo isso?
+db:c178:e81:D	FALA:Davey	Tem um coelho no parquinho, mas acho que você não consegue chegar nele agora.<kgwait> Ele é difícil de pegar.
+db:c178:e82:M	OPCAO	E o que eu faço?
+db:c178:e83:D	FALA:Davey	Tem um peixe na sala de aula. A Linda adora peixe! Não adora, Linda?
+db:c178:e85:D	FALA:Davey	Anda logo!<kgwait> Aquele peixe não vai se dar de comida pra Linda sozinho!
+db:c178:e86:M	OPCAO	Consegui.
+db:c178:e87:D	FALA:Davey	Ah, que bom!<kgwait> Apresenta ele pra Linda. Ela vai julgar se a carne é digna.
+db:c178:e88:M	OPCAO	Você é um esquisitinho.
+db:c178:e89:M	OPCAO	E se for?
+db:c178:e90:M	OPCAO	E se não for?
+db:c178:e91:D	FALA:Davey	Ela devolverá o braço.
+db:c178:e92:D	FALA:Davey	Ela tomará da tua carne.
+db:c178:e93:D	FALA:Davey	Só porque eu entendo a Linda e dei toda a população de patos da região pra ela comer não quer dizer que eu sou esquisito!
+db:c178:e94:M	OPCAO	Lá vamos nós.
+db:c178:e95:M	OPCAO	Tô nessa.
+db:c178:e96:D	FALA:Davey	Ela julgou a carne digna.
+db:c178:e97:M	OPCAO	Para de falar 'carne', por favor.
+db:c178:e98:D	FALA:Davey	É mais ela do que eu. Sou só o humilde tradutor dela.
+db:c178:e99:M	OPCAO	Ela vai arrancar minha mão?
+db:c178:e100:M	OPCAO	(Pegar o braço.)
+db:c178:e101:D	FALA:Davey	A Linda é jacaré de palavra.<kgwait> A carne estava boa, então ela vai honrar o acordo.
+db:c179:e36:M	OPCAO	O que a Linda gosta de comer?
+db:c179:e37:D	FALA:Davey	Bom... <kgwait>ela gostava de pato, mas meio que comeu todos. Eu tô tentando pegar o coelho que mora debaixo da árvore perto do parquinho, mas... 
+db:c179:e38:M	OPCAO	Mas o quê?
+db:c179:e39:M	OPCAO	Sabe da chave do zelador?
+db:c179:e40:D	FALA:Davey	Hehe...<kgwait> Deixa eu adivinhar. O velhote perdeu a cópia dele pra Linda?
+db:c179:e41:M	OPCAO	Aham.
+db:c179:e42:D	FALA:Davey	Bom, é melhor ele não ter mesmo. A Linda é uma criatura dócil.
+db:c179:e43:M	OPCAO	Tem outras cópias?
+db:c179:e44:D	FALA:Davey	Sei lá.
+db:c179:e45:M	OPCAO	Justo.
+db:c179:e46:D	FALA:Davey	Ele ficou meio... <kgwait>agressivo. Acho que ele pode ter comido gosma ou algo assim.
+db:c179:e47:M	OPCAO	Como eu pegaria ele?
+db:c179:e48:D	FALA:Davey	Sei lá... <kgwait>no fundo ainda é um coelho. Ele deve gostar de cenoura e essas coisas. Já seria um começo.
+db:c179:e49:M	OPCAO	Boa ideia.
+db:c188:e2:D	FALA:Davey	Por favor, diz que você conseguiu. A gente não tem muito tempo pra tentar de novo, e a vida da Linda tá por um fio.
+db:c188:e3:M	OPCAO	Consegui.
+db:c188:e4:M	OPCAO	Hummm... não.
+db:c188:e5:D	FALA:Davey	Inútil. Completamente inútil. A Linda não significa nada pra você?!
+db:c188:e6:M	OPCAO	Acho que não.
+db:c188:e7:D	FALA:Davey	Monstro sem coração!<kgwait> Nunca mais quero te ver! Vou voltar pro almoço! Eu mesmo vou descobrir como salvar ela!
+db:c188:e8:M	OPCAO	Boa sorte com isso.
+db:c188:e9:D	FALA:Davey	Boa!<kgwait> Vamos voltar pro refeitório. Você tem que passar escondido pela biblioteca de novo pra chegar ao duto de ventilação no depósito do zelador.
+db:c188:e10:M	OPCAO	Vamos.
+db:c188:e11:D	FALA:Davey	Emperrou!<kgwait> Vamos, garoto!<kgwait> Me ajuda aqui!
+db:c188:e12:M	OPCAO	(Ajudar ele.)
+db:c188:e13:M	OPCAO	Só um segundo.
+db:c188:e14:D	FALA:Davey	Beleza... <kgwait>No três... <kgwait>Um! <kgwait>Dois!<kgwait> Três!
+db:c188:e16:D	FALA:Davey	Funcionou! Conseguimos!<kgwait> Aquele zelador nojento nem vai saber o que o atingiu!
+db:c188:e17:M	OPCAO	Talvez saiba...
+db:c188:e18:D	FALA:Davey	É o sinal! Vou começar a arrastar isso até a frente da escola. Me encontra lá fora!
+db:c188:e19:M	OPCAO	Pode deixar.

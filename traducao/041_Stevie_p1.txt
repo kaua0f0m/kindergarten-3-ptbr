@@ -1,0 +1,200 @@
+db:c62:e16:D	FALA:Stevie	Opa! Pera aí, garoto! Não tá vendo que a gente tá numa reunião do grupo SOMBRERO aqui?
+db:c62:e17:M	OPCAO	Sombrero?
+db:c62:e18:M	OPCAO	Preciso passar por aqui.
+db:c62:e19:D	FALA:Stevie	Não precisa, não. Você precisa respeitar o nosso espaço, diferente de certos lunáticos de esfregão na mão.
+db:c62:e20:M	OPCAO	(Respeitar o espaço dele.)
+db:c62:e21:D	FALA:Stevie	Sobreviventes Organizados de Maus-tratos Brutais Recuperando-se de Esfregões Raivosos de Octogenários.
+db:c62:e22:M	OPCAO	Quanto tempo você levou pra inventar isso?
+db:c62:e23:D	FALA:Stevie	Racharam meu crânio ontem! Me dá um desconto!
+db:c62:e24:D	FALA:Stevie	Olha, garoto. O Monty tá com o Ursinho Falante. Você não levou surra de esfregão. Não entendo o que tem de tão difícil nisso.
+db:c62:e25:M	OPCAO	Isso parece demais.
+db:c62:e26:D	FALA:Stevie	Não me importa! Este é o nosso espaço seguro... contra esfregões! Você tem que respeitar isso!
+db:c62:e27:M	OPCAO	Tanto faz, Stevie.
+db:c62:e28:D	FALA:Stevie	Já atrasaram demais a nossa cura!<kgwait> Sai do espaço do nosso grupo!
+db:c62:e29:M	OPCAO	Tá bom.
+db:c62:e30:D	FALA:Stevie	Chega de interrupções! A gente tá tentando se curar!
+db:c62:e31:M	OPCAO	Foi mal.
+db:c62:e32:D	FALA:Stevie	Que raios você tá fazendo, garoto?! Nada de engatinhar pelos dutos! E chega de interromper a terapia! Vai embora!
+db:c62:e33:M	OPCAO	Tá bom. Credo.
+db:c62:e34:M	OPCAO	Preciso passar por aqui.
+db:c62:e35:D	FALA:Stevie	Hmmm... <kgwait>Eu vi você roubar uma coisa do zelador mais cedo. Talvez eu possa deixar você entrar no grupo.
+db:c62:e36:M	OPCAO	Ótimo!
+db:c62:e37:D	FALA:Stevie	Mas este grupo é só pra quem já apanhou daquele esfregão. Você tem alguma experiência com o esfregão?
+db:c62:e38:M	OPCAO	Ele tá comigo.
+db:c62:e39:M	OPCAO	Hoje não.
+db:c62:e40:D	FALA:Stevie	Ah, então acho que não posso deixar você participar hoje. Desculpa.
+db:c62:e41:M	OPCAO	Droga.
+db:c62:e42:D	FALA:Stevie	Você- você-<kgwait> tá mesmo com ele. Uau.<kgwait> Dá menos medo quando tá comigo.
+db:c62:e43:M	OPCAO	Posso entrar?
+db:c62:e44:D	FALA:Stevie	Eu valorizo quem trabalha contra o zelador, mas, sem experiência com o esfregão, você não pode entrar no grupo.
+db:c62:e45:D	FALA:Stevie	É! É, acho que tá tudo bem pra todo mundo. Agora vem! A gente vai começar!
+db:c62:e46:M	OPCAO	Mal posso esperar.
+db:c62:e47:D	FALA:Stevie	Declaro aberta esta reunião do SOMBRERO. Parece que temos caras novas!
+db:c62:e60:D	FALA:Bob	Alô!<kgwait> Aqui é o Bob!
+db:c62:e61:D	FALA:Monty	Oi, Bob!<kgwait> É o Monty.<kgwait> A gente tá ligando da nossa filial do SOMBRERO.
+db:c62:e62:D	FALA:Bob	Oh! Que bom ver que tá pegando!<kgwait> Eu defendo com unhas e dentes que esfregão é só pra limpar sujeira.
+db:c62:e63:D	FALA:Stevie	Concordamos! Esfregões podem ser uma ferramenta útil pra tirar líquido do chão.
+db:c62:e64:D	FALA:Bob	Isso mesmo! Eles também são um ótimo presente, além de-
+db:c62:e65:D	FALA:Monty	É a nossa primeira reunião, Stevie.<kgwait> Tecnicamente, todo mundo aqui é cara nova.
+db:c62:e66:D	FALA:Stevie	É, mas ainda é emocionante... <kgwait>e um pouco aterrorizante.
+db:c62:e67:D	FALA:Felix	Podemos, por favor, andar logo com isso?<kgwait> Tenho um helicóptero para pegar.
+db:c62:e68:D	FALA:Monty	Tá, tá, relaxa. Eu também vou nesse helicóptero. Vai dar tudo certo. Só vamos ligar pro nosso padrinho e aí a gente vai.
+db:c62:e69:M	OPCAO	Padrinho?
+db:c62:e70:D	FALA:Felix	Sim, estou um tanto curioso para saber para quem é preciso ligar numa reunião como esta.
+db:c62:e71:D	FALA:Monty	Tomara que ele atenda.
+db:c62:e73:D	FALA:Felix	Podemos, por favor, parar com esse disparate?!
+db:c62:e74:D	FALA:Monty	Felix... <kgwait>o Bob tá com o Ursinho Falante.
+db:c62:e75:D	FALA:Felix	Não me importa! Agora, se me dão licença, preciso sair deste lugar miserável.
+db:c62:e76:D	FALA:Monty	Argh... <kgwait>tá bom. Bob, a gente vai desligar. Temos outras coisas importantes pra resolver.
+db:c62:e77:D	FALA:Bob	Tudo certinho!<kgwait> Eu também preciso ir! Tá perigoso onde eu tô agora.
+db:c62:e78:D	FALA:Monty	Ããã... tá bom. Tchau!
+db:c62:e80:D	FALA:Felix	Agora podemos, por favor, ir embora?
+db:c62:e81:D	FALA:Monty	Tá, tá.<kgwait> Tudo bem pra você, Stevie?
+db:c62:e82:D	FALA:Stevie	*Suspiro*<kgwait> Se a professora deixar, eu deixo.
+db:c62:e83:D	FALA:Monty	Justo. Vamos.
+db:c62:e85:D	FALA:Stevie	Você ouviu ela.<kgwait> Eu tô no comando até ela voltar. Melhor ir andando.
+db:c62:e86:M	OPCAO	Boa ideia.
+db:c62:e87:D	FALA:Felix	Assistente, traga o telefone, por favor. Só por precaução.
+db:c62:e88:M	OPCAO	Claro.
+db:c62:e89:D	FALA:Stevie	Não posso passar por cima de uma professora. A não ser que eu ganhe mais autoridade de repente, você não pode entrar naquele duto.
+db:c62:e90:M	OPCAO	Hmmmm...
+db:c62:e91:D	FALA:Stevie	Tecnicamente eu tô no comando até ela voltar, então, se eu fosse você, corria pra entrar naquele duto.
+db:c62:e92:M	OPCAO	Ah, é.
+db:c62:e93:D	FALA:Stevie	Para de ser tão má, Carla!
+db:c62:e94:D	FALA:Monty	É! Devolve!
+db:c62:e95:M	OPCAO	Ótimo!
+db:c62:e96:D	FALA:Stevie	Mas ããã...<kgwait> Por acaso o esfregão ainda tá com você? Talvez uma terapia de exposição ajude a gente.
+db:c62:e97:M	OPCAO	Não tá mais.
+db:c62:e98:D	FALA:Stevie	Eu valorizo quem trabalha contra o zelador, mas, sem entregar um esfregão, você não pode entrar no grupo. Ele tá com você?
+db:c106:e2:D	FALA:Stevie	Tá tudo bem, Stevie.<kgwait> Só respira. Você já monitorou milhões de corredores. Você consegue vigiar a porta da biblioteca.
+db:c106:e3:M	OPCAO	Você tá bem?
+db:c106:e4:M	OPCAO	(Deixar ele resmungar sozinho.)
+db:c106:e5:D	FALA:Stevie	Quê?!<kgwait> Ah, é você.<kgwait> É, eu tô bem. Só um pouco abalado depois de ontem. Ver aquele velho ali tá me deixando meio nervoso.
+db:c106:e6:M	OPCAO	Preciso passar por aqui.
+db:c106:e7:D	FALA:Stevie	Você tem cartão da biblioteca?
+db:c106:e8:M	OPCAO	Sim.
+db:c106:e9:M	OPCAO	Não.
+db:c106:e10:M	OPCAO	Cartão da biblioteca?
+db:c106:e11:D	FALA:Stevie	Então não posso deixar você passar. Só criança com cartão da biblioteca pode entrar aqui no almoço. Agora vai comer.
+db:c106:e12:M	OPCAO	Tá bom.
+db:c106:e13:D	FALA:Stevie	Ah, então tá. Pode entrar.
+db:c106:e14:D	FALA:Stevie	Agora você pode entrar na biblioteca, é só me mostrar seu cartão da biblioteca.
+db:c106:e15:M	OPCAO	Não tenho.
+db:c106:e16:M	OPCAO	Valeu.
+db:c106:e17:D	FALA:Stevie	É. Parece que a professora dá um se você ajudar ela, sei lá. Não vou deixar você entrar sem um.
+db:c106:e18:M	OPCAO	Eu tenho um, sim.
+db:c106:e19:M	OPCAO	Até mais.
+db:c106:e20:M	OPCAO	Aqui.
+db:c106:e21:D	FALA:Stevie	Ah, então nada de biblioteca pra você. Pra trás!
+db:c106:e22:M	OPCAO	Tanto faz, Stevie.
+db:c106:e23:D	FALA:Stevie	Mas que-?!<kgwait> Ei!<kgwait> Como você saiu da biblioteca?
+db:c106:e24:M	OPCAO	Como assim?
+db:c106:e25:D	FALA:Stevie	Só tem um jeito de entrar, e é passando por mim!<kgwait> Você deve ter saído escondido!
+db:c106:e26:M	OPCAO	Prova.
+db:c106:e27:D	FALA:Stevie	Bom, talvez eu não consiga provar, mas não vou mais deixar você entrar!<kgwait> Some daqui!
+db:c106:e28:M	OPCAO	Tanto faz, Stevie.
+db:c106:e29:D	FALA:Stevie	Pode esquecer de entrar aqui de novo!<kgwait> Eu não deixo criança sorrateira passar por mim!
+db:c106:e30:M	OPCAO	Tanto faz, Stevie.
+db:c106:e31:D	FALA:Stevie	Você- você sabe que isso não quer dizer nada! Você ainda tem que me obedecer!<kgwait> Eu ainda sou monitor do corredor.
+db:c106:e32:M	OPCAO	Pode monitorar o chão.
+db:c106:e33:D	FALA:Stevie	Quê?!<kgwait> Ah, é você.<kgwait> É, eu tô bem. Só um pouco abalado depois de ontem. Vi aquele zelador mais cedo e senti um calafrio na minha coluna que mal funciona.
+db:c106:e34:D	FALA:Stevie	Ei... <kgwait>eu vi isso.
+db:c106:e35:M	OPCAO	Viu o quê?
+db:c106:e36:D	FALA:Stevie	Você roubou uma coisa do zelador.
+db:c106:e37:M	OPCAO	Ele roubou primeiro.
+db:c106:e38:D	FALA:Stevie	Entendi. Fala pro garoto rico passar no nosso grupo de apoio mais tarde. A gente também não gosta do zelador.
+db:c106:e39:M	OPCAO	Claro.
+db:c106:e40:D	FALA:Stevie	Enfim, o que você quer?
+db:c106:e41:M	OPCAO	Preciso passar por aqui.
+db:c106:e42:D	FALA:Stevie	Nada feito. Não sem um cartão da biblioteca.
+db:c106:e43:D	FALA:Monty	Ei, Stevie. Deixa o garoto passar. Ele é gente boa.
+db:c106:e44:D	FALA:Stevie	Não ligo se ele é gente boa, Monty. Tenho um trabalho a fazer.
+db:c106:e45:D	FALA:Monty	Ele arrumou um telefone pra reunião. Deixa ele passar.
+db:c106:e46:D	FALA:Stevie	Ah. Bom, acho que posso deixar ele passar só uma vez, mas não abusa.
+db:c106:e47:M	OPCAO	Valeu.
+db:c106:e48:D	FALA:Stevie	Nada feito. Não sem um cartão da biblioteca.
+db:c106:e49:M	OPCAO	Que pena.
+db:c106:e50:M	OPCAO	Volto num minuto.
+db:c106:e51:D	FALA:Stevie	Só vou deixar você passar uma vez. Não me testa. Quer entrar agora?
+db:c106:e52:M	OPCAO	Sim.
+db:c106:e53:M	OPCAO	Ainda não.
+db:c106:e54:D	FALA:Stevie	Eu já deixei você passar uma vez. Não posso arriscar me encrencar. Agora pra trás!
+db:c106:e55:M	OPCAO	(Ir pra trás.)
+db:c106:e57:D	FALA:Stevie	É legal você trabalhar contra o zelador, mas eu ainda não posso deixar você passar.
+db:c106:e58:D	FALA:Stevie	É legal você trabalhar contra o zelador, mas eu ainda não posso deixar você passar.
+db:c106:e59:M	OPCAO	Que pena.
+db:c106:e61:M	OPCAO	Olha o que eu tenho!
+db:c106:e62:D	FALA:Stevie	AAAHHH!<kgwait> Não! Tira isso de perto de mim!
+db:c106:e63:D	FALA:Monty	Lembra dos passos, Stevie!<kgwait> Esfregões só machucam se estiverem nas mãos de zeladores homicidas.<kgwait> Esse garoto não pode te machucar.
+db:c106:e64:D	FALA:Stevie	*Ufa*<kgwait> Você tem razão, Monty.<kgwait> Eu tenho um trabalho a fazer.<kgwait> Pra trás, garoto!
+db:c106:e65:M	OPCAO	(Ir pra trás.)
+db:c106:e66:D	FALA:Monty	*cof* Lembra dos- <kgwait>dos passos, Stevie!<kgwait> Esfregões só machucam se estiverem nas mãos de zeladores homicidas que acham que você jogou um hambúrguer neles.<kgwait> *cof*<kgwait> Esse garoto não pode te machucar.
+db:c106:e67:D	FALA:Stevie	Pelo menos as ataduras dão um travesseiro bom...
+db:c106:e68:M	OPCAO	Fica à vontade aí.
+db:c128:e64:D	FALA:Stevie	Não liga pra mim. Só tô vigiando a porta da sala de aula.
+db:c128:e65:M	OPCAO	O que aconteceu com você?
+db:c128:e66:D	FALA:Stevie	Na-<kgwait> Nada. Só um pequeno mal-entendido com o ããã... <kgwait>zelador ontem.
+db:c128:e68:M	OPCAO	Por que tá vigiando a sala?
+db:c128:e69:D	FALA:Stevie	A professora esqueceu de trancar depois da chamada hoje.<kgwait> Só tô garantindo que ninguém entre antes do sinal tocar.
+db:c128:e71:M	OPCAO	Continue, Stevie.
+db:c128:e73:D	FALA:Stevie	Opa, garoto!<kgwait> Ninguém pode entrar por esta porta antes do sinal tocar. Pra trás!
+db:c128:e74:M	OPCAO	Tá bom.
+db:c128:e77:D	FALA:Stevie	Ninguém passa por mim sem um passe!...<kgwait> Ou um esfregão.
+db:c128:e78:M	OPCAO	Tá bom, Stevie.
+db:c128:e79:M	OPCAO	Tem cigarro aí?
+db:c128:e80:D	FALA:Stevie	Quê?!<kgwait> Não!<kgwait> Por que você me perguntaria isso?!<kgwait> Eu sigo as regras!<kgwait> Eu? Fumando?!<kgwait> Nunca!
+db:c128:e81:M	OPCAO	Que defensivo, hein.
+db:c128:e82:D	FALA:Stevie	É-<kgwait> é-<kgwait> 
+db:c128:e83:D	FALA:Stevie	<size=100>TÁ BOM, EU ADMITO!!</size>
+db:c128:e84:D	FALA:Stevie	Aquele outro monitor do corredor me deu uns ontem e eu me senti melhor depois de levar o esfregão na cabeça e eu sinto muito,<kgwait> MUITO!
+db:c128:e85:M	OPCAO	Relaxa, Stevie.
+db:c128:e86:D	FALA:Stevie	Você tem que sumir com eles pra mim!<kgwait> Por favor!<kgwait> Se me pegarem, vou ser excomungado da Associação dos Monitores do Corredor!
+db:c128:e87:M	OPCAO	Vocês têm uma associação?
+db:c128:e88:M	OPCAO	Eu fico com eles.
+db:c128:e89:D	FALA:Stevie	Você- você fica?!<kgwait> Ah, obrigado, obrigado, obrigado!<kgwait> Escondi no lixo do banheiro depois que o zelador me assustou hoje de manhã.
+db:c128:e90:M	OPCAO	Eu dou um fim neles.
+db:c128:e91:D	FALA:Stevie	*snif*<kgwait> Obrigado.
+db:c128:e92:M	OPCAO	De nada.
+db:c128:e93:D	FALA:Stevie	Claro que temos!<kgwait> Bom, tecnicamente eu tenho. Sou o único membro.
+db:c128:e94:M	OPCAO	Eu fico com os cigarros.
+db:c128:e100:M	OPCAO	Olha o que eu tenho!
+db:c128:e101:D	FALA:Stevie	Ah, olha a hora!<kgwait> Parece que eu tenho que ir monitorar o ããã... <kgwait>banheiro!<kgwait> É!<kgwait> Tchau!
+db:c128:e102:M	OPCAO	Tchau.
+db:c128:e103:D	FALA:Stevie	Ai, credo, garoto!<kgwait> Você tá pior do que eu tava ontem! Com certeza vou te levar pra enfermeira!
+db:c128:e104:M	OPCAO	Não vai, não.
+db:c128:e105:M	OPCAO	Valeu, Stevie.
+db:c128:e106:M	OPCAO	Não, obrigado.
+db:c128:e107:D	FALA:Stevie	Tá bom, mas você não pode ficar mexendo com vidro quebrado. Vou te levar de volta lá pra fora.
+db:c128:e108:M	OPCAO	Ah. Tá bom.
+db:c128:e111:D	FALA:Stevie	Credo, garoto, você tá sangrando pra todo lado! *suspiro*<kgwait> Nem vou tentar te levar pra enfermeira com aquele homem do esfregão na sala.
+db:c128:e112:M	OPCAO	Boa ideia.
+db:c128:e113:D	FALA:Stevie	Não acredito que você tá ajudando aquele zelador maluco. 
+db:c128:e114:M	OPCAO	Nem eu.
+db:c128:e115:D	FALA:Stevie	Minha nossa, garoto!<kgwait> Não vejo tanto sangue desde... <kgwait>desde ontem.
+db:c128:e116:M	OPCAO	A gente sangra muito.
+db:c128:e117:D	FALA:Stevie	Com certeza vou te levar pra enfermeira!
+db:c128:e118:M	OPCAO	Não, obrigado.
+db:c128:e119:D	FALA:Stevie	Ããã... <kgwait>Se você tem certeza.<kgwait> Você pode só... <kgwait>voltar lá pra fora, sei lá.
+db:c128:e120:M	OPCAO	Tá bom.
+db:c128:e121:D	FALA:Stevie	Não!<kgwait> Não vou deixar você ir!<kgwait> Tirando um incidente com esfregão, eu tenho uma ficha perfeita de corredores monitorados!
+db:c128:e122:D	FALA:Nugget	Nugget acha que você precisa de um hobby!
+db:c128:e123:M	OPCAO	(Deixar eles brigarem.)
+db:c128:e124:D	FALA:Stevie	Eu tô ficando cansado de vocês, novatos esquisitos.<kgwait> Virando monstro, me batendo com esfregão...<kgwait> Meu trabalho era tão fácil.
+db:c128:e125:M	OPCAO	Coitadinho.
+db:c128:e129:D	FALA:Stevie	Por favor, resolve aquela coisa-cachorro lá fora. Ela me dá arrepios.
+db:c128:e130:M	OPCAO	Deixa comigo.
+db:c128:e131:D	FALA:Stevie	Credo, garoto!<kgwait> Você tá pior do que eu tava ontem! Devia ir pra enfermeira pra não sangrar no corredor todo!
+db:c128:e132:M	OPCAO	Talvez eu vá.
+db:c128:e133:D	FALA:Stevie	Ih, que constrangedor.
+db:c128:e134:M	OPCAO	O quê?
+db:c128:e135:D	FALA:Stevie	Você não ouviu o sinal?<kgwait> É tarde demais pra ir pra enfermeira.<kgwait> Você tem que ir pra aula!
+db:c128:e136:M	OPCAO	Mas eu tô machucado.
+db:c128:e137:D	FALA:Stevie	Nada de 'mas'!<kgwait> Devia ter se machucado mais cedo se queria ver a enfermeira! Agora vai pra aula!
+db:c128:e138:M	OPCAO	(Ir pra aula.)
+db:c128:e139:M	OPCAO	Olha o que eu tenho!
+db:c128:e140:D	FALA:Stevie	Tá bom!<kgwait> Pode passar!<kgwait> Só deixa essa coisa longe de mim!
+db:c128:e141:M	OPCAO	Valeu, Stevie.
+db:c128:e142:D	FALA:Stevie	Por favor, só deixa essa coisa longe de mim.
+db:c128:e143:M	OPCAO	Pode deixar.
+db:c128:e144:D	FALA:Stevie	Mas eu ainda não posso deixar você passar por aqui. *snif*<kgwait> Pra trás.
+db:c128:e145:M	OPCAO	(Ir pra trás.)

@@ -1,0 +1,94 @@
+db:c323:e8:D	FALA:Davey	Beleza. Quem estiver brilhando agora, entra na câmara.
+db:c323:e9:D	FALA:Nugget	Não tema, nobre Guppy.<kgwait> Nugget vai segurar você o tempo todo.
+db:c323:e10:D	FALA:Davey	Extraindo antigosma!
+db:c323:e13:D	FALA:Davey	Transferindo antigosma para o Kevin!
+db:c323:e15:D	FALA:Lily	Vocês conseguiram!<kgwait> Ele voltou ao normal!
+db:c323:e16:D	FALA:Nugget	Nugget tem tanto orgulho!
+db:c323:e17:D	FALA:KevinCured	On-<kgwait> onde eu estou?
+db:c323:e19:D	FALA:Alice	<size=100>KEVIN!!!</size>
+db:c323:e21:D	FALA:Alice	Você está bem!<kgwait> Achei que nunca mais ia te ver!
+db:c323:e22:D	FALA:KevinCured	Como- como você está aqui? Eles te levaram embora.
+db:c323:e23:D	FALA:Alice	Eu lembrei de umas coisas depois de ver um robô mais cedo. Desci pelo escorregador e vim parar aqui.
+db:c323:e24:D	FALA:Lily	Tudo muito lindo, mas a gente precisa sair daqui!
+db:c323:e25:D	FALA:Davey	Vocês podem ir na frente, mas eu e esse garoto temos uns assuntos pendentes.
+db:c323:e26:M	OPCAO	Temos?
+db:c323:e27:D	FALA:Davey	É. Você me deu o pato, lembra?
+db:c323:e28:M	OPCAO	E o que isso quer dizer?
+db:c323:e29:D	FALA:Davey	Segundo o meu pai, agora a gente faz parte de uma ordem sagrada. Ela tem muitos nomes.<kgwait> Irmãos de Bico.<kgwait> Manos Patos.<kgwait> Amigos Anatídeos.<kgwait> A Turma do Quá.
+db:c323:e30:M	OPCAO	Que coisa boba.
+db:c323:e31:D	FALA:Davey	Tá bom, essas foram literalmente as últimas palavras dele pra mim. Isso e um aviso sério.
+db:c323:e32:M	OPCAO	Que aviso?
+db:c323:e33:D	FALA:Davey	'Quem abandona o bando, leva-'<kgwait> Não, pera.<kgwait> É 'Pato que não dá a mínima pra-'<kgwait> Na verdade, também não é isso.
+db:c323:e34:M	OPCAO	Vai direto ao ponto.
+db:c323:e35:D	FALA:Davey	Ele disse que, se você não me ajudar, você morre.
+db:c323:e36:M	OPCAO	...Como?
+db:c323:e38:M	OPCAO	Ajudar com o quê?
+db:c323:e39:D	FALA:Davey	Sei lá.<kgwait> Alguma coisa sobre alguém ter que PAGAR O PATO.<kgwait> Por favor, garoto!<kgwait> Você tem que me ajudar!
+db:c323:e40:D	FALA:Davey	A Linda disse que precisa de reforço lá embaixo. A gente deve isso a ela.
+db:c323:e41:D	FALA:Alice	Davey... <kgwait>a gente tem que sair daqui.
+db:c323:e42:D	FALA:Davey	Vocês podem ir na frente, mas eu e esse garoto vamos ajudar a Linda. Né?
+db:c323:e43:M	OPCAO	Isso aí!
+db:c323:e44:D	FALA:Lily	Tá bom... <kgwait>só tomem cuidado.
+db:c323:e45:D	FALA:Davey	Meu pai conseguiu ativar a sucção do escorregador antes de-<kgwait=1> antes de tirarem o estômago dele. Vocês devem conseguir sair por ali.
+db:c323:e46:D	FALA:KevinCured	Legal. Eu quero muito muito ir pra casa.
+db:c323:e47:D	FALA:Nugget	Os amigos cura-gosma do Nugget devem tomar muito cuidado. Nugget sente muita gosma lá embaixo.
+db:c323:e48:D	FALA:Davey	Então está decidido. Vamos nessa!
+db:c323:e49:M	OPCAO	(Ir nessa.)
+db:c323:e50:D	FALA:Davey	Lá vai tudo!
+db:c323:e51:M	OPCAO	Bem atrás de você.
+db:c323:e52:D	FALA:Alice	Vocês vão sobreviver a essa queda?
+db:c323:e53:D	FALA:Nugget	Nugget também detecta nuggets no fundo do poço. Os amigos cura-gosma do Nugget vão sobreviver.
+db:c371:e2:D	FALA:NuggetCult	Saudações, amigo cura-gosma do Nugget.
+db:c371:e3:M	OPCAO	Hã... oi?
+db:c371:e4:D	FALA:NuggetCult	O amigo cura-gosma do Nugget juntou de novo todos os Monstermon. Nugget está satisfeito.
+db:c371:e5:M	OPCAO	Estou bem orgulhoso de mim.
+db:c371:e6:D	FALA:NuggetCult	Como o amigo cura-gosma do Nugget deve estar.<kgwait> Venha com Nugget. Chegou a hora de o amigo cura-gosma do Nugget pegar sua recompensa!
+db:c371:e7:M	OPCAO	(Ir com o Nugget.)
+db:c371:e8:D	FALA:Janitor	Ah, ótimo.<kgwait> Um céu vermelho. Igualzinho à guerra.
+db:c371:e9:D	FALA:Teacher	<wave>Esse céu em chamas é motivo de preocupação?<kgwait><br>Vamos entrar antes que vire tudo carvão?</wave>
+db:c371:e10:D	FALA:Janitor	Hehehe.<kgwait> Tenho a impressão de que, seja lá o que acontecer, não vai fazer diferença se a gente estiver lá dentro ou-
+db:c371:e12:D	FALA:Janitor	Ah, é...<kgwait> Estamos <wiggle>CONDENADOS.</wiggle>
+db:c371:e14:D	FALA:Teacher	<wave>Ó céus! Parece que nossa hora final chegou!<kgwait><br>Nunca pensei morrer na chuva de meteoros que desabou!</wave>
+db:c371:e16:D	FALA:Monty	Uau!<kgwait> Esse meteoro quase me matou! Será que ele é feito de algum material valioso-
+db:c371:e18:D	FALA:Carla	Pra que criar atalhos numa escola que vai ser destruída por meteoros?!
+db:c371:e20:D	FALA:Alice	Acho que já não importa muito o que aconteceu comigo na segunda...
+db:c371:e21:D	FALA:Austin	Alice! Cuidado!
+db:c371:e23:D	FALA:Emmy	Podem me levar!<kgwait> Só, por favor, deixem os repolhos e as cenouras em paz!
+db:c371:e25:D	FALA:Emmy	<size=100>NÃÃÃO!! MINHAS CENOURAS!!</size>
+db:c371:e27:D	FALA:Emmy	<size=100>MEUS REPOLHOS!!</size>
+db:c371:e28:D	FALA:Cindy	HAHAHA!!<kgwait> Parece que a Mariana Meteoro acabou de perder a única coisa que dava sentido à vida dela!
+db:c371:e29:D	FALA:Emmy	Estamos todos prestes a ser esmagados por meteoros...<kgwait> e você vai gastar seus últimos momentos zoando comigo?
+db:c371:e30:D	FALA:Cindy	Vou.<kgwait> Prefiro morrer fazendo o que eu amo.
+db:c371:e32:D	FALA:Emmy	Vai tarde.<kgwait> Pelo menos me consola saber que ela morreu primeiro.
+db:c371:e34:D	FALA:Davey	Que se dane!<kgwait> Vamos sair daqui, Linda!
+db:c371:e36:D	FALA:Applegate	Não não nãozinho não não.<kgwait> Tô fora. Não preciso dessa palhaçada de chuva de meteoros hoje.<kgwait> Vou pra casa.
+db:c371:e37:D	FALA:Applegate	Só vou dar a volta em você...<kgwait> Pena que a gente não se conheceu melhor. Com certeza íamos ser grandes amigos.
+db:c371:e38:D	FALA:Applegate	Ah!<kgwait> Nugget...<kgwait>*Suspiro*<kgwait> Isso tem a sua marca de esquisitice escrita por toda parte.
+db:c371:e39:D	FALA:NuggetCult	A moça professora está parcialmente certa. Nugget é tangencialmente responsável pelos eventos que estão ocorrendo.
+db:c371:e40:D	FALA:Applegate	*Suspiro*<kgwait> Eu não vou poder ir pra casa ficar chapada, né?
+db:c371:e41:M	OPCAO	Provavelmente não.
+db:c371:e42:D	FALA:Felix	Espere!<kgwait> Volte aqui, seu imbecil!<kgwait> OH-!<kgwait> E-<kgwait> eu sabia que esta escola seria um inferno, mas não imaginava que seria um inferno LITERAL.
+db:c371:e43:D	FALA:NuggetCult	Nugget acha que ela tem seus encantos.
+db:c371:e44:D	FALA:Felix	Ninguém liga para o que você acha, criança-toupeira.
+db:c371:e45:D	FALA:NuggetCult	Nugget liga.
+db:c371:e47:D	FALA:Regis	Não!<kgwait> Todos os espécimes novos!<kgwait> Eu vou perder o emprego!
+db:c371:e48:D	FALA:Stevie	É!<kgwait> Eu também!
+db:c371:e49:D	FALA:Regis	Acho que a minha situação está pior que a sua agora.
+db:c371:e50:D	FALA:Stevie	Meus sentimentos são válidos!
+db:c371:e51:D	FALA:Regis	*Suspiro*<kgwait> Só...<kgwait> vai pra casa, Stevie.
+db:c371:e52:D	FALA:Stevie	Se não fizer diferença pra você, vou só esperar aqui.<kgwait> Andar dói.
+db:c371:e53:D	FALA:Regis	Justo.
+db:c371:e55:D	FALA:NuggetCult	Está feito.
+db:c371:e56:M	OPCAO	Está?
+db:c371:e57:D	FALA:NuggetCult	Nugget exige iluminação ambiente!
+db:c371:e59:D	FALA:NuggetCult	Sim.<kgwait> Nugget está satisfeito.
+db:c371:e60:M	OPCAO	Todo mundo morreu.
+db:c371:e61:D	FALA:NuggetCult	O amigo do Nugget esperava algo diferente?
+db:c371:e62:M	OPCAO	Acho que não.
+db:c371:e63:D	FALA:NuggetCult	Excelente.<kgwait> Nugget gosta de corresponder às expectativas.
+db:c371:e64:M	OPCAO	E agora?
+db:c371:e65:D	FALA:NuggetCult	O amigo do Nugget pode ir para casa.
+db:c371:e66:M	OPCAO	Por mim, tudo bem.
+db:c371:e67:D	FALA:NuggetCult	Nugget espera que você tenha gostado de Kindergarten 3!<kgwait> Nugget verá você de novo em Kindergarten 4!<kgwait> Adeus!
+db:c371:e68:M	OPCAO	Tchau, Nugget.
+db:c371:e69:D	FALA:NuggetCult	<size=100>UIIIIIIIIIIIIIII!!!</size>

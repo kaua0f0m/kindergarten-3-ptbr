@@ -1,0 +1,238 @@
+db:c304:e4:M	OPCAO	(Pular dentro.)
+db:c304:e5:M	OPCAO	(Não pular.)
+db:c305:e1:D	FALA:PlayerCharacter	Parece que eles trancam esta porta quando a aula começa.
+db:c305:e2:M	OPCAO	Porta idiota.
+db:c306:e1:D	FALA:PlayerCharacter	Parece que a bateria do carrinho acabou.
+db:c306:e2:M	OPCAO	Mandou bem, carrinho.
+db:c307:e2:D	FALA:PlayerCharacter	Parece que tem uma arma chique trancada atrás deste campo de laser. Não consigo pegar agora.
+db:c307:e3:M	OPCAO	(Ir embora.)
+db:c307:e4:D	FALA:PlayerCharacter	O campo de laser desligou. Agora dá para pegar a arma.
+db:c307:e5:M	OPCAO	(Encaixar a cura.)
+db:c307:e6:M	OPCAO	(Pegar a arma.)
+db:c307:e7:M	OPCAO	(Deixar a arma.)
+db:c307:e8:D	FALA:PlayerCharacter	A arma foi muito útil hoje.
+db:c307:e9:M	OPCAO	Foi mesmo.
+db:c307:e10:D	FALA:Principal	Eu nem perderia tempo com isso, a não ser que você tenha a cura especial da Applesoft. Sem ela, isso não serve para nada.
+db:c308:e1:D	FALA:PlayerCharacter	O robô lacrou a porta.
+db:c308:e2:M	OPCAO	Isso não é bom.
+db:c309:e1:D	FALA:PlayerCharacter	<wave>Que horror o que aconteceu com a cabeça da coitada!<kgwait><br>Nossa pobre professora está morta e acabada!</wave>
+db:c309:e2:M	OPCAO	Uau.
+db:c309:e3:D	FALA:PlayerCharacter	Foi mal. Não resisti.
+db:c309:e4:M	OPCAO	(Ir embora.)
+db:c310:e2:D	FALA:Computer	RECALIBRANDO. SISTEMAS VOLTARÃO EM INSTANTES.
+db:c310:e3:M	OPCAO	Ih, rapaz.
+db:c310:e4:D	FALA:Computer	EXOESQUELETO COMPROMETIDO. SEQUÊNCIA DE AUTODESTRUIÇÃO INICIADA.
+db:c310:e5:D	FALA:PlayerCharacter	O robô parece frito, mas o núcleo que a Emmy me deu está muito quente no meu bolso.
+db:c310:e6:M	OPCAO	Melhor me livrar disso.
+db:c310:e7:D	FALA:PlayerCharacter	O robô foi derrotado. O Monty parece feliz em saquear as peças dele.
+db:c310:e8:M	OPCAO	Bom para ele.
+db:c310:e9:M	OPCAO	Eu também quero peças!
+db:c310:e10:D	FALA:PlayerCharacter	Hmmm... tá bom. Que tal a gente pegar o Olho Assassino dele?
+db:c310:e11:M	OPCAO	Isso!
+db:c313:e1:D	FALA:PlayerCharacter	Se eu chegar mais perto, acho que o Booboo vai me notar.
+db:c313:e2:M	OPCAO	(Usar o controle.)
+db:c313:e3:M	OPCAO	(Recuar.)
+db:c313:e4:M	OPCAO	(Chegar perto mesmo assim.)
+db:c314:e1:D	FALA:PlayerCharacter	Este portãozinho está me impedindo de entrar no forte. Não alcanço a trava do outro lado.
+db:c314:e2:M	OPCAO	Que chato.
+db:c316:e1:D	FALA:PlayerCharacter	Esta é fácil a raça de cachorro mais esquisita que já existiu.
+db:c316:e2:M	OPCAO	Cachorrinho bonzinho.
+db:c316:e3:M	OPCAO	Mais esquisito que um Cão Lagarta?
+db:c316:e4:D	FALA:PlayerCharacter	Talvez não tanto quanto esse.
+db:c316:e5:M	OPCAO	Exatamente!
+db:c317:e1:D	FALA:PlayerCharacter	Ele até que é fofinho agora que tiraram a gosma dele.
+db:c317:e2:M	OPCAO	Gosto de coelhos sem gosma.
+db:c318:e1:D	FALA:PlayerCharacter	Estou pronto para ir salvar o Kevin?
+db:c318:e2:M	OPCAO	Vamos nessa.
+db:c318:e3:M	OPCAO	Ainda não.
+db:c318:e4:D	FALA:Lily	Tá bom.<kgwait> Vamos lá!!
+db:c318:e5:M	OPCAO	(VAI!!)
+db:c321:e1:D	FALA:PlayerCharacter	Esta máquina tem o desenho de um ímã gigante.
+db:c321:e2:M	OPCAO	Ímãs são divertidos!
+db:c321:e3:M	OPCAO	Ímãs não são divertidos.
+db:c321:e4:D	FALA:PlayerCharacter	São, sim! Devo virar a chave?
+db:c321:e5:M	OPCAO	Deve!
+db:c321:e6:M	OPCAO	Nada disso!
+db:c322:e1:D	FALA:PlayerCharacter	Este computador parece com o da outra sala.<kgwait> Ele tem trava biométrica.
+db:c322:e2:M	OPCAO	Droga.
+db:c324:e1:D	FALA:PlayerCharacter	Pelo visto, o Booboo é muito bom em pegar bolinha.
+db:c324:e2:M	OPCAO	Bom garoto.
+db:c325:e1:D	FALA:PlayerCharacter	O Coelhinho é quase tão bom em roer fios quanto em roer pescoços.
+db:c325:e2:M	OPCAO	Valeu, Coelhinho.
+db:c326:e1:D	FALA:PlayerCharacter	O Kevin está trancado nesta câmara e só o Davey consegue ligá-la.
+db:c326:e2:M	OPCAO	Hmmm...
+db:c327:e1:D	FALA:PlayerCharacter	Parece que vamos ter que encher esta câmara com todos os bichos e ligá-la para curar o Kevin.
+db:c327:e2:M	OPCAO	Parece.
+db:c328:e1:D	FALA:PlayerCharacter	Mas por que uma escola primária precisa de um sistema de defesa antimísseis?
+db:c328:e2:M	OPCAO	Boa pergunta.
+db:c329:e1:D	FALA:PlayerCharacter	A Linda e o Davey parecem meio ocupados. Eu devia achar um jeito de ajudar os dois.
+db:c329:e2:M	OPCAO	Boa ideia.
+db:c331:e1:D	FALA:PlayerCharacter	O que eu devo levar para a escola?
+db:c331:e2:M	OPCAO	O Livro de Peças.
+db:c331:e3:M	OPCAO	O Mapa dos Dutos.
+db:c331:e4:M	OPCAO	O Esfregão.
+db:c331:e5:M	OPCAO	O Nugget da Linda.
+db:c331:e6:M	OPCAO	A Flor Branca.
+db:c331:e7:M	OPCAO	A Supercura.
+db:c331:e8:M	OPCAO	O Decodificador.
+db:c331:e9:M	OPCAO	O Controle do Carrinho
+db:c331:e10:M	OPCAO	Nada.
+db:c331:e11:D	FALA:PlayerCharacter	Devo levar mais alguma coisa?
+db:c333:e1:D	FALA:PlayerCharacter	Este tanque está cheio de antigosma.
+db:c333:e3:M	OPCAO	Que ótimo.
+db:c334:e1:D	FALA:PlayerCharacter	Eu gostava mais do Regis antes de ele virar monstro.
+db:c334:e2:M	OPCAO	Gostava?
+db:c334:e3:D	FALA:PlayerCharacter	Bom... <kgwait>não.<kgwait> Acho que ninguém gostava, e essa história de virar monstro provavelmente não está ajudando a simpatia dele.
+db:c334:e4:M	OPCAO	Não está mesmo.
+db:c335:e1:D	FALA:PlayerCharacter	Esses montes de nuggets aparecem em qualquer lugar, né?
+db:c335:e2:M	OPCAO	São muito práticos.
+db:c336:e1:D	FALA:PlayerCharacter	Acabei de arrancar a pinta idiota da cara idiota do Regis com um tiro!
+db:c336:e2:M	OPCAO	Ele mereceu.
+db:c336:e3:D	FALA:PlayerCharacter	E eu mereço um Monstermon por isso!
+db:c336:e4:M	OPCAO	Mereço, sim!
+db:c336:e5:M	OPCAO	Ele mereceu.
+db:c337:e1:D	FALA:PlayerCharacter	Quem é um bom garoto? Quem pegou a bolinha? Quem é um bom garoto?
+db:c337:e2:M	OPCAO	É você, Booboo!
+db:c337:e3:D	FALA:PlayerCharacter	Ah, é. O Passarinho também é legal.
+db:c337:e4:M	OPCAO	Ele é, sim.
+db:c338:e1:D	FALA:PlayerCharacter	Ele não é só fofo e assassino, ele também sabe desativar sistemas de defesa antimísseis!
+db:c338:e2:M	OPCAO	Que talento!
+db:c339:e1:D	FALA:PlayerCharacter	Parece que ela não era tão boa em curar monstros quanto achava.
+db:c339:e2:M	OPCAO	Acho que não.
+db:c339:e3:D	FALA:PlayerCharacter	Ela provavelmente se daria melhor lidando com animais.
+db:c339:e4:M	OPCAO	Provavelmente.
+db:c339:e5:D	FALA:PlayerCharacter	Tipo cobras, e gatos, e... javalis?
+db:c339:e6:M	OPCAO	É! Javalis!
+db:c339:e7:M	OPCAO	Acho que não.
+db:c342:e1:D	FALA:PlayerCharacter	O coelho está mastigando feliz a cenoura que eu deixei.
+db:c342:e2:M	OPCAO	Bom para ele.
+db:c343:e1:D	FALA:PlayerCharacter	O jacaré não está mais aqui.
+db:c343:e2:M	OPCAO	Hmmm...
+db:c346:e1:D	FALA:PlayerCharacter	Ei, tem grama aqui!
+db:c346:e2:M	OPCAO	É só grama.
+db:c346:e3:D	FALA:PlayerCharacter	Não...<kgwait> É Literalmente Grama!
+db:c346:e4:M	OPCAO	Ótimo.
+db:c347:e1:D	FALA:PlayerCharacter	Tem um Passarim nesta beirada.
+db:c347:e2:M	OPCAO	Quer dizer pássaro?
+db:c347:e3:D	FALA:PlayerCharacter	Não. Com certeza é um Passarim!
+db:c347:e4:M	OPCAO	Passarim!
+db:c348:e1:D	FALA:PlayerCharacter	Esta estante é mais escura que as outras. Acho que esta é a seção restrita.
+db:c348:e2:M	OPCAO	Restrita não. PROIBIDA.
+db:c348:e3:D	FALA:PlayerCharacter	Tem razão! É um Livro Proibido!
+db:c348:e4:M	OPCAO	Eu ainda não sei ler.
+db:c349:e1:D	FALA:PlayerCharacter	Eca!<kgwait> Um mestre do dedo no nariz sentava nesta carteira.
+db:c349:e2:M	OPCAO	Nojento.
+db:c349:e3:D	FALA:PlayerCharacter	Tem um monte de Melecas Duras aqui embaixo!
+db:c349:e4:M	OPCAO	Muito nojento!
+db:c351:e1:D	FALA:PlayerCharacter	Parece que a Lily andou investigando a escola.
+db:c351:e2:M	OPCAO	Ela é muito engenhosa.
+db:c352:e1:D	FALA:PlayerCharacter	Acho que os coelhos pegaram o troféu?
+db:c352:e2:M	OPCAO	Vou levar de volta.
+db:c352:e3:M	OPCAO	Vou deixar aqui.
+db:c353:e1:D	FALA:PlayerCharacter	Parece um lugar de boa para ficar... de boa.
+db:c353:e2:M	OPCAO	Aham.
+db:c353:e3:D	FALA:PlayerCharacter	Tão de boa.<kgwait> Muito de boa.<kgwait> Muito, muito de boa.
+db:c353:e4:M	OPCAO	(Ficar de boa.)
+db:c354:e2:D	FALA:PlayerCharacter	Parece que esta escola ganhou um troféu por alguma coisa, mas tem um espaço vazio para outro.
+db:c354:e3:M	OPCAO	Fascinante.
+db:c354:e4:M	OPCAO	(Devolver o troféu.)
+db:c354:e5:D	FALA:PlayerCharacter	O troféu voltou para o seu devido lugar!
+db:c354:e6:M	OPCAO	Me traz uma lágrima aos olhos.
+db:c354:e7:D	FALA:PlayerCharacter	Não é uma lágrima! É um Orvalho Dourado!
+db:c354:e8:M	OPCAO	Viva!
+db:c354:e9:D	FALA:PlayerCharacter	O troféu foi devolvido.<kgwait> Meu trabalho aqui está feito.
+db:c354:e10:M	OPCAO	Mandei bem.
+db:c355:e1:D	FALA:PlayerCharacter	Oba!<kgwait> Mais lixo.
+db:c355:e2:M	OPCAO	Oba!
+db:c355:e3:M	OPCAO	(Ir embora.)
+db:c355:e4:D	FALA:PlayerCharacter	Eu vou revirar isso?
+db:c355:e5:M	OPCAO	Pode apostar!
+db:c355:e6:D	FALA:PlayerCharacter	Ótimo.<kgwait> Não tem muita coisa aqui, mas tem um papel com uma letra conhecida.
+db:c355:e7:M	OPCAO	Interessante.
+db:c355:e9:D	FALA:PlayerCharacter	Não tem mais nenhum lixo interessante aqui.
+db:c355:e10:M	OPCAO	*Ufa*
+db:c355:e11:D	FALA:PlayerCharacter	Não tem nada de interessante nesta lata de lixo.
+db:c355:e12:M	OPCAO	Vou confiar em você.
+db:c356:e1:D	FALA:PlayerCharacter	Está um dia tão bonito, mas está meio nublado.
+db:c356:e2:M	OPCAO	São nuvens cúmulos-nimbos.
+db:c356:e3:D	FALA:PlayerCharacter	Não.<kgwait> São nuvens Nimbo Carnívoro!
+db:c356:e4:M	OPCAO	São mesmo!
+db:c357:e1:D	FALA:PlayerCharacter	Tem uma página roxa na parede aqui.
+db:c357:e3:M	OPCAO	Que legal.
+db:c357:e4:M	OPCAO	(Decodificar a página.)
+db:c357:e6:D	FALA:PlayerCharacter	O decodificador da Alice está me deixando ver os desenhos da página.
+db:c357:e8:M	OPCAO	(Ir embora.)
+db:c358:e1:D	FALA:PlayerCharacter	Já vi coisa verde demais por hoje.
+db:c358:e2:M	OPCAO	Toma mais uma!
+db:c358:e3:D	FALA:PlayerCharacter	Ah, sim. Um Pinguim Verde Malvado.
+db:c358:e4:M	OPCAO	Quanto verde.
+db:c359:e1:D	FALA:PlayerCharacter	Mandou bem, nobre Guppy.
+db:c359:e2:M	OPCAO	Mandou mesmo.
+db:c360:e1:D	FALA:PlayerCharacter	Está um fedor horrível aqui.
+db:c360:e2:M	OPCAO	O Booboo é nojento.
+db:c360:e3:D	FALA:PlayerCharacter	Não é o Booboo. É um Bosouro Besteiro!
+db:c360:e4:M	OPCAO	Eca.
+db:c361:e1:D	FALA:PlayerCharacter	Parece que os patos estão satisfeitos! Eles me concederam um patinho deles.
+db:c361:e2:M	OPCAO	Louvados sejam os patos.
+db:c361:e3:D	FALA:PlayerCharacter	Lembra a segunda-feira, né?
+db:c361:e4:M	OPCAO	Lembra mesmo.
+db:c361:e5:D	FALA:PlayerCharacter	Os balanços da outra escola tinham menos pássaros assassinos por perto.
+db:c361:e6:M	OPCAO	É verdade.
+db:c362:e1:D	FALA:PlayerCharacter	Tem uma chave aqui. Será que é de quê?
+db:c362:e2:M	OPCAO	Vou pegar.
+db:c362:e3:M	OPCAO	Vou deixar.
+db:c364:e1:D	FALA:PlayerCharacter	É um porquinho-da-índia fofinho!
+db:c364:e2:M	OPCAO	Vamos achar um micro-ondas!
+db:c364:e3:M	OPCAO	Que legal.
+db:c364:e4:D	FALA:PlayerCharacter	<size=100>NÃO!</size>
+db:c364:e5:D	FALA:PlayerCharacter	A gente não vai fazer aquilo de novo!
+db:c364:e6:M	OPCAO	Tá bom.
+db:c365:e2:D	FALA:PlayerCharacter	Esta prateleira tem umas caixas. As coisas perigosas estão alto demais para eu alcançar.
+db:c365:e4:M	OPCAO	Que pena.
+db:c365:e5:D	FALA:PlayerCharacter	Esta prateleira tem umas caixas. Não parece ter nada útil dentro delas.
+db:c365:e6:M	OPCAO	(Ir embora.)
+db:c366:e1:D	FALA:PlayerCharacter	Tem umas caixas de cores estranhas nesta prateleira.<kgwait> O que será que elas significam...
+db:c366:e2:M	OPCAO	Eu também queria saber.
+db:c367:e1:D	FALA:PlayerCharacter	Esta mesa tem uns carrinhos de controle.
+db:c367:e2:M	OPCAO	(Ligar o carro azul.)
+db:c367:e3:M	OPCAO	(Ligar o carro vermelho.)
+db:c367:e4:M	OPCAO	(Ligar o carro amarelo.
+db:c367:e5:M	OPCAO	Que divertido.
+db:c367:e6:D	FALA:PlayerCharacter	Qual eu devo ligar agora?
+db:c367:e8:D	FALA:PlayerCharacter	Todos os carrinhos chegaram ao outro lado da mesa.
+db:c367:e9:M	OPCAO	(Não quero brincar de carrinho.)
+db:c367:e10:M	OPCAO	E agora?
+db:c367:e11:D	FALA:PlayerCharacter	Bom, se você fez certo, provavelmente vai acontecer alguma coisa boa.
+db:c367:e12:M	OPCAO	Tipo ganhar um Monstermon?
+db:c367:e13:M	OPCAO	...E se eu fiz errado?
+db:c367:e14:D	FALA:PlayerCharacter	É! Tipo ganhar um Monstermon!
+db:c367:e15:M	OPCAO	Eba!
+db:c367:e16:D	FALA:PlayerCharacter	Vai acontecer alguma coisa ruim.
+db:c367:e17:M	OPCAO	Tipo o quê?
+db:c367:e18:D	FALA:PlayerCharacter	Ser esmagado por uma bigorna?
+db:c367:e19:M	OPCAO	Parece bem isso.
+db:c367:e20:D	FALA:PlayerCharacter	Brincar de carrinho é ótimo.
+db:c367:e21:M	OPCAO	É mesmo.
+db:c368:e4:D	FALA:PlayerCharacter	Boas-vindas ao Kindergarten 3! Não deixe de ver a página 'Tarefas' no menu de pausa para saber o que dá para fazer hoje!
+db:c368:e5:M	OPCAO	Pode deixar.
+db:c368:e6:D	FALA:PlayerCharacter	E eu recomendo MUITO que você veja os controles. Se ficar preso, você sempre pode comer uma maçã para avançar o dia.
+db:c368:e7:M	OPCAO	Entendi.
+db:c368:e8:D	FALA:PlayerCharacter	Por enquanto é só! Tenha uma boa quarta-feira!
+db:c368:e9:M	OPCAO	(Ter uma boa quarta-feira.)
+db:c369:e13:D	FALA:PlayerCharacter	Parabéns por zerar o Kindergarten 3!<kgwait> Sua coleção de Monstermon foi atualizada para mostrar onde estão todos os Monstermon que ainda faltam achar.
+db:c369:e14:M	OPCAO	Ah, que bom.
+db:c369:e15:D	FALA:PlayerCharacter	Ouvi dizer que acontece algo especial se você pegar todos.
+db:c369:e16:M	OPCAO	Fascinante.
+db:c370:e1:D	FALA:PlayerCharacter	Meu tapete Monstermon está brilhando.
+db:c370:e2:M	OPCAO	Ele não costuma fazer isso.
+db:c370:e3:D	FALA:PlayerCharacter	Não, não costuma.
+db:c370:e4:M	OPCAO	(Reparar no brilho.)
+db:c370:e5:M	OPCAO	(Ignorar o brilho.)
+db:c370:e7:D	FALA:PlayerCharacter	Este é o meu tapete de Monstermon supermaneiro!<kgwait> Minha mãe me deu no meu aniversário de 5 anos.
+db:c370:e8:M	OPCAO	Que presentão.
+db:c372:e1:D	FALA:PlayerCharacter	Devo só ficar parado aqui?
+db:c372:e2:M	OPCAO	Sim!
+db:c372:e3:M	OPCAO	Não.
+db:c373:e1:D	FALA:PlayerCharacter	Esse orbe de gosma é enorme!
+db:c373:e2:M	OPCAO	Vou esperar aqui um pouco.
+db:c373:e3:M	OPCAO	Vou continuar andando.

@@ -1,0 +1,167 @@
+db:c82:e132:D	FALA:Carla	Você é ridículo.
+db:c82:e133:D	FALA:Stevie	E você é difícil à toa! Agora pra trás!
+db:c82:e134:D	FALA:Carla	Eu não saio daqui até você sair.
+db:c82:e135:D	FALA:Stevie	Tá bom! Seja assim! Então a gente fica parado aqui o dia todo!
+db:c82:e137:D	FALA:Monty	Por que você foi fazer isso, Carla?!<kgwait> A gente ia fazer o grupo de apoio do trauma do zelador! Não do trauma da colega hostil!
+db:c82:e138:D	FALA:Carla	E aí, garoto?
+db:c82:e139:D	FALA:Carla	Opa! Você voltou!<kgwait> Achei que ia demorar mais. Conseguiu abrir os dois dutos?
+db:c82:e140:M	OPCAO	Não consegui.
+db:c82:e141:D	FALA:Carla	Sei... <kgwait>e o que você acha que acontece agora?
+db:c82:e142:M	OPCAO	Eu vou almoçar?
+db:c82:e143:D	FALA:Carla	É. Acho que sim. Me devolve minha chave de fenda. Acabou pra nós.
+db:c82:e144:M	OPCAO	Ah, cara.
+db:c82:e145:D	FALA:Carla	Não dá pra confiar em ninguém aqui. Quer algo bem feito, tem que fazer sozinha.
+db:c82:e146:M	OPCAO	(Deixar ela resmungando sozinha.)
+db:c82:e147:D	FALA:Carla	Cara!<kgwait> Que foi aquilo?!
+db:c82:e148:M	OPCAO	Aquilo o quê?
+db:c82:e149:D	FALA:Carla	Você nem tentou sair escondido!
+db:c82:e150:M	OPCAO	Ah, aquilo.
+db:c82:e151:D	FALA:Carla	É.<kgwait> Aquilo.<kgwait> Me dá minha chave de fenda. Acabou.
+db:c82:e152:D	FALA:Carla	Espero que você tenha resolvido suas coisas. Eu não falo com aquela mulher ridícula de novo.
+db:c82:e153:M	OPCAO	Eu também não falaria.
+db:c83:e2:D	FALA:Carla	Caramba, devo estar perdendo o jeito.<kgwait> Nem acredito que me pegaram.
+db:c83:e3:M	OPCAO	Tá presa por quê?
+db:c83:e4:M	OPCAO	(Ignorar a Carla.)
+db:c83:e5:D	FALA:Carla	Me pegaram tentando entrar num desses dutos de ventilação. O idiota do Regis me pegou.
+db:c83:e6:M	OPCAO	Pesado.
+db:c83:e11:M	OPCAO	Parece bem fácil.
+db:c83:e12:D	FALA:Carla	Quando sair, você tem que achar um tal de Sr. Scippio. Ouvi um boato de que ele ia virar o zelador antes da gente se mudar pra cá hoje.
+db:c83:e13:M	OPCAO	Entendi.
+db:c83:e14:D	FALA:Carla	Eu te dou cobertura enquanto você estiver fora. Vai logo!
+db:c83:e15:M	OPCAO	(Ir logo.)
+db:c83:e16:D	FALA:Carla	Por que você ainda tá aqui? O tempo tá correndo!
+db:c83:e17:M	OPCAO	O Stevie e o Monty tão fazendo terapia em grupo.
+db:c83:e18:D	FALA:Carla	O quê?!<kgwait> Ô!<kgwait> Nerds!
+db:c83:e19:D	FALA:Stevie	Agora não, Carla! O Monty tá com o Ursinho Falante.
+db:c83:e20:D	FALA:Monty	É!<kgwait> Onde eu tava mesmo?<kgwait> Ah, é... <kgwait>e aí ele me bateu com o esfregão.
+db:c83:e21:D	FALA:Stevie	Eu te escuto e te aceito. O esfregão não muda quem você é por dentro... <kgwait>mas muda radicalmente quem você é por fora.
+db:c83:e22:D	FALA:Carla	Tá, chega!<kgwait> Agora é minha vez de falar!<kgwait> Me dá esse urso!
+db:c83:e24:D	FALA:Monty	Carla, não! Eu tava quase tendo um avanço! Devolve isso!
+db:c83:e25:D	FALA:Stevie	Você não entende! Surra de esfregão pode acontecer com qualquer um! É um problema sério!
+db:c83:e27:M	OPCAO	Ah, é.
+db:c83:e28:D	FALA:Monty	Devolve, Carla!
+db:c83:e29:D	FALA:Carla	Vai ter que tomar de mim!
+db:c83:e30:D	FALA:Monty	Meus braços não mexem!
+db:c83:e31:M	OPCAO	(Deixar eles se resolverem.)
+db:c83:e32:D	FALA:Carla	Tá bom!<kgwait> Fica com esse urso idiota.<kgwait> Espero que vocês dois sejam empalados por esse esfregão idiota que vocês vivem chorando.
+db:c83:e33:D	FALA:Stevie	Não vamos dizer coisas que não dá pra desdizer. Trauma de esfregão é a principal causa de-
+db:c83:e34:D	FALA:Carla	Cala a boca, Stevie. Eu gostava mais de você quando era só um monitor do corredor chato.
+db:c83:e35:D	FALA:Stevie	Tá.<kgwait> A gente vai voltar pro grupo agora. <kgwait>Vem, Monty.
+db:c83:e36:D	FALA:Monty	Pode pegar o urso pra mim? Meus braços...
+db:c83:e37:D	FALA:Stevie	Claro, amigão.
+db:c83:e39:D	FALA:Carla	Por que você ainda tá aqui?
+db:c83:e40:M	OPCAO	Eu não devia estar?
+db:c83:e41:D	FALA:Carla	Dã!<kgwait> Você devia ter saído enquanto eu distraía eles! Tava esperando um convite escrito à mão!? 
+db:c83:e42:M	OPCAO	Um convite teria sido legal.
+db:c83:e43:D	FALA:Carla	*Suspiro*<kgwait> Deixa pra lá. Me devolve minha chave de fenda.<kgwait> Acabou aqui.
+db:c83:e44:M	OPCAO	Ah, cara.
+db:c83:e45:D	FALA:Carla	Mandou bem no duto do refeitório. Por favor, me diz que você chegou no da enfermaria.
+db:c83:e46:M	OPCAO	Moleza.
+db:c83:e47:M	OPCAO	Sobre isso...
+db:c83:e48:D	FALA:Carla	Ora, raios me partam!<kgwait> Você é tão sorrateiro quanto eu!
+db:c83:e49:M	OPCAO	Ah, que isso.
+db:c83:e50:D	FALA:Carla	Tá, tá. Não vai se achar.<kgwait> O próximo duto é logo ali.
+db:c83:e51:M	OPCAO	Onde eu acho ele?
+db:c83:e52:D	FALA:Carla	Parece que ele era professor aqui, mas teve algum tipo de colapso nervoso. Eu olharia na sala dele.
+db:c83:e53:D	FALA:Carla	*suspiro*<kgwait> Típico. Deixa pra lá. Foi bom enquanto durou.
+db:c83:e54:M	OPCAO	Ainda dá pra tentar.
+db:c83:e55:D	FALA:Carla	É, só que só tem duas saídas desta sala. O duto e a porta, e como você não pode sair pelo duto, a gente tá meio ferrado.
+db:c83:e56:M	OPCAO	Ah.
+db:c83:e57:D	FALA:Carla	É. Me devolve minha chave de fenda. Acabou aqui.
+db:c83:e58:M	OPCAO	Ah, cara.
+db:c83:e59:M	OPCAO	Por que ele?
+db:c83:e60:D	FALA:Carla	Ele ia virar o zelador antes de transferirem a gente pra cá.<kgwait> Aposto que ele tem uma chave do depósito!
+db:c83:e61:D	FALA:Carla	Ué, voltou cedo. <kgwait>Você conseguiu mesmo abrir o duto do depósito do zelador?
+db:c83:e62:M	OPCAO	Não.
+db:c83:e63:D	FALA:Carla	É, imaginei. Me devolve minha chave de fenda. Acabou aqui.
+db:c83:e64:M	OPCAO	Ah, cara.
+db:c83:e65:D	FALA:Carla	Nem acredito que você voltou cedo. Coisa de novato. Me deixa em paz.
+db:c83:e66:M	OPCAO	(Deixar ela em paz.)
+db:c83:e67:D	FALA:Carla	Me pegaram rastejando num desses dutos de ventilação. O idiota do Regis me pegou.
+db:c83:e68:D	FALA:Carla	Você não me ouviu? Acabou. Adiós. Some daqui.
+db:c83:e69:M	OPCAO	(Sumir daqui.)
+db:c83:e70:D	FALA:Carla	Então...<kgwait>acho que você esqueceu uma coisa.
+db:c83:e71:M	OPCAO	O quê?
+db:c83:e72:D	FALA:Carla	Você não abriu o duto do refeitório.<kgwait> Só saiu andando.
+db:c83:e73:M	OPCAO	Ah.
+db:c156:e2:D	FALA:Carla	Mandou bem, garoto! Sai de perto dele assim que der e me encontra aqui.
+db:c156:e3:M	OPCAO	Entendi.
+db:c157:e2:D	FALA:Carla	Chegou na hora, garoto! Preciso da sua ajuda!
+db:c157:e3:M	OPCAO	Com o quê?
+db:c157:e4:D	FALA:Carla	Tirei todos os parafusos desse duto idiota, mas ele tá emperrado.<kgwait> Sobe aqui e me ajuda a abrir!
+db:c157:e5:M	OPCAO	Tô indo.
+db:c157:e6:D	FALA:Carla	Isso! Finalmente!<kgwait> Valeu pela ajuda, garoto!
+db:c157:e7:M	OPCAO	De nada.
+db:c157:e9:D	FALA:Carla	Bem na hora.<kgwait> Toma, garoto.<kgwait> Fica com essa chave de fenda. Acho que posso confiar em você.
+db:c157:e10:M	OPCAO	Valeu!
+db:c157:e11:D	FALA:Carla	Droga!<kgwait> Eu tava tão perto!<kgwait> Anda mais rápido da próxima vez, garoto!
+db:c157:e12:M	OPCAO	Foi mal.
+db:c157:e13:D	FALA:Carla	Foi mesmo!<kgwait> Eu devia saber que não era pra pedir sua ajuda.<kgwait> Agora vou ter que ir pra aula com o resto de vocês, puxa-sacos da professora. Some daqui.
+db:c157:e14:M	OPCAO	(Sumir daqui.)
+db:c157:e15:D	FALA:Carla	Vou ver onde isso vai dar. Vai pra aula que eu te chamo se precisar de alguma coisa.
+db:c157:e16:M	OPCAO	Beleza.
+db:c157:e18:D	FALA:Carla	Hum.<kgwait> Olha só isso.
+db:c157:e19:M	OPCAO	O quê?
+db:c157:e20:D	FALA:Carla	Achei que ia ser bem mais difícil, mas parece que todos os dutos já tão abertos.
+db:c157:e21:M	OPCAO	E agora?
+db:c157:e22:D	FALA:Carla	Agora eu não preciso muito da sua ajuda.
+db:c157:e23:M	OPCAO	Ah.
+db:c157:e24:D	FALA:Carla	Não fica assim pra baixo.<kgwait> Toma.<kgwait> Fica com essa pelúcia Monstermon que eu achei mais cedo, de agradecimento por topar ajudar.
+db:c157:e25:M	OPCAO	Legal, valeu!
+db:c157:e26:D	FALA:Carla	Bom, parece que hoje não vou precisar de muita ajuda.<kgwait> Vou pra aula.
+db:c157:e27:M	OPCAO	Eu também.
+db:c189:e50:D	FALA:Carla	Acho que aquele showzinho que você ajudou a montar abriu uma oportunidade rara pra mim. Um segundo par de mãos ia bem, se você topar.
+db:c189:e51:M	OPCAO	Continua.
+db:c189:e52:D	FALA:Carla	Tá vendo aquele duto atrás da Applegate?<kgwait> Tem um monte deles ligados pela escola toda. Pelo que eu vi, são dois sistemas separados.
+db:c189:e53:M	OPCAO	E o que isso tem a ver com o show?
+db:c189:e54:D	FALA:Carla	Caso você não tenha reparado, o Ted não tá aqui.<kgwait> Deve estar rastejando pelo corredor em algum lugar.
+db:c189:e55:M	OPCAO	Faz sentido.
+db:c189:e56:D	FALA:Carla	Ou seja, dá pra dar um motivo pra enfermeira sair da sala dela! Quando ela sair, você afrouxa os parafusos do duto! É genial. 
+db:c189:e57:M	OPCAO	A gente vai rastejar pelos dutos?
+db:c189:e58:D	FALA:Carla	Isso! O primeiro sistema parece ligar o banheiro, as salas e o refeitório. Mas a gente vai atrás do segundo, que liga a enfermaria, a biblioteca e o depósito do zelador.
+db:c189:e59:M	OPCAO	É genial mesmo.
+db:c189:e60:D	FALA:Carla	Que bom que você acha.<kgwait> Quando estiver pronto, eu te dou a chave de fenda e distraio a Applegate pra você sair daqui.
+db:c189:e61:M	OPCAO	Tô pronto.
+db:c189:e62:M	OPCAO	Me dá um minuto.
+db:c189:e63:D	FALA:Carla	Beleza. Boa sorte. Fica de olho num jeito de entrar naquele depósito enquanto estiver lá fora.
+db:c189:e64:M	OPCAO	Pode deixar.
+db:c189:e65:D	FALA:Carla	Ei! Você voltou! Como foi? Chegou no duto?
+db:c189:e66:M	OPCAO	Cheguei.
+db:c189:e67:M	OPCAO	Não. :(
+db:c189:e68:D	FALA:Carla	Não faz bico pra mim. Ou faz seu trabalho ou não faz. Me devolve minha chave de fenda e vai se catar.
+db:c189:e69:M	OPCAO	(Ir se catar.)
+db:c189:e70:D	FALA:Carla	Boa!<kgwait> Eu sabia que podia contar com você.<kgwait> E o depósito? Achou alguma coisa?
+db:c189:e71:M	OPCAO	Peguei as chaves.
+db:c189:e72:M	OPCAO	Não achei nada.
+db:c189:e73:D	FALA:Carla	Bora! Mandou bem--<kgwait> Por que isso tá apitando?
+db:c189:e74:M	OPCAO	Acho que é um rastreador.
+db:c189:e75:D	FALA:Carla	Ah, porcaria.
+db:c189:e76:M	OPCAO	Dá pra desativar?
+db:c189:e77:D	FALA:Carla	Claro. Passa pra cá.
+db:c189:e78:M	OPCAO	(Passar pra ela.)
+db:c189:e79:D	FALA:Carla	Que pena. Eu esperava que elas estivessem na secretaria. Então talvez a gente tenha que abortar a missão. Não sobra muito tempo pra achar as chaves e abrir os dutos.
+db:c189:e80:M	OPCAO	Droga.
+db:c189:e81:D	FALA:Carla	Isso deve resolver.<kgwait> Tomara que quem estiver procurando não ache isso aqui embaixo.
+db:c189:e82:M	OPCAO	Tomara.
+db:c202:e2:D	FALA:Carla	Não. Nada. Neca. Nadica. Zero.
+db:c202:e3:D	FALA:Cindy	Não se mete, sua doninha metida!<kgwait> Isso é entre mim e a Débora Daninha!
+db:c202:e4:D	FALA:Emmy	Meu nome é Em-
+db:c202:e5:D	FALA:Carla	Ela disse que você podia ficar com as flores vermelhas e aí você foi uma babaca. Então agora fica sem nada. Se vira.
+db:c202:e6:D	FALA:Cindy	Você vai se arrepender! Vou chamar meu namorado pra me ajudar!
+db:c202:e8:D	FALA:Emmy	Obrigada pela ajuda, mas ela podia só ter levado as vermelh-
+db:c202:e9:D	FALA:Carla	Tá, tá. Eu te ajudei, agora você me ajuda.<kgwait> Qual o melhor jeito de voltar lá pra dentro?
+db:c202:e10:D	FALA:Emmy	Ah! Hum... <kgwait>acho que a porta é o único jeito de voltar, mas a professora teria que estar distraída antes.
+db:c202:e11:D	FALA:Carla	Sei.<kgwait> E o que seria uma boa distração pra nossa professora?
+db:c202:e12:D	FALA:Emmy	Hummm...<kgwait> Acho que ela não gosta quando o Austin quebra as coisas. Ela provavelmente ia lá brigar com ele se ele fizesse isso.
+db:c202:e13:D	FALA:Carla	Você pode ficar com essas flores-
+db:c202:e14:D	FALA:Emmy	Ela pode mesmo ficar com elas. Eu não ligo. Só as vermelhas que não-
+db:c202:e15:D	FALA:Carla	<size=100>NEM MORTA!!</size>
+db:c202:e16:D	FALA:Cindy	Isso dá pra arranjar!
+db:c202:e17:D	FALA:Carla	Último aviso! Larga as flores ou eu vou começar a bater!
+db:c202:e18:D	FALA:Cindy	Ah, eu vou pegar umas flores, sim! Pode acreditar!
+db:c202:e19:M	OPCAO	(Deixar elas brigarem.)
+db:c202:e20:D	FALA:Carla	Bom saber.<kgwait> Valeu pela dica.<kgwait> Boa sorte com esses cravos assassinos.
+db:c202:e22:D	FALA:Carla	Vai logo, seu pivete de cabelo roxo.<kgwait> Joga a pedra de uma vez!
+db:c202:e23:M	OPCAO	(Deixar ela esperando.)
+db:c202:e24:D	FALA:Carla	Bom, lá se foi o plano de fazer aquele moleque jogar uma pedra na janela pra distrair a professora.<kgwait> Tanto faz. O dia já tá quase acabando.
+db:c202:e25:M	OPCAO	Já está.

@@ -1,0 +1,84 @@
+db:c79:e74:D	FALA:Davey	Há uma bela donzela em perigo?!<kgwait> Uau. Vocês tão levando a sério esse lance de ser meus cavaleiros, hein?
+db:c79:e75:D	FALA:Austin	É.<kgwait> Claro.<kgwait> Que seja, vossa majestade. Só ajuda a gente com o monstro idiota.
+db:c79:e76:D	FALA:Davey	Muito bem. Os recursos do castelo estão à vossa disposição.<kgwait> Trazei-me a cabeça da fera e resgatai a donzela! Aguardo vosso retorno!
+db:c79:e77:D	FALA:Austin	Beleza. Vou lá jogar uma pedra nele, a não ser que você tenha uma ideia melhor.
+db:c79:e78:D	FALA:Austin	Coelho idiota!<kgwait> Sai de cima de mim!<kgwait> Ele tá indo no meu pescoço!
+db:c79:e79:M	OPCAO	Xô, coelhinho!
+db:c79:e80:M	OPCAO	Eu volto nisso depois.
+db:c79:e81:D	FALA:Austin	*Ufa*<kgwait> Valeu, garoto. Acho que eu me precipitei um pouquinho.
+db:c79:e82:M	OPCAO	De nada.
+db:c79:e83:D	FALA:Davey	Se vós, cavaleiros idiotas, já acabastes de apanhar de um coelhinho, podeis por favor cuidar desse monstro nos meus portões!?
+db:c79:e84:D	FALA:Austin	Ah, é. Acho que a gente devia fazer isso pra Alice ficar segura.
+db:c79:e85:M	OPCAO	Concordo.
+db:c79:e86:D	FALA:Austin	Ei!<kgwait> Tive uma ideia!<kgwait> Me dá cobertura, garoto!
+db:c79:e87:M	OPCAO	Hã. Tá bom?
+db:c79:e88:D	FALA:Austin	Ei, seu vira-lata nojento e grandalhão!<kgwait> Vem me pegar!
+db:c79:e90:D	FALA:Austin	Ah, cara.<kgwait> Agora eu tô meio mal. Foi bem pesado de ver.
+db:c79:e91:M	OPCAO	A vida continua.
+db:c79:e92:D	FALA:Austin	É... <kgwait>menos pra aquele cachorro de gosma.
+db:c79:e93:M	OPCAO	Verdade.
+db:c79:e94:D	FALA:Austin	Hã... <kgwait>por que você não vai na frente? Eu espero aqui fora.
+db:c79:e95:M	OPCAO	Você que sabe.
+db:c79:e96:M	OPCAO	O que foi?
+db:c79:e97:M	OPCAO	Me dá um minuto.
+db:c79:e98:D	FALA:Austin	É que, hã... <kgwait>aquele coelho me deu um susto. Vou só esperar a Alice aqui fora.
+db:c79:e99:D	FALA:Austin	Chega!<kgwait> Cansei de esperar!<kgwait> Se ninguém me ajuda a salvar a Alice, eu mesmo salvo!
+db:c79:e100:D	FALA:Austin	<size=100>RÁÁ!</size>
+db:c79:e102:D	FALA:Austin	Hããã...<kgwait> Cachorrinho bonzinho?
+db:c79:e104:D	FALA:Austin	Ah-<kgwait> Não.<kgwait> Você é um cachorrinho mau. Muito mau-
+db:c79:e112:D	FALA:Austin	Diga à Alice: eu-<kgwait> eu-
+db:c79:e113:M	OPCAO	Você o quê?
+db:c79:e114:D	FALA:Austin	Eu-hããããããããã...
+db:c79:e115:M	OPCAO	Hã?
+db:c79:e116:D	FALA:Austin	Hããããããããããããããããã...
+db:c79:e118:D	FALA:PlayerCharacter	Ele foi valente e nobre até o fim.
+db:c79:e119:M	OPCAO	Descanse, bravo cavaleiro.
+db:c79:e121:D	FALA:Davey	Perdemos um cavaleiro!<kgwait> Reforçai as defesas!<kgwait> O castelo não aceitará mais refugiados! Ide e defendei o que restou, meu último nobre cavaleiro.
+db:c79:e122:M	OPCAO	Não quero.
+db:c79:e123:D	FALA:Davey	Azar o teu!<kgwait> Eu sou o rei. Eu te dei um tesouro. Tu és meu pra vida toda. Agora defende meu castelo.
+db:c79:e124:M	OPCAO	Eu nem quero mais andar com você mesmo.
+db:c79:e126:M	OPCAO	Vou dizer pra ela 'hããããããã'.
+db:c79:e127:D	FALA:Austin	Meu irmão... <kgwait>onde está meu colega cavaleiro? Meu irmão de armas? Vem até mim.
+db:c79:e128:M	OPCAO	(Ir até ele.)
+db:c79:e129:D	FALA:Austin	Argh!<kgwait> Não! No pescoço não-!
+db:c79:e131:D	FALA:Austin	Eu vou com vocês.
+db:c79:e132:M	OPCAO	Por mim, beleza.
+db:c79:e133:D	FALA:Austin	Ei!<kgwait> Qual é?!<kgwait> Alice?!<kgwait> Cadê você?!
+db:c79:e135:D	FALA:Austin	<size=100>ALICE!!</size>
+db:c79:e136:D	FALA:Austin	<size=100>Eles tão aqui, Lily!!</size>
+db:c79:e138:D	FALA:Austin	Ei, hã-<kgwait> Acho que ele vai dar o bote-!!
+db:c79:e141:D	FALA:Austin	Ah, cara! Não acredito que alguém quebrou a janela antes de mim! Eu ia arrebentar ela todinha.
+db:c79:e142:M	OPCAO	Que pena.
+db:c79:e143:D	FALA:Austin	Vamos lá, Austin.<kgwait> Você consegue.<kgwait> Não perde a coragem.<kgwait> Se você salvar ela, ela vai ter que namorar com você.
+db:c79:e144:M	OPCAO	Claro que vai, amigão.
+db:c79:e145:D	FALA:Austin	Ah-<kgwait> Não.<kgwait> Você é um cachorrinho mau. Muito mau-
+db:c79:e147:M	OPCAO	(Ir até ele.)
+db:c79:e148:D	FALA:Austin	Como assim?!<kgwait> Ela simplesmente sumiu?! Agora eu nunca vou poder dizer pra ela-
+db:c80:e2:D	FALA:Austin	Até que eu não ligo de passar o recreio aqui dentro.
+db:c80:e3:M	OPCAO	Por quê?
+db:c80:e4:M	OPCAO	Que legal, Austin.
+db:c80:e5:D	FALA:Austin	Sei lá.<kgwait> Aqui é mais quieto, eu acho... <kgwait>ou pelo menos era, antes daquelas crianças do esfregão se mudarem pra cá.
+db:c184:e24:D	FALA:Austin	Não vale, Davey!<kgwait> Você ficou com a coroa ontem!<kgwait> É minha vez de ser o Rei do Parquinho.
+db:c184:e25:D	FALA:Davey	Ah, é? Pois ontem eu baixei um decreto dizendo que eu sou rei pra vida toda!
+db:c184:e26:D	FALA:Austin	Não pode fazer isso!
+db:c184:e27:D	FALA:Davey	Pois eu fiz! Bem feito!
+db:c184:e28:D	FALA:Davey	E tu, o que desejas, plebeu?
+db:c184:e29:M	OPCAO	Que coroa é essa?
+db:c184:e30:D	FALA:Player	Posso ficar com a coroa?
+db:c184:e31:D	FALA:Player	Eu não preciso de nada, não.
+db:c184:e32:D	FALA:Davey	Esta é a Coroa Sagrada dos Monstros Antigos! Ela dá autoridade divina a uma criança para ser o Rei do Parquinho!
+db:c184:e33:M	OPCAO	Monstros?
+db:c184:e34:D	FALA:Davey	É! Dizem por aí que os monstros obedecem mesmo a outros monstros que estejam usando ela.
+db:c184:e35:M	OPCAO	Que loucura.
+db:c184:e36:D	FALA:Davey	Mas ela também me dá autoridade pra decidir quem pode subir nos andares de cima do parquinho.
+db:c184:e37:M	OPCAO	Isso também é loucura.
+db:c184:e38:D	FALA:Davey	Raios, nem pensar!<kgwait> Essa coisa é valiosa demais... <kgwait>a não ser que.
+db:c184:e39:M	OPCAO	Senão o quê?
+db:c184:e40:D	FALA:Davey	Bom, eu tenho que dar alguma coisa pra Linda comer no almoço, mas já peguei e dei pra ela todos os patos daqui de perto.
+db:c184:e41:M	OPCAO	Você o quê?
+db:c184:e42:D	FALA:Davey	Aí eu pensei em dar o Guppy pra ela.
+db:c184:e43:M	OPCAO	Quem é Guppy?
+db:c184:e44:D	FALA:Davey	É o peixe do aquário ali. Você me dá o Guppy. Eu te dou a coroa.
+db:c184:e45:M	OPCAO	Hããã... tá bom.
+db:c312:e2:D	FALA:Austin	Eu nem sei o que a gente tá procurando. Só tô tentando ajudar a Alice.
+db:c312:e3:M	OPCAO	Que gentileza.

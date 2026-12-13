@@ -1,0 +1,27 @@
+{
+ "level1": {
+  "patch": "level1.patch",
+  "original": "6772aa1f12f4ddccf0731ed5135c352df4d8356f",
+  "traduzido": "fccb0fd70d108bb2ef52c9386ac53c6e26677944"
+ },
+ "level2": {
+  "patch": "level2.patch",
+  "original": "c34cd11c903227943bd9595aee0162a6a810d069",
+  "traduzido": "21348505239caf7a04d8639b4eed50fab48e548c"
+ },
+ "level3": {
+  "patch": "level3.patch",
+  "original": "91e9fa241431af857cb53a4b031ea93d7a5f87e7",
+  "traduzido": "d06895cfe52313f8ba7b86ad555773f2dfc61b6c"
+ },
+ "sharedassets1.assets": {
+  "patch": "sharedassets1.assets.patch",
+  "original": "5db5194517bc0a33639501a9aba592113372dfdd",
+  "traduzido": "044e74db3839f60b2870d4385fd92a0a393c2012"
+ },
+ "sharedassets2.assets": {
+  "patch": "sharedassets2.assets.patch",
+  "original": "3b3fe9f99cd178657702ba1c4bd8f1c1442e4e27",
+  "traduzido": "84a49f189d12542df9f75089de912c5ba13f24b5"
+ }
+}

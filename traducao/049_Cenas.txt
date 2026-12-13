@@ -1,0 +1,144 @@
+ui:0	UI:cena	Jogo 1
+ui:1	UI:cena	Jogo 2
+ui:2	UI:cena	Tem certeza de que quer apagar os dados do Jogo 1? Você vai perder todos os itens desbloqueados e pelúcias Monstermon!
+ui:3	UI:cena	Idioma
+ui:4	UI:cena	Jogo 3
+ui:5	UI:cena	Vídeo
+ui:6	UI:cena	Acessibilidade
+ui:7	UI:cena	Aplicar
+ui:8	UI:cena	Acessibilidade
+ui:9	UI:cena	Voltar
+ui:10	UI:cena	Áudio
+ui:11	UI:cena	Tela Cheia
+ui:12	UI:cena	Tentar de novo.
+ui:13	UI:cena	Assistência para Daltonismo
+ui:14	UI:cena	Alerta
+ui:15	UI:cena	Novo Jogo
+ui:16	UI:cena	Interface
+ui:17	UI:cena	Quarta-feira #0
+ui:18	UI:cena	Opções
+ui:19	UI:cena	Sair de perto da Cindy.
+ui:20	UI:cena	Desativa o movimento do texto quando personagens como a professora falam.
+ui:21	UI:cena	Texto de Diálogo Animado
+ui:22	UI:cena	SFX
+ui:23	UI:cena	Quarto
+ui:24	UI:cena	Antes da Aula\n
+ui:25	UI:cena	Sair
+ui:26	UI:cena	Português
+ui:27	UI:cena	Aula da Manhã
+ui:28	UI:cena	Não. Não apague.
+ui:29	UI:cena	Jogar!
+ui:30	UI:cena	Apagar Dados
+ui:31	UI:cena	Sim. Apague os dados.
+ui:32	UI:cena	Resolução
+ui:33	UI:cena	E você vai garantir que a gente tenha acesso.<kgwait> Faça as manobras que forem necessárias para conseguir as chaves para subir lá antes de o sinal tocar. Agora vou terminar meu almoço. Passar bem.
+ui:34	UI:cena	Música
+ui:35	UI:cena	Kindergarten
+ui:36	UI:cena	Azul
+ui:37	UI:cena	Novo Monstermon Descoberto!
+ui:38	UI:cena	Obrigado por jogar!
+ui:39	UI:cena	Vermelho
+ui:40	UI:cena	Verde\n
+ui:41	UI:cena	Kindergarten 3 \nchega em 2025.\n<size=100>Coloque na lista de desejos da Steam!
+ui:42	UI:cena	Você morreu.
+ui:43	UI:cena	Amarelo
+ui:44	UI:cena	Teclado\n
+ui:45	UI:cena	Controle
+ui:46	UI:cena	Barra de Espaço
+ui:47	UI:cena	Recomeçar
+ui:48	UI:cena	Comer Maçã\n
+ui:49	UI:cena	Rosa
+ui:50	UI:cena	Obrigado por tudo.\n
+ui:51	UI:cena	Roxo
+ui:52	UI:cena	Mover
+ui:53	UI:cena	Pular Diálogo
+ui:54	UI:cena	Interagir
+ui:55	UI:cena	Comece a missão lendo o panfleto na parede e depois falando com a professora sobre começar a peça.
+ui:56	UI:cena	Branco
+ui:57	UI:cena	(de novo x2)
+ui:58	UI:cena	Você deu mesmo um 'bup' no jacaré?
+ui:59	UI:cena	Controles
+ui:60	UI:cena	Laranja
+ui:61	UI:cena	Pausado
+ui:62	UI:cena	Requisitos
+ui:63	UI:cena	Chave do Arsenal
+ui:64	UI:cena	Nenhum
+ui:65	UI:cena	Itens Restantes:
+ui:66	UI:cena	Verde
+ui:67	UI:cena	O que devo levar para a escola hoje?
+ui:68	UI:cena	Preto
+ui:69	UI:cena	Novo Item Desbloqueado!\n
+ui:70	UI:cena	<size=60>O Livro de Peças da Professora</size><br>Um Nugget da Amizade <sup>TM</sup> especial que mostra que você é amigo da Linda. Mostre a ela e ela te leva ao covil secreto dela.
+ui:71	UI:cena	Quarta-feira
+ui:72	UI:cena	RT
+ui:73	UI:cena	Ctrl
+ui:74	UI:cena	A chave do cadeado do depósito do zelador que passou o dia todo na boca da Linda. Use-a para ter acesso às coisas perigosas do depósito e para subir no telhado!
+ui:75	UI:cena	PS: Aqueles nuggets estavam caindo a uma taxa de 1000/nps. (Nuggets por segundo)\n\nLevaria \n4 dias, 10 horas e 40 minutos \npara fazer uma pilha de nuggets \ngrande o bastante para a gente não morrer caindo nela.\n:) 
+ui:76	UI:cena	Piranha Mesquinha<br>Só está um pouco chateada porque você pegou mais carne no último frenesi de comida.
+ui:77	UI:cena	Depois da Aula
+ui:78	UI:cena	Tarefas
+ui:79	UI:cena	O Show Tem Que Continuar
+ui:80	UI:cena	O Que Aconteceu na Segunda?
+ui:81	UI:cena	Pelo Amor da Linda
+ui:82	UI:cena	Zelador vs. Linda
+ui:83	UI:cena	Jardim do Emmyden
+ui:84	UI:cena	Nuggeu e Julieta
+ui:85	UI:cena	Forças da Natureza
+ui:86	UI:cena	Armadilha para Pais
+ui:87	UI:cena	Carla Inventilou
+ui:88	UI:cena	Limpar
+ui:89	UI:cena	Digite um comando...
+ui:90	UI:cena	Fechar
+ui:91	UI:cena	Enviar
+ui:92	UI:cena	5 tarefas em execução
+ui:93	UI:cena	Monstermon
+ui:94	UI:cena	Continuar
+ui:95	UI:cena	Continuar
+ui:96	UI:cena	Recreio
+ui:97	UI:cena	Almoço
+ui:98	UI:cena	Diálogo de teste
+ui:99	UI:cena	Dia Concluído!
+ui:100	UI:cena	Random Encounters
+ui:101	UI:cena	Lindsey Westbrook
+ui:102	UI:cena	Name4
+ui:103	UI:cena	Trilha sonora do Kindergarten por<br>Muz Station Productions
+ui:104	UI:cena	Garrett Boyle
+ui:105	UI:cena	Colston "Scurble" Holbrook
+ui:106	UI:cena	Kindergarten continua na quinta-feira.
+ui:107	UI:cena	Cristian Lopina
+ui:108	UI:cena	Ohmwrecker\n
+ui:109	UI:cena	Bella Chung
+ui:110	UI:cena	Dennis Chambers
+ui:111	UI:cena	Trilha sonora do Kindergarten 3 por<br>Mo Jaux
+ui:112	UI:cena	Trilha sonora do Kindergarten 2 por<br>Bashi Boizu
+ui:113	UI:cena	CoryXKenshin
+ui:114	UI:cena	Waligug
+ui:115	UI:cena	Name2
+ui:116	UI:cena	Testadores Alfa
+ui:117	UI:cena	Localização em Russo
+ui:118	UI:cena	RazzBowski
+ui:119	UI:cena	FatMemeGod
+ui:120	UI:cena	Gloom
+ui:121	UI:cena	Kindergarten, Kindergarten 2, Kindergarten Buddy Edition e Kindergarten 3 são Copyright ©2017-2025 de Con Man Games e SmashGames. Todos os direitos reservados.
+ui:122	UI:cena	Devin Cole
+ui:123	UI:cena	Irmãos, parceiros e Lindsey
+ui:124	UI:cena	8-BitRyan
+ui:125	UI:cena	Thomas "ScarC" Carpenter
+ui:126	UI:cena	Agradecimentos Especiais
+ui:127	UI:cena	Haley Sehgal
+ui:128	UI:cena	CaptainSauce
+ui:129	UI:cena	Name1
+ui:130	UI:cena	JackSepticEye
+ui:131	UI:cena	PixelCrushers
+ui:132	UI:cena	A comunidade de speedrun do Kindergarten
+ui:133	UI:cena	Lane "JokerFactor" Monson
+ui:134	UI:cena	The Game Theorists
+ui:135	UI:cena	Tendy Tuesday on Wednesday
+ui:136	UI:cena	EazySpeezy
+ui:137	UI:cena	Ryan Boyle
+ui:138	UI:cena	Kubz Scouts
+ui:139	UI:cena	Um jogo de<br>Connor Boyle e Sean Young
+ui:140	UI:cena	Localização em Chinês
+ui:141	UI:cena	Mr. Bucket
+ui:142	UI:cena	Name3
+ui:143	UI:cena	Bijuu Mike\n

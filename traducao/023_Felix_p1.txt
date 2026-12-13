@@ -1,0 +1,200 @@
+db:c27:e1:D	FALA:Felix	Inacreditável! Você vai me pagar, Teddy!
+db:c27:e2:M	OPCAO	Oi, Ted.
+db:c27:e3:D	FALA:Felix	<size=100>EU NÃO SOU O TEDDY! EU SOU O FELIX!</size>
+db:c27:e4:M	OPCAO	Você parece o Ted.
+db:c27:e5:D	FALA:Felix	Somos gêmeos, seu ignorante! O Teddy teve a brilhante ideia de trocar de roupa comigo hoje, aí ele vai pra academia chique e eu fico preso nesta instituição repugnante! 
+db:c27:e6:M	OPCAO	Hehe. Típico do Ted.
+db:c27:e7:D	FALA:Felix	Sim, o Teddy anda muito mais diabólico que o normal ultimamente. Ele precisa ser detido. Eu preciso sair daqui!
+db:c27:e8:M	OPCAO	Vou só seguir meu caminho.
+db:c27:e9:M	OPCAO	Bom, foi bom botar o papo em dia.
+db:c27:e10:M	OPCAO	E como pretende fazer isso?
+db:c27:e11:D	FALA:Felix	Aquele imbecil do motorista não quis me ouvir, mas tenho certeza de que o Papai ouviria. Precisamos arrumar um telefone e ligar pra ele imediatamente.
+db:c27:e12:M	OPCAO	Bom plano.
+db:c27:e13:D	FALA:Felix	É claro que é um bom plano.<kgwait> Imagino que aquele nerdzinho pão-duro ali tenha um... <kgwait>mas ele parece meio... incompetente?
+db:c27:e14:M	OPCAO	Incompetente?
+db:c27:e15:D	FALA:Felix	Os braços dele parecem meio... <kgwait>duros. Pode resolver isso, pra eu não ter que falar com alguém nessa... <kgwait>condição específica?
+db:c27:e26:D	FALA:Felix	Não!<kgwait> Pare!<kgwait> Volte aqui, seu idiota!
+db:c27:e28:M	OPCAO	Quer entrar numa peça?
+db:c27:e29:D	FALA:Felix	Acabei de ser violentamente arremessado de um veículo em movimento. Você acha que entrar na sua peça é importante pra mim agora?
+db:c27:e30:M	OPCAO	Você vai ser um conde.
+db:c27:e31:M	OPCAO	Você ganha uma namorada malvada.
+db:c27:e32:D	FALA:Felix	Um conde?!<kgwait> Por favor, não me insulte.<kgwait> Eu sou um rei. 
+db:c27:e33:D	FALA:Felix	Seria atraente se eu não estivesse tão exausto de cortejar a Cindy ontem.
+db:c27:e34:M	OPCAO	Você vai mandar nas outras crianças.
+db:c27:e35:D	FALA:Felix	Vou mesmo?<kgwait> Quer dizer...<kgwait> Eu já faço isso, mas seria bom fazer em caráter oficial. Quase como um rei!
+db:c27:e36:M	OPCAO	Tá bom. Seja um rei.
+db:c27:e37:M	OPCAO	Então você topa?
+db:c27:e38:D	FALA:Felix	Talvez.<kgwait> Mas vou precisar de um símbolo que confirme minha realeza.
+db:c27:e39:M	OPCAO	Um símbolo?
+db:c27:e40:D	FALA:Felix	Sim, seu simplório. Preciso de algo que exiba meu status. Preciso de... <kgwait>uma coroa.
+db:c27:e41:M	OPCAO	Vou ver o que consigo.
+db:c27:e42:D	FALA:Felix	Ótimo. Então eu assino sua lista do elenco, mas nada de atuar até eu parecer da realeza de verdade.
+db:c27:e43:M	OPCAO	Pode deixar.
+db:c27:e44:D	FALA:Felix	Excelente.<kgwait> Agora só vou precisar de um símbolo que exemplifique minha realeza.
+db:c27:e45:D	FALA:Felix	Só tenha a coroa pronta pra mim quando a peça começar e eu serei o rei mais poderoso que você já viu!
+db:c27:e46:M	OPCAO	Mal posso esperar.
+db:c27:e47:D	FALA:Felix	Inacreditável! Você vai me pagar, Teddy!
+db:c27:e48:D	FALA:Felix	Bom dia, lojista. Vejo que sua lamentável enfermidade se resolveu sozinha.
+db:c27:e49:D	FALA:Monty	E aí, Ted. É, estou novinho em folha. O que vai ser hoje?
+db:c27:e50:D	FALA:Felix	O Papai me mandou pra escola errada. Preciso de um telefone pra ligar pra ele, pra que ele mande alguém me buscar. 
+db:c27:e51:D	FALA:Monty	Infelizmente, estou sem telefones, mas se você arrumar um, me empresta depois do almoço? Vou organizar um-
+db:c27:e52:D	FALA:Felix	Droga!<kgwait> Eu preciso ligar pro Papai! Tem que haver um jeito.
+db:c27:e53:D	FALA:Monty	Bom, se ajuda, dá pra ver por aquela janela que tem um telefone na recepção.
+db:c27:e54:D	FALA:Felix	Ah, esplêndido.<kgwait> Aqui está o cartão do Papai. Por favor, ligue pra ele e diga pra vir me buscar sem demora!
+db:c27:e55:D	FALA:Monty	Opa, opa, opa. Eu só faço favor cobrando caro. Tem vinte pratas aí?
+db:c27:e56:D	FALA:Felix	Receio que o Teddy deixe os bolsos tragicamente vazios.
+db:c27:e57:D	FALA:Monty	Então esquece.
+db:c27:e58:D	FALA:Felix	Argh.<kgwait> E você, moleque de rua? Gostaria de ser meu assistente?
+db:c27:e59:M	OPCAO	Eu?
+db:c27:e60:D	FALA:Felix	Sim, você!<kgwait> Está vendo algum outro moleque de rua por aq-<kgwait> Ah.<kgwait> Na verdade, há vários de vocês, agora que estou reparando no cenário.
+db:c27:e61:M	OPCAO	Vai me pedir um favor?
+db:c27:e62:D	FALA:Felix	Sim!<kgwait> Como eu dizia. Pegue o cartão do Papai, ligue pro número e diga pra ele vir me buscar.
+db:c27:e63:M	OPCAO	E o que eu ganho com isso?
+db:c27:e64:D	FALA:Felix	Você vai ser meu assistente honorário, e tenho certeza de que o Papai vai recompensar você por corrigir esse erro gravíssimo. 
+db:c27:e65:M	OPCAO	Vamos falar com o Sr. Felix.
+db:c27:e66:D	FALA:Felix	Huxley. O nome é Huxley. Acerte isso. O Papai pode ficar bem indignado. Vou esperar suas boas notícias depois que o sinal tocar.
+db:c27:e67:M	OPCAO	Claro.
+db:c27:e68:D	FALA:Felix	Bom dia, lojista. Um telefone, por favor.
+db:c27:e69:D	FALA:Monty	Sempre fico feliz em esvaziar esse seu fundinho de herdeiro, mas a loja está fechada até eu fazer meus braços funcionarem de novo.
+db:c27:e70:D	FALA:Felix	Que artimanha é essa? Disseram que você arruma tudo pra todo mundo! 
+db:c27:e71:D	FALA:Monty	É, e num dia bom eu arrumava, mas as coisas mudaram desde ontem. Então, a não ser que você tenha algum tipo de bateria movida a gosma, estamos os dois sem sorte.
+db:c27:e72:D	FALA:Felix	Entendo. Bom, eu também sei ser bem astuto. Se é de uma bateria de gosma que você precisa, talvez eu mesmo consiga uma.
+db:c27:e73:D	FALA:Monty	Boa sorte com isso.
+db:c27:e75:D	FALA:Monty	Boa sorte com isso.
+db:c27:e76:M	OPCAO	Isto é uma bateria de gosma?
+db:c27:e77:M	OPCAO	(Não dizer nada.)
+db:c27:e78:M	OPCAO	Posso tentar.
+db:c27:e79:D	FALA:Felix	Ah, excelente. Vou lá assim que ele conseguir funcionar como uma pessoa normal de novo.
+db:c27:e80:M	OPCAO	Mal posso esperar.
+db:c27:e81:D	FALA:Felix	Que artimanha é essa?!<kgwait> Disseram que você arruma tudo pra todo mundo!
+db:c27:e82:D	FALA:Monty	E em qualquer outro dia eu arrumaria!<kgwait> Agora que meus braços funcionam de novo, posso reconstruir minhas linhas de fornecimento e-
+db:c27:e83:D	FALA:Felix	Eu não sou o Teddy! Eu sou o Felix!
+db:c27:e84:D	FALA:Monty	Tanto faz. O que você quer?
+db:c27:e85:D	FALA:Felix	É-<kgwait> É provável que seja pra você.
+db:c27:e86:M	OPCAO	(Atender o telefone.)
+db:c27:e87:D	FALA:Huxley	Olá de novo.
+db:c27:e88:M	OPCAO	Oi, Sr. Felix!
+db:c27:e89:D	FALA:Huxley	Estou recebendo relatos de que um helicóptero da Applesoft foi abatido em cima dessa escola.
+db:c27:e90:M	OPCAO	Os relatos estão corretos.
+db:c27:e91:D	FALA:Huxley	*Tsc, tsc* Felix... <kgwait>se você vai 
+db:c27:e92:D	FALA:Felix	Vou lá falar com o lojista depois que os braços dele pararem de fazer... <kgwait>aquilo.
+db:c27:e93:M	OPCAO	Claro.
+db:c27:e94:D	FALA:Felix	Vá ligar pro Papai. Tenho certeza de que ele vai corrigir isso rapidinho.
+db:c27:e95:M	OPCAO	Pode deixar, chefe.
+db:c27:e97:M	OPCAO	Quer fazer a Chapeuzinho Vermelho?
+db:c27:e98:D	FALA:Felix	A não ser que eu possa meter um machado na cara do Teddy, não. Não vou participar dessa peça boba.
+db:c27:e99:M	OPCAO	Justo.
+db:c63:e1:D	FALA:Felix	Já disse, criança-toupeira, eu sou o Felix!
+db:c63:e2:D	FALA:Nugget	Nugget lembra do menino rico malvado vestido de azul ontem.
+db:c63:e3:D	FALA:Felix	Sim! Era eu! O Teddy trocou nossas roupas! Agora, vai me ajudar ou não?!
+db:c63:e4:D	FALA:Nugget	Nugget só se importa com gosma verde.
+db:c63:e5:D	FALA:Felix	Tá bom!<kgwait> Quem precisa da ajuda de uma criatura como você, afinal?!
+db:c63:e7:D	FALA:Felix	Ah, que bom! Você chegou!<kgwait> O que descobriu?
+db:c63:e8:M	OPCAO	O aniversário do seu pai é hoje.
+db:c63:e9:M	OPCAO	Nada demais, na real.
+db:c63:e10:D	FALA:Felix	Entendo. Bom, duvido que qualquer ajuda que eu chame agora chegue aqui antes do fim do dia. 
+db:c63:e11:M	OPCAO	Então acabamos aqui?
+db:c63:e12:D	FALA:Felix	Sim...<kgwait> Creio que sim. Receio que seus serviços não sejam mais necessários.<kgwait> Você está demitido. Suma daqui.
+db:c63:e13:M	OPCAO	(Sumir daqui.)
+db:c63:e14:D	FALA:Felix	É hoje?!<kgwait> Vou ter que demitir minha secretária.
+db:c63:e15:M	OPCAO	Então essa é a senha?
+db:c63:e16:D	FALA:Felix	Certo, certo. Deixe-me ver... <kgwait>sim! Parece que estava certo... <kgwait>e o Papai parece ter salvado o número do Chopperton pra mim! Ah, isso é excelente! 
+db:c63:e17:M	OPCAO	Chopperton?
+db:c63:e18:D	FALA:Felix	É o piloto particular da família. Certamente ele consegue dar uma passada antes do último sinal.
+db:c63:e19:M	OPCAO	Certeza que sim.
+db:c63:e20:D	FALA:Felix	Alô? Chopperton?<kgwait> É o Felix.<kgwait> Sim, sim, eu desbloqueei o telefone.<kgwait> Eu jamais esqueceria o aniversário do Papai.
+db:c63:e21:D	FALA:Felix	Então você vem?<kgwait> Entendo...<kgwait> Encontrar você no telhado? Acho que consigo.<kgwait> Um sinalizador?<kgwait> Não tinha sinalizador nenhum na caixa!<kgwait> Uhum.
+db:c63:e22:D	FALA:Felix	Vou ver o que posso fazer quanto aos mísseis. Será feito. Seremos dois, mas meu convidado vai partir... <kgwait>mais cedo.<kgwait> Obrigado, Chopperton.
+db:c63:e24:D	FALA:Felix	Muito bem...<kgwait> Temos trabalho a fazer.
+db:c63:e25:M	OPCAO	Temos?
+db:c63:e26:D	FALA:Felix	Parece que nosso mensageiro de mais cedo surrupiou um item crucial que meu piloto precisa pra pousar. Vá pegar com ele.
+db:c63:e27:M	OPCAO	Você falou alguma coisa de mísseis?
+db:c63:e28:D	FALA:Felix	Bom... <kgwait>pelo jeito há um sistema de defesa antimísseis no telhado que vai abatê-lo se ele chegar perto demais. Ele disse pra cortar o fio de energia, mas tenho certeza de que você cuida disso.
+db:c63:e29:M	OPCAO	Uhum.
+db:c63:e30:D	FALA:Felix	Também vamos precisar de acesso ao telhado, mas tenho certeza de que você resolve isso antes do próximo sinal tocar.
+db:c63:e31:M	OPCAO	É. Claro.
+db:c63:e32:D	FALA:Felix	Essa foi rápida.<kgwait> Conseguiu recuperar o sinalizador?
+db:c63:e33:M	OPCAO	Ainda não.
+db:c63:e34:M	OPCAO	Ele não quer entregar.
+db:c63:e35:D	FALA:Felix	Eu temia que você dissesse isso. Hora do plano B.
+db:c63:e36:M	OPCAO	Que é?
+db:c63:e37:D	FALA:Felix	Ele parecia todo contente com o dinheiro que o mensageiro deu a ele.<kgwait> Talvez eu possa fingir que tem mais dinheiro pra ele e, enquanto ele se distrai, você pega o sinalizador!
+db:c63:e38:M	OPCAO	Plano sólido.
+db:c63:e39:D	FALA:Felix	É claro que é um plano brilhante. Fui eu que bolei.<kgwait> Só esteja pronto pra chegar de fininho por trás dele enquanto conversamos.
+db:c63:e40:M	OPCAO	Vamos nessa.
+db:c63:e41:M	OPCAO	Só um segundo.
+db:c63:e42:D	FALA:Felix	E então? Está pronto pra perpetuar meu ardil engenhoso?
+db:c63:e43:M	OPCAO	Ainda não.
+db:c63:e44:D	FALA:Felix	Bom dia, senhor zelador.
+db:c63:e45:D	FALA:Janitor	Bom dia? Olha o meu braço! No máximo, está sendo um dia razoável!
+db:c63:e46:D	FALA:Felix	Ah-<kgwait> certo. Certo. Sim. É um dia 'razoável'.<kgwait> Devo dizer que fiquei muito impressionado com seus serviços de entrega mais cedo.
+db:c63:e47:D	FALA:Janitor	É mesmo?
+db:c63:e48:D	FALA:Felix	Com certeza.<kgwait> Talvez haja um cargo bem lucrativo pra você na minha-
+db:c63:e49:D	FALA:Janitor	Está me oferecendo um emprego?
+db:c63:e50:D	FALA:Felix	Bom... <kgwait>vai ter que haver uma entrevista oficial, mas tenho quase certeza-
+db:c63:e51:D	FALA:Janitor	Vou te parar aí, garoto.<kgwait> Eu sou o ZELADOR.<kgwait> Não faço este trabalho pelo dinheiro. Faço porque amo.
+db:c63:e52:D	FALA:Felix	Você ama limpar poças de gosma do chão?
+db:c63:e53:D	FALA:Janitor	Não.<kgwait> Eu amo bater em criança com o meu esfregão.
+db:c63:e55:D	FALA:Felix	Dá-<kgwait> Ai.<kgwait> Dá pra eu ir à enfermaria?
+db:c63:e56:D	FALA:Applegate_Lunch	Não sei.<kgwait> Dááááááááá?
+db:c63:e57:D	FALA:Felix	Ótimo. Estou indo. Espero que ela tenha meu tipo sanguíneo de prontidão.
+db:c63:e58:D	FALA:Applegate_Lunch	Tchauzinho!
+db:c63:e60:D	FALA:Felix	Excelente. Aqui está o telefone. Garanta que o inválido o receba. <kgwait>Agora, creio que você tem um compromisso com aquele lunático sem braço ali.
+db:c63:e61:M	OPCAO	Mal posso esperar.
+db:c63:e63:D	FALA:Felix	*Aham.*
+db:c63:e64:M	OPCAO	Saúde.
+db:c63:e65:D	FALA:Felix	O zelador acabou de sair. Você pegou o sinalizador antes de ele ir embora?
+db:c63:e66:M	OPCAO	Não peguei.
+db:c63:e67:D	FALA:Felix	Então você simplesmente deixou ele sair sem nem um "me devolve esse sinalizador, seu lunático decrépito"?
+db:c63:e68:M	OPCAO	Olha o Monty.
+db:c63:e69:M	OPCAO	Acho que não.
+db:c63:e70:D	FALA:Felix	Sim. Suponho que devia ter sido você.<kgwait> Lá se vai minha fuga ousada.<kgwait> Você está demitido.
+db:c63:e71:M	OPCAO	Ah, que droga.
+db:c63:e72:D	FALA:Felix	Não vamos mais nos falar.
+db:c63:e73:M	OPCAO	Ah, não.
+db:c63:e74:D	FALA:Felix	Lá se vai minha fuga ousada.<kgwait> Você está demitido.
+db:c63:e75:D	FALA:Felix	Eu não falo com funcionários demitidos. Reclame com o RH.
+db:c63:e76:M	OPCAO	Tanto faz.
+db:c63:e77:M	OPCAO	Que história é essa do seu convidado?
+db:c63:e78:D	FALA:Felix	Ah. Nada, na verdade. Só não gosto de ser pressionado a fazer negócios com os, hã... <kgwait>fisicamente limitados.
+db:c63:e79:M	OPCAO	Mas eu o consertei.
+db:c63:e80:D	FALA:Felix	Sim, sim. Claro. E você fez um ótimo trabalho deixando ele competente o bastante pra ajudar hoje, mas ele NÃO vai conhecer meu pai.
+db:c63:e81:D	FALA:Felix	Imagino que, se você está aqui, conseguiu os recursos necessários para a minha partida?
+db:c63:e82:M	OPCAO	Ainda estou vendo isso.
+db:c63:e83:D	FALA:Nugget	Nugget só se importa com nuggets.
+db:c63:e84:M	OPCAO	(Deixar ele remoendo.)
+db:c63:e85:D	FALA:Felix	Escola inútil.<kgwait> Não acredito que ninguém vem me buscar.
+db:c63:e86:M	OPCAO	(Deixar ele remoendo.)
+db:c64:e1:D	FALA:Felix	Não acredito que puseram todos nós na mesma sala! O que aconteceu com a sala dos inteligentes?
+db:c64:e2:M	OPCAO	Acho que esta é a sala dos inteligentes.
+db:c64:e3:D	FALA:Felix	Espera que eu acredite que a criança-toupeira obcecada por nuggets é inteligente?
+db:c64:e4:M	OPCAO	Seria difícil de engolir.
+db:c64:e5:D	FALA:Felix	Exatamente! E você também não está exatamente resolvendo a fusão a frio.
+db:c64:e6:M	OPCAO	Pois é. Tchau.
+db:c64:e8:M	OPCAO	Isso parece trabalho pra outra pessoa.
+db:c64:e10:D	FALA:Felix	Sem coroa, sem peça. Não vou atuar até minhas exigências serem atendidas.
+db:c64:e11:M	OPCAO	Tá, tá.
+db:c64:e12:D	FALA:Felix	E aí, vão me buscar de jatinho ou de limusine?
+db:c64:e13:M	OPCAO	Sei lá.
+db:c64:e14:D	FALA:Felix	Sei l-?!<kgwait> Você não ligou?!
+db:c64:e15:M	OPCAO	Não.
+db:c64:e16:D	FALA:Felix	Completamente inútil. Suma da minha frente.<kgwait> Vou fugir por conta própria!
+db:c64:e17:M	OPCAO	Faça isso.
+db:c64:e18:D	FALA:Felix	Vá pro raio que o parta!<kgwait> Você claramente é incapaz de me ajudar a fugir desta instituição miserável.
+db:c64:e19:M	OPCAO	Claramente.
+db:c64:e20:M	OPCAO	Ele só está mandando um pacote.
+db:c64:e21:D	FALA:Felix	Um pacote?!<kgwait> Quê?! Não, não, não!<kgwait> Deve haver algum tipo de erro-
+db:c64:e23:D	FALA:Felix	Quê? O Papai confiou em você como mensageiro?
+db:c64:e24:D	FALA:Janitor	É, um sujeito passou aqui e me deu mais do que eu ganho num mês pra te entregar isto.
+db:c64:e25:D	FALA:Felix	*Suspiro*<kgwait> Ótimo. Simplesmente ótimo.<kgwait> Isso é tudo, senhor zelador.
+db:c64:e26:D	FALA:Janitor	<wiggle>iSsO é TuDo, SeNhOr ZeLaDoR.</wiggle><kgwait> Se eu não tivesse acabado de ganhar o bastante pra comprar cinquenta esfregões, você ia levar uma com este aqui. Pirralho idiota.
+db:c64:e28:D	FALA:Teacher	<wave>Adoro uma entrega surpresa, que beleza!<kgwait><br>Esse pacote não é pra mim, tem certeza?</wave>
+db:c64:e29:D	FALA:Felix	Quê? É claro que não é pra você!<kgwait> O Papai mandou isto pra me ajudar a fugir desta desculpa nojenta de escola.
+db:c64:e30:D	FALA:Teacher	<wave>Seu pai? Como-<kgwait> Hum- Claro! Ai, o que fazer agora!<kgwait><br>Lá vêm as lágrimas...<kgwait> Hã-<kgwait> Lá-lá-lá, vou embora!
+db:c64:e32:D	FALA:Felix	Bom... <kgwait>isso foi estranho.
+db:c64:e33:D	FALA:Felix	Vejamos como o Papai pretende me tirar deste lugar.
+db:c64:e34:D	FALA:Felix	Arrá!<kgwait> Um telefone! E parece que tem um bilhete. Eu sabia que o Papai não ia me abandonar!
+db:c64:e35:D	FALA:Felix	Hmmm... parece que tem uma senha. Por que o Papai me mandaria um telefone bloqueado?
+db:c64:e36:D	FALA:Monty	*Aham*<kgwait> Talvez eu possa ser útil.
+db:c64:e37:D	FALA:Felix	Agora não, aleijado. Estou tentando descobrir como desbloquear este aparelho.
+db:c64:e38:D	FALA:Monty	É. Então. Sobre isso. LEIA O BILHETE.

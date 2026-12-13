@@ -1,0 +1,12 @@
+Textos traduzidos (pastas traducao/ e dados/) - Kindergarten 3 PT-BR
+
+Tradução de fãs, sem fins lucrativos, feita por IA (Claude Code) para o
+criador (kaua0f0m). O jogo e os textos originais pertencem a Con Man Games;
+esta tradução não tem vínculo com o estúdio e não distribui os arquivos do jogo.
+
+Licença da tradução: Creative Commons Atribuição-NãoComercial 4.0 Internacional
+(CC BY-NC 4.0) - https://creativecommons.org/licenses/by-nc/4.0/deed.pt_BR
+
+Você pode copiar, redistribuir e adaptar a tradução, desde que dê o crédito
+("Tradução PT-BR de Kindergarten 3 - criador: kaua0f0m; tradução: Claude Code")
+e não use para fins comerciais. A tradução só funciona em uma cópia do jogo da Steam.

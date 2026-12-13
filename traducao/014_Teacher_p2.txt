@@ -1,0 +1,200 @@
+db:c40:e196:D	FALA:Teacher	<wave>Sim, Sr. Robô! É este aluno que está armado!<kgwait><br>Tire ele daqui antes que alguém saia machucado!</wave>
+db:c40:e198:D	FALA:Computer	ALVO INTERCEPTADO. RECARREGANDO. ATIVANDO PROCEDIMENTOS DE BLOQUEIO.
+db:c40:e199:D	FALA:Nugget	O robô é mau!<kgwait> Corre, amigo que cura gosma!<kgwait> Acha alguma coisa pra jogar no robô mau!
+db:c40:e200:M	OPCAO	Boa ideia.
+db:c40:e201:D	FALA:Computer	ALVO TRAVADO. 
+db:c40:e203:D	FALA:Alice	<size=100>AAAAAAAAAHHHHHH!!!</size>
+db:c40:e204:D	FALA:Alice	Tira essa coisa horrível de perto de mim!<kgwait> E-<kgwait> E-<kgwait> Eu lembro que ela faz coisas horríveis!
+db:c40:e205:D	FALA:Austin	Ah! Hã-<kgwait> Não se preocupa, Alice!<kgwait> Eu te protejo!
+db:c40:e206:D	FALA:Computer	RECARGA DO LASER CONCLUÍDA. ELIMINANDO PORTADOR DE TECNOLOGIA ANTIGOSMA.
+db:c40:e207:M	OPCAO	Por favor, não.
+db:c40:e208:D	FALA:Computer	RECALIBRAÇÃO CONCLUÍDA. 
+db:c40:e209:D	FALA:Computer	REATOR CARREGADO. ATIVANDO SEQUÊNCIA DE AUTODESTRUIÇÃO.
+db:c40:e210:M	OPCAO	Por favor, não.
+db:c40:e211:D	FALA:PlayerCharacter	A coisa de gosma brilhante está começando a zumbir bem alto.
+db:c40:e212:M	OPCAO	Isso não deve ser bom-
+db:c40:e213:D	FALA:Computer	ERRO DE CALIBRAÇÃO! ALVO PERDIDO! REDIRECIONANDO! ERRO! ERRO!
+db:c40:e215:D	FALA:Computer	SISTEMA ESTABILIZADO. RECALIBRANDO. SISTEMAS OPERACIONAIS EM INSTANTES.
+db:c40:e216:D	FALA:Austin	Legal!<kgwait> Acho que acertei!<kgwait> Agora você tá segura, Alice!
+db:c40:e217:D	FALA:Alice	Acho que não.<kgwait> Ele disse que tá recalibrando. É melhor você quebrar essa coisa enquanto ela tá desligada!
+db:c40:e218:M	OPCAO	Boa ideia.
+db:c40:e219:D	FALA:Computer	ALERTA! EXOESQUELETO COMPROMETIDO. SEQUÊNCIA DE AUTODESTRUIÇÃO INICIADA.
+db:c40:e220:D	FALA:Davey	Hã...<kgwait> Acho que eu quebrei.
+db:c40:e221:M	OPCAO	Acho que sim.
+db:c40:e222:D	FALA:Davey	Temos que dar um curto nessa coisa rápido. Alguma ideia?
+db:c40:e223:M	OPCAO	Vou pensar em alguma coisa.
+db:c40:e224:D	FALA:Davey	Tá, bom, eu vou ficar bem longe dessa coisa.
+db:c40:e225:M	OPCAO	Bem pensado.
+db:c40:e227:M	OPCAO	Por favor, não.
+db:c40:e228:D	FALA:Teacher	<wave>Ei! Aqui atrás você não pode ficar, não!<kgwait><br>Devia estar com seu pai aprendendo a limpar o chão!</wave>
+db:c40:e229:M	OPCAO	Ele não é meu pai.
+db:c40:e230:D	FALA:Teacher	<wave>Mentir assim seria uma loucura sem fim!<kgwait><br>Você é filho daquele homem, pelo menos pra mim!
+db:c40:e231:M	OPCAO	E o que isso quer dizer?
+db:c40:e232:M	OPCAO	Tá bom.
+db:c40:e233:D	FALA:Teacher	<wave>Quer dizer que é com ele, comigo não é.<kgwait><br>Agora vá ajudá-lo. Vai se dar bem, tenho fé!
+db:c40:e234:D	FALA:Teacher	<wave>Desculpem, meus alunos. Eu perdi a linha.<kgwait><br>Meus problemas pessoais eu resolvo depois, sozinha.</wave>
+db:c45:e1:D	FALA:Teacher	<wave>Ai, meu Deus! Ai, de mim! Que cena eu vi!<kgwait><br>Vá ver a enfermeira, você está verde que nem kiwi!</wave>
+db:c45:e2:M	OPCAO	Eu vou ficar bem.
+db:c45:e3:M	OPCAO	Acho que eu devo.
+db:c45:e4:M	OPCAO	Consegui todas as assinaturas!
+db:c45:e5:D	FALA:Teacher	<wave>Vejo a folha depois que o sinal tocar, prometo!<kgwait><br>Agora vá à enfermeira antes de virar esqueleto!</wave>
+db:c95:e2:D	FALA:Teacher	<wave>Ai, que irritante! Não é justo, assim não dá!<kgwait><br> Não consigo achar! Procurei em todo lugar!</wave>
+db:c95:e3:M	OPCAO	O que você está procurando?
+db:c95:e4:M	OPCAO	O que você está fazendo aqui?
+db:c95:e5:M	OPCAO	Vou indo.
+db:c95:e6:D	FALA:Teacher	<wave>É aqui que eu almoço, todo santo dia!<kgwait><br>Os livros me nutrem muito. Me enchem de energia!</wave>
+db:c95:e7:M	OPCAO	Você come livros?
+db:c95:e8:D	FALA:Teacher	<wave>Ah, hihi! Que engraçado! Você é uma figura!<kgwait><br>Eu não como livros! Não sou cabra, criatura!</wave>
+db:c95:e9:D	FALA:Teacher	<wave>Uma história de amor!<kgwait> Um clássico!<kgwait> Você conhece, aposto!<kgwait><br>Vou montar uma peça!<kgwait> Romeu e Julieta, com muito gosto!</wave>
+db:c95:e10:M	OPCAO	Onde está?
+db:c95:e11:D	FALA:Teacher	<wave>Tem que estar aqui. Por perto, imagino!<kgwait><br>Procure um livro de lombada rosa, menino!</wave>
+db:c95:e12:D	FALA:Teacher	<wave>Quero dizer que gosto de estar cercada de ficção, mistério e enredos...<kgwait><br>ou talvez eu só goste do cheiro de papel nos dedos.</wave>
+db:c95:e13:M	OPCAO	Vou ver se consigo achar.
+db:c95:e16:D	FALA:Teacher	<wave>Procuro um clássico. Mas que situação atroz...<kgwait><br>Não acho o exemplar da escola de O Mágico de Oz!
+db:c95:e17:M	OPCAO	Como ele é?
+db:c95:e18:D	FALA:Teacher	<wave>Se bem me lembro, não é vermelho e nem azul, não...<kgwait><br>Na prateleira de baixo, ao lado de três livros, não dois, então.</wave>
+db:c95:e19:M	OPCAO	Vou ver se consigo achar.
+db:c95:e21:D	FALA:Teacher	<wave>Vai ser maravilhoso! Sei bem o que fazer!<kgwait><br>Um show no recreio! Vá chamar a equipe pra valer!</wave>
+db:c95:e22:M	OPCAO	A equipe?
+db:c95:e23:D	FALA:Teacher	<wave>Sim! A equipe! Da última peça, isso aí!<kgwait><br>Mostraram muito talento! Vá buscá-los! Saia daqui!</wave>
+db:c95:e24:M	OPCAO	Hã... tá.
+db:c95:e25:D	FALA:Teacher	<wave>Por que está aqui? Você sabe o que fazer!<kgwait><br> Vá ao refeitório e recrute a equipe, pode crer!</wave>
+db:c95:e26:M	OPCAO	Certo.
+db:c95:e27:D	FALA:Teacher	<wave>Ah, que maravilha! Sim! É este mesmo, enfim!<kgwait><br>Montar esse show vai ser divertido sem fim!</wave>
+db:c95:e28:M	OPCAO	E agora?
+db:c95:e29:D	FALA:Teacher	<wave>Ah, que maravilha- espera-<kgwait>não, não é esse, não.<kgwait><br>Não gosto que desperdicem meu tempo, seu bobalhão!</wave>
+db:c95:e30:M	OPCAO	Calma aí.
+db:c95:e31:D	FALA:Teacher	<wave>Acho que não. Essa perda de tempo me dá agonia!<kgwait><br>Sabe como é difícil inventar essas rimas todo dia?!</wave>
+db:c95:e32:M	OPCAO	Hummmm...
+db:c95:e33:D	FALA:Teacher	<wave>Não vou mais tolerar esse desrespeito, nunca mais!<kgwait><br>Como castigo, contemple este alçapão secreto, rapaz!</wave>
+db:c95:e34:M	OPCAO	Ih, não.
+db:c95:e35:M	OPCAO	Quem era mesmo?
+db:c95:e36:D	FALA:Teacher	<wave>A menina malvada, o menino esquisito, o menino cego do corredor!<kgwait><br>Vai ter que ser rápido se quiser pegar todos, por favor!</wave>
+db:c95:e37:D	FALA:Teacher	<wave>Ah, nenhum desses contos tem a coragem de que eu preciso!<kgwait><br>
+db:c95:e38:D	FALA:Teacher	<wave>Essa peça me deixou com vontade de mais romance e paixão!<kgwait><br>Acho que vou ler Preconceito e Orgulho, então!</wave>
+db:c95:e39:M	OPCAO	O Nugget está morrendo.
+db:c95:e40:D	FALA:Teacher	<wave>Sim. O pobre menino provavelmente não vai durar.<kgwait><br>Mas sejamos gratos pela atuação que ele soube dar!</wave>
+db:c95:e41:M	OPCAO	Dá pra salvar ele?
+db:c95:e42:D	FALA:Teacher	<wave>Se você me deixar ler em paz, eu prometo, sim,<kgwait><br>Digo qual refrigerante é a cura, enfim!</wave>
+db:c95:e43:M	OPCAO	Refrigerante?
+db:c95:e44:D	FALA:Teacher	<wave>Sim! Os refris! As cores! Atenção!<kgwait><br>Só um é o antídoto, os outros não!</wave>
+db:c95:e45:M	OPCAO	Qual deles?
+db:c95:e46:D	FALA:Teacher	<wave>Deixe-me ver se lembro bem, não quero errar.<kgwait><br>Era na segunda fileira. Verde ou branco, devo arriscar.</wave>
+db:c95:e47:M	OPCAO	Entendi.
+db:c95:e48:D	FALA:Teacher	<wave>Acho que o refrigerante está na segunda coluna, ali!<kgwait><br>Acho que é roxo, ou então azul anil.</wave>
+db:c95:e49:D	FALA:Teacher	<wave>Se quiser salvar o querido Romeu,<kgwait><br>Pegue a bebida da última coluna: é preta ou amarela, digo eu.</wave>
+db:c95:e50:D	FALA:Teacher	<wave>Se quiser que o Romeu não morra de vez,<kgwait><br>Pegue a bebida da fileira de cima: é laranja ou vermelha, é sua vez!</wave>
+db:c95:e51:M	OPCAO	Vai lá, então.
+db:c95:e52:D	FALA:Teacher	<wave>Pensei que eu tinha dito pra me deixar ler!<kgwait><br>Por que está aqui? O que mais quer saber?!</wave>
+db:c95:e53:M	OPCAO	Qual era o refri?
+db:c95:e54:M	OPCAO	Deixa pra lá.
+db:c95:e55:D	FALA:Teacher	<wave>Deixe-me ver se lembro bem, não quero errar.<kgwait><br>Era na segunda fileira. Verde ou branco, devo arriscar.</wave>
+db:c95:e56:D	FALA:Teacher	<wave>Acho que o refrigerante está na segunda coluna, ali!<kgwait><br>Acho que é roxo, ou então azul anil.</wave>
+db:c95:e57:D	FALA:Teacher	<wave>Se quiser salvar o querido Romeu,<kgwait><br>Pegue a bebida da última coluna: é preta ou amarela, digo eu.</wave>
+db:c95:e58:D	FALA:Teacher	<wave>Se quiser que o Romeu não morra de vez,<kgwait><br>Pegue a bebida da fileira de cima: é laranja ou vermelha, é sua vez!</wave>
+db:c95:e59:M	OPCAO	Entendi.
+db:c95:e60:D	FALA:Teacher	<wave>Preciso de romance, minha peça foi pro beleléu.<kgwait><br>Esta estante tem um Preconceito e Orgulho, juro pelo céu!</wave>
+db:c95:e61:M	OPCAO	Uma leitura e tanto.
+db:c95:e62:D	FALA:Teacher	<wave>Ah, a biblioteca. Os livros. As folhas sem par!<kgwait><br>Adoro almoçar aqui. Eu poderia aqui morar!</wave>
+db:c95:e63:M	OPCAO	Que bom pra você.
+db:c95:e64:M	OPCAO	Quer fazer outra peça?
+db:c95:e65:D	FALA:Teacher	<wave>Sim, queria! Mas infelizmente não dá!<kgwait><br>O Regis está bravo com o estrago que fizemos lá!</wave>
+db:c95:e66:M	OPCAO	Estrago?
+db:c95:e67:D	FALA:Teacher	<wave>Com uns telhadistas nós vamos ter que lidar!<kgwait><br>Aquele pé de feijão atravessou o teto sem parar!
+db:c95:e68:M	OPCAO	Ah, é.
+db:c96:e1:D	FALA:Teacher	<wave>É divertido correr e brincar lá fora!<kgwait><br>Dá pra ir no balanço ou no escorregador agora!</wave>
+db:c96:e2:M	OPCAO	Que legal.
+db:c96:e3:D	FALA:Teacher	<wave>É o sinal! Você ouviu o som!<kgwait><br>O dia acabou! Hora de ir pra casa, que bom!</wave>
+db:c96:e4:M	OPCAO	(Ir para casa.)
+db:c96:e6:D	FALA:Teacher	<wave>Ai, não! Ela está convulsionando! Espumando no gramado!<kgwait><br>Alguém chame a enfermeira antes que ela vá pro outro lado!</wave>
+db:c96:e7:M	OPCAO	Eu posso ir.
+db:c96:e8:D	FALA:Teacher	<wave>Depressa, ai, depressa! Chame a enfermeira, já!<kgwait><br>Ela está muito mal! Acho que não vai durar!
+db:c96:e9:M	OPCAO	Tô indo.
+db:c96:e10:D	FALA:Teacher	<wave>Já recrutou o pessoal pra peça, pra nós?<kgwait><br>Estou tentando montar O Mágico de Oz!</wave>
+db:c96:e11:M	OPCAO	Sim!
+db:c96:e12:M	OPCAO	Ainda não.
+db:c96:e13:D	FALA:Teacher	<wave>Ah, que esplêndido, meu nerdzinho teatral!<kgwait><br>Agora só falta alguém pra ser o Mágico, afinal!</wave>
+db:c96:e14:M	OPCAO	Quem pode fazer?
+db:c96:e15:D	FALA:Teacher	<wave>Alguém mais velho e sábio, que saiba o que diz.<kgwait><br>Mas nada óbvio! Escondido, sem mostrar o nariz!</wave> 
+db:c96:e16:M	OPCAO	Vou dar um jeito.
+db:c96:e17:D	FALA:Teacher	<wave>Como vai indo? Quais as novidades?<kgwait><br>Já achou quem faça o Mágico, de verdade?
+db:c96:e18:M	OPCAO	Achei.
+db:c96:e19:M	OPCAO	Ainda não.
+db:c96:e20:D	FALA:Teacher	<wave>Ah, que esplêndido! Estou cheia de alegria!<kgwait><br>Agora me diga onde ele ou ela estaria?</wave>
+db:c96:e21:M	OPCAO	Ela está no banheiro.
+db:c96:e22:D	FALA:Teacher	<wave>Sim, estamos! Prontos pra começar!<kgwait><br>Leve seus amigos pra estrada de tijolos amarelos sem demorar!</wave>
+db:c96:e23:M	OPCAO	(Começar a peça.)
+db:c96:e25:M	OPCAO	Que pesado.
+db:c96:e26:D	FALA:Teacher	<wave>Venha cá, querida! O mais rápido que puder!<kgwait><br>Você vai ser um ótimo Homem de Lata sem coração, se quiser!</wave>
+db:c96:e28:D	FALA:Teacher	<wave>Ah, que tolice! A menina não aguentou.<kgwait><br>Mas pelo menos um bom adubo pra grama ela virou!</wave>
+db:c96:e29:D	FALA:Teacher	<wave>Ah, que horror! Tanto sangue e morte!<kgwait><br>Minha produção é mais amaldiçoada que Macbeth, que falta de sorte!</wave>
+db:c96:e30:D	FALA:Teacher	<wave>Com a maioria dos meus atores espalhada pelo chão<kgwait><br>Acho que não dá mais pra montar a peça, não.
+db:c96:e31:M	OPCAO	Droga.
+db:c96:e32:D	FALA:Teacher	<wave>Parece que ela chegou bem na hora certa.<kgwait><br>O antídoto deve funcionar, e ela vai ficar esperta!</wave>
+db:c96:e33:M	OPCAO	Que bom... eu acho.
+db:c96:e34:D	FALA:Teacher	<wave>Ela ganhou as flores, então vai se juntar a nós!<kgwait><br>Só falta alguém pra ser o verdadeiro Mágico de Oz!
+db:c96:e35:D	FALA:Teacher	<wave>Pra achar nosso mágico, que escondido está...<kgwait><br>Fique à vontade pra olhar lá dentro, vá!</wave>
+db:c96:e36:M	OPCAO	Legal.
+db:c96:e37:M	OPCAO	Quem eu tenho que chamar?
+db:c96:e38:D	FALA:Teacher	<wave>O elenco que usamos na última peça, já!<kgwait><br>Eu começaria pela menina das flores. Vá buscá-la! Vá!</wave>
+db:c96:e39:M	OPCAO	Vou buscar ela.
+db:c96:e40:D	FALA:Teacher	<wave>Depois chame nosso amigo cego, e quando ele vier pra cá,<kgwait><br>Se eu não estiver ocupada, a gente vai conversar!</wave>
+db:c96:e41:M	OPCAO	Entendi.
+db:c96:e42:D	FALA:Teacher	<wave>Um mágico de banheiro! Que divertido e engraçado!<kgwait><br>Mal posso esperar pra ver o papel dela interpretado!</wave>
+db:c96:e43:M	OPCAO	Vamos começar, então?
+db:c96:e45:D	FALA:Teacher	<wave>Austin, como ousa! Assim eu vou ter um treco!<kgwait><br>Chega de jogar pedra!<kgwait> Desce daí já, moleque!</wave>
+db:c96:e46:D	FALA:Austin	Ah, poxa! Ela parece bem brava. Não quero descer aí.
+db:c96:e47:M	OPCAO	Boa sorte com isso.
+db:c96:e48:D	FALA:Teacher	<wave>Não posso deixar você descer, lamento informar!<kgwait><br>Não até o Austin sair do forte e pra cá voltar!</wave>
+db:c96:e49:M	OPCAO	Hummm... tá.
+db:c96:e50:D	FALA:Teacher	<wave>Parem! Sem briga! Eu insisto!<kgwait><br>Cada um com as mãos pra si! Parem com isto!</wave>
+db:c96:e52:D	FALA:Teacher	<wave>Chega! Separem-se agora!<kgwait><br>Vocês dois resolvam isso! Não me importa como, sem demora!
+db:c96:e53:D	FALA:Janitor	Engraçado você dizer isso!<kgwait> Eu ia mesmo levar o pivete de cabelo roxo lá na frente pra conhecer a Linda.
+db:c96:e54:D	FALA:Teacher	<wave>Sim, se isso der fim a essa confusão!<kgwait><br>Saiam da minha frente. É a melhor opção!</wave>
+db:c96:e55:D	FALA:Janitor	Hehehe.<kgwait> Pode deixar. Vem, seu vagabundo violeta!<kgwait> Pega sua pedra e vamos!
+db:c96:e56:D	FALA:Austin	*Suspiro* Tá, tá.
+db:c96:e57:D	FALA:Davey	Vocês dois são monstros!<kgwait> Vocês não vão se safar dessa!
+db:c96:e59:D	FALA:Teacher	<wave>Vá brincar. Divirta-se. Aliás, pra completar...<kgwait><br>Aproveite a vida enquanto seu coração ainda está no lugar.
+db:c96:e60:M	OPCAO	Pode deixar.
+db:c96:e61:D	FALA:Teacher	<wave>Ei! Você tem Sala de Estudos! Volte pra dentro!<kgwait><br>Só criança boazinha brinca lá fora, eu lamento!
+db:c96:e62:M	OPCAO	Ah, poxa.
+db:c96:e63:D	FALA:Teacher	<wave>Que bom que você se afastou daquele pestinha quebra-vidraça!<kgwait><br>Quando ele descer, vai conhecer o Criador, de graça!</wave>
+db:c96:e64:M	OPCAO	Coitado do Austin.
+db:c96:e65:D	FALA:Teacher	<wave>Ei! Você não devia estar lá dentro!<kgwait><br>O que está escondendo aí, nesse momento?</wave>
+db:c96:e66:M	OPCAO	Hã... nada.
+db:c96:e67:D	FALA:Teacher	<wave>Bom, não faça de novo! Agora vá brincar e passear!<kgwait><br>Ainda tem um tempinho antes de pra casa voltar!</wave>
+db:c96:e68:M	OPCAO	(Ir brincar.)
+db:c96:e69:M	OPCAO	(Ir passear.)
+db:c96:e70:M	OPCAO	Que bom... eu acho.
+db:c96:e71:D	FALA:Teacher	<wave>Obrigada por tirar um tempo pra salvar o dia.<kgwait><br>Ainda sobrou um tempinho, então vá brincar com alegria!</wave>
+db:c96:e72:M	OPCAO	(Ir brincar.)
+db:c96:e73:D	FALA:Teacher	<wave>Ai, que horror! Nosso Homem de Lata expirou!<kgwait><br>Era pra você salvá-lo! Você já era! Te demito, acabou!</wave>
+db:c96:e74:M	OPCAO	Eu não arranquei os olhos dele!
+db:c96:e75:D	FALA:Teacher	<wave>Não, mas mesmo assim, eu queria tanto minha peça, então...<kgwait><br>Se ele não tem salvação, você vai pro buraco no chão!</wave>
+db:c96:e76:M	OPCAO	Que buraco?
+db:c97:e56:D	FALA:Teacher	<wave>Bom dia a todos! Tenho uma notícia pra contar!<kgwait><br>Alguns alunos novos vão uma peça apresentar!</wave>
+db:c97:e57:D	FALA:Teacher	<wave>Agora tragam a folha de inscrição!<kgwait><br> Espero que esteja completa, então!</wave>
+db:c97:e58:M	OPCAO	(Entregar a folha.)
+db:c97:e59:D	FALA:Teacher	<wave>*Suspiro* Ai, ai. O que temos aqui, então?<kgwait><br>Achei que eu tinha deixado bem clara a explicação.</wave>
+db:c97:e60:D	FALA:Teacher	<wave>Precisamos de três assinaturas. Não duas e nem quatro.<kgwait><br>Infelizmente agora não dá mais pra fazer o teatro.
+db:c97:e61:M	OPCAO	Que pena.
+db:c97:e62:D	FALA:Teacher	<wave>Oba! Que alegria! Que coisa legal!<kgwait><br>As três assinaturas na folha, afinal!</wave>
+db:c97:e63:D	FALA:Teacher	<wave>Quem se inscreveu, venha pra cá, pode vir!<kgwait><br>Rapidinho! É hora do Rei Lear!
+db:c97:e65:D	FALA:Felix	Um momento, sua menestrel extravagante de saias. Prometeram-me uma coroa.
+db:c97:e66:D	FALA:Cindy	Quê?! Ele ganha uma coroa?! Então eu quero um buquê! A atriz principal sempre ganha um buquê na noite de estreia!
+db:c97:e67:D	FALA:Nugget	O Nugget queria mais gosma.
+db:c97:e68:D	FALA:Teacher	<wave>Quantas exigências! Não tenho coragem, não.<kgwait><br>O que houve com atuar pela arte, de coração?!</wave>
+db:c97:e69:D	FALA:Felix	A arte não paga as contas. Sem nossas exigências atendidas, nada de peça.
+db:c97:e70:D	FALA:Teacher	<wave>Muito bem, vamos ver o que dá pra fazer.<kgwait><br>Meu contrarregra acha coroa, buquê e gosma, pode crer!</wave>
+db:c97:e71:M	OPCAO	Acho?
+db:c97:e72:D	FALA:Teacher	<wave>Sim, você! Vai salvar minha peça, você!<kgwait><br>Mas se precisar de ajuda, é só me dizer!</wave>
+db:c97:e73:M	OPCAO	(Ir buscar essas coisas.)
+db:c97:e74:D	FALA:Teacher	<wave>Esses atores metidos, como gostam de provocar!<kgwait><br>Por favor, diga que conseguiu o que eles querem ganhar!</wave>
+db:c97:e75:M	OPCAO	Onde eu consigo a coroa?
+db:c97:e76:M	OPCAO	Onde eu consigo o buquê?
+db:c97:e77:M	OPCAO	Onde eu consigo a gosma?
+db:c97:e78:D	FALA:Teacher	<wave>Aquela coroa boba, que bagunça, que agonia.<kgwait><br>Brigam pra ser o rei do recreio todo dia!</wave>
+db:c97:e79:D	FALA:Teacher	<wave>Quem costuma pegá-la na hora é o Davey, que é esperto.<kgwait><br>Então vá falar com ele, quem sabe? Talvez dê certo.</wave>
+db:c97:e80:M	OPCAO	Ainda estou vendo isso.
+db:c97:e81:M	OPCAO	Entendi.
+db:c97:e82:D	FALA:Teacher	<wave>Aquela gosma nojenta está em todo lugar!<kgwait><br>Mas acho que no banheiro é o mais perto que vai achar!</wave>

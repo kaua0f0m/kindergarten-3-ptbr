@@ -1,0 +1,100 @@
+db:c278:e10:D	FALA:Principal	Você vai pagar por isso. Nem que seja a última coisa que eu faça, você vai pagar.
+db:c278:e11:D	FALA:Regis	Adeus, velho amigo.
+db:c278:e13:D	FALA:Regis	Certo, Kevin. Temos que ir. Vou te soltar. Lembra como isso funciona. 
+db:c278:e14:D	FALA:Regis	<kgwait>Mas que-?!<kgwait> Como você passou pelo meu tubo-escorregador supersecreto?
+db:c278:e15:M	OPCAO	Eu tinha o controle.
+db:c278:e16:D	FALA:Regis	*Bah!* Não importa. Ainda bem que eu ainda estava aqui. Se você tivesse caído um pouco mais tarde, ia estar correndo pelo laboratório todo.
+db:c278:e17:M	OPCAO	Ia ser divertido.
+db:c278:e18:D	FALA:Regis	Sim, ia mesmo. Pena pra você.
+db:c278:e19:M	OPCAO	Que pena.
+db:c278:e21:D	FALA:Computer	Carregando piso elétrico--<kgwait>50%.
+db:c278:e22:D	FALA:Computer	Carregando piso elétrico -- 100%. Ativando piso elétrico.
+db:c278:e23:M	OPCAO	Tô sentindo um formigamento.
+db:c278:e24:D	FALA:Regis	O que está acontecendo aqui?!<kgwait> Por que tem tanta atividade sendo detectada na jaula do Kevin-?!
+db:c278:e25:D	FALA:Regis	Oh!<kgwait> O que é isso?<kgwait> Kevin, você fez amiguinhos novos?
+db:c278:e26:D	FALA:Lily	Como você pôde fazer isso com ele?! Você é um monstro!
+db:c278:e27:D	FALA:Regis	Discordo. E agora que tenho a Alice de volta, posso me dar ao luxo de deixar o Kevin para trás.
+db:c278:e28:D	FALA:Lily	Deixar ele para trás?<kgwait> Como assim-
+db:c278:e29:D	FALA:Regis	Ativar B1p-Bup!
+db:c278:e30:D	FALA:Computer	Bipbup ativado.
+db:c278:e31:D	FALA:Regis	Adeus.
+db:c278:e32:M	OPCAO	Tchau.
+db:c320:e2:D	FALA:Regis	Ora, ora, ora.<kgwait> Vejam só o que temos aqui.<kgwait> Você andou muito ocupado.
+db:c320:e3:D	FALA:Lily	É!<kgwait> Ocupado tentando te impedir e salvar o Kevin!
+db:c320:e4:D	FALA:Regis	Pois é aqui que a sua intromissão acaba! Vou dar um jeito de passar por essa trava biométrica boba do computador, e aí vou levar o Kevin para um lugar mais seguro. Prepare-se para morrer!
+db:c320:e5:M	OPCAO	Tenho perguntas.
+db:c320:e6:M	OPCAO	Vamos nessa.
+db:c320:e7:D	FALA:Regis	Hã, quê? Quer dizer... <kgwait>Estou prestes a te matar. Acho que você pode morrer com um pouco de contexto.
+db:c320:e8:D	FALA:Regis	Bipbup! Disparar laser!
+db:c320:e9:D	FALA:Computer	Alvo adquirido. Laser carregado.
+db:c320:e11:M	OPCAO	Do que se trata tudo isso?
+db:c320:e12:D	FALA:Regis	Esta escola foi projetada para escanear as crianças atrás de um gene de mutação da gosma quando elas descem pelo escorregador. Depois a gente despacha os espécimes capturados para servirem de experimento.
+db:c320:e13:M	OPCAO	O que o Kevin tem de especial?
+db:c320:e14:D	FALA:Regis	Ora, olha só pra ele!<kgwait> Ele sofreu uma mutação muito maior e mais forte que qualquer outra criança que a gente capturou.
+db:c320:e15:M	OPCAO	O outro diretor sabia disso?
+db:c320:e16:D	FALA:Regis	Ha ha ha!<kgwait> Aquele homem simplório. Ele queria ajudar as crianças com o gene da gosma, mas mutar elas é muito melhor.
+db:c320:e17:M	OPCAO	Pra onde vai mandar o Kevin?
+db:c320:e18:D	FALA:Regis	Tem uma rede complexa de túneis que liga muitas escolas primárias da região. Eu ia mandar ele lá pra baixo e deixar que ELA cuidasse dele.
+db:c320:e19:M	OPCAO	Quem é 'ELA'?
+db:c320:e20:D	FALA:Regis	Não é da sua conta. Você nunca vai conhecer ela, mas o Kevin vai.
+db:c320:e21:M	OPCAO	Tô de boa. Vamos nessa.
+db:c320:e22:M	OPCAO	Que arma enorme é essa?
+db:c320:e23:D	FALA:Regis	Ah, essa velharia?<kgwait> A gente criou ela pra brincar de buscar a bolinha com o Booboo.<kgwait> Engraçado como essas coisas acontecem.
+db:c320:e24:D	FALA:Computer	ERRO! ADVERSÁRIO ALADO ATACANDO AUTÔMATO! ERRO! ERRO!
+db:c320:e26:D	FALA:Regis	Ai!<kgwait> Pássaro idiota! Robô idiota!<kgwait> Grrrr!<kgwait> Pelo jeito vou ter que fazer isso eu mesmo!<kgwait> Come essa bala de canhão!
+db:c320:e27:D	FALA:Nugget	Quem o Nugget deve mandar agora?! O Coelhinho?! O Booboo?! O Guppy?! O Nugget não quer morrer!
+db:c320:e28:M	OPCAO	Manda o Booboo!
+db:c320:e29:M	OPCAO	Manda o Coelhinho!
+db:c320:e30:M	OPCAO	Manda o Guppy!
+db:c320:e31:D	FALA:Nugget	Booboo!<kgwait> O Nugget pede que você pegue a bola!
+db:c320:e33:D	FALA:Regis	Ai! Cachorro mau!<kgwait> Xô! Droga!<kgwait> Sabe quanto tempo essa coisa idiota leva pra recarregar?!
+db:c320:e34:M	OPCAO	Então você tá vulnerável?
+db:c320:e35:D	FALA:Regis	Rá! Até parece!<kgwait> Computador!<kgwait> Ativar sistema de defesa de mísseis!
+db:c320:e36:D	FALA:Computer	Mísseis ativados. Alvo adquirido.
+db:c320:e37:D	FALA:Nugget	Quem o Nugget pode mandar para cuidar dos mísseis?! O Nugget não quer explodir!
+db:c320:e38:M	OPCAO	Manda o Coelhinho!
+db:c320:e39:M	OPCAO	Manda o Guppy!
+db:c320:e40:D	FALA:Nugget	Coelhinho!<kgwait> Impeça os mísseis de explodirem o Nugget e os amigos dele!
+db:c320:e42:D	FALA:Regis	Ih.<kgwait> Eu não contava com os mísseis falhando. Hã... <kgwait>Acho melhor eu recarregar este canhão. Me deem um segundinho, por favor.
+db:c320:e43:D	FALA:Nugget	O homem diretor de mentira está distraído!  O Guppy implora por um propósito!
+db:c320:e44:M	OPCAO	Manda o Guppy!
+db:c320:e45:D	FALA:Nugget	Avante, Guppy! Avante e triunfe!
+db:c320:e48:M	OPCAO	A gente é muito resistente.
+db:c320:e49:D	FALA:Lily	É!<kgwait> A gente não vai parar até salvar o Kevin!
+db:c320:e50:D	FALA:Regis	É o que veremos!<kgwait> Tenho uma última bala de canhão e vocês ficaram sem amiguinhos animais!
+db:c320:e52:D	FALA:Davey	É aí que você se engana, seu babaca! Você matou meu pai!
+db:c320:e53:D	FALA:Regis	Ah, ótimo. Bom, parece que esta bala de canhão é pra você, Davey.<kgwait> Eu tinha a impressão de que ia ter que fazer isso uma hora.
+db:c320:e54:D	FALA:Lily	Espera!<kgwait> O Davey tem os mesmos genes do pai! Ele pode ativar o computador! Ele não pode morrer! A gente tem que fazer alguma coisa!
+db:c320:e55:M	OPCAO	Vou pensar em algo.
+db:c320:e56:D	FALA:Regis	Uf!<kgwait> Vocês tão me batendo com peixe?! Sério?! Chegamos a esse ponto?! Que coisa mais idiota! Vocês já deviam estar todos mortos!
+db:c320:e57:D	FALA:Regis	Uf!<kgwait> Agora vocês tão me batendo com peixe?! Sério?! Ainda bem que este míssil vai matar todos vocês.
+db:c320:e58:M	OPCAO	Ih, não.
+db:c320:e60:D	FALA:Regis	Mas que-?!<kgwait> Ei! Não! Minha arma!
+db:c320:e62:D	FALA:Davey	Tá bom. Se você tem certeza.<kgwait> Só toma cuidado.<kgwait> Não posso perder você também.
+db:c320:e63:D	FALA:Regis	Ah, qual é! A gente pode chegar num acordo! Eu não ia atirar em você de verdade!<kgwait> Tá tudo cer-
+db:c320:e64:D	FALA:Regis	<size=100>AAAAAAAAHHHHHH!!!</size>
+db:c320:e67:D	FALA:Computer	Peixe detectado. Avaliação de ameaça: IRRELEVANTE. DISPARANDO LASER.
+db:c320:e68:M	OPCAO	Ih, não.
+db:c320:e69:D	FALA:Nugget	Coelhinho!<kgwait> O Nugget pede que você impeça o homem diretor de mentira de atirar na gente!
+db:c320:e71:D	FALA:Regis	Ah, não vai mesmo!<kgwait> Eu sei como lidar com esse coelho idiota!
+db:c320:e73:D	FALA:Regis	Agora vocês, pirralhos podres!<kgwait> KABUUUM!!
+db:c320:e74:M	OPCAO	Ih, não.
+db:c320:e75:D	FALA:Regis	Uf!<kgwait> Agora vocês tão jogando peixe?! Que falta de educação!
+db:c320:e76:M	OPCAO	Você vai atirar na gente.
+db:c320:e77:D	FALA:Regis	É, mas pelo menos o seu cadáver não vai feder a peixe! Credo!<kgwait> KABUUUM!!
+db:c320:e78:M	OPCAO	Ih, não.
+db:c320:e79:D	FALA:Nugget	Nobre Guppy!<kgwait> O Nugget pede que você impeça o homem diretor de mentira de atirar na gente!
+db:c320:e81:D	FALA:Nugget	Avante, nobre Guppy! Avante e pare o míssil!
+db:c320:e83:D	FALA:Regis	Você achou mesmo que um peixe ia bastar pra parar o meu lança-mísseis?
+db:c320:e84:M	OPCAO	Pensando bem... não.
+db:c320:e85:D	FALA:Regis	Acertou. DISPARAR MÍSSIL!<kgwait> KABUUUM!!
+db:c320:e86:M	OPCAO	Ih, não.
+db:c320:e87:D	FALA:Regis	Manda um oi pro seu pai por mim, Davey.
+db:c320:e88:D	FALA:Davey	<size=100>OI, PAI!</size>
+db:c320:e89:D	FALA:Regis	KABUUUM!!
+db:c320:e91:M	OPCAO	Não manda o Guppy!
+db:c320:e92:D	FALA:Nugget	Sim! O Nugget não vai mandar-!<kgwait> Espera. O Nugget está confuso. Por que o Nugget não deve mandar o Guppy?
+db:c320:e93:D	FALA:Regis	Porque isso me dá tempo de terminar de recarregar!<kgwait> KABUUUM!!
+db:c320:e94:M	OPCAO	Opa.
+db:c350:e1:D	FALA:Regis	Ei!<kgwait> Tô te vendo aí atrás!<kgwait> Ou vai pra enfermaria ou cai fora!
+db:c350:e2:M	OPCAO	Tá bom.

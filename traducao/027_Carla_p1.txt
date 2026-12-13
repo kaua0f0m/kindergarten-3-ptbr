@@ -1,0 +1,200 @@
+db:c22:e1:D	FALA:Carla	Tanto a fazer... e tão pouco tempo.
+db:c22:e2:M	OPCAO	Vou deixar ela com o que quer que esteja fazendo.
+db:c22:e3:M	OPCAO	O que você está tramando?
+db:c22:e4:D	FALA:Carla	Não sei se você reparou, garoto, mas estamos numa escola nova! Quer dizer que eu preciso restabelecer uns... atalhos, se é que você me entende.
+db:c22:e5:M	OPCAO	Atalhos?
+db:c22:e6:D	FALA:Carla	É! Deve ter um monte de caminhos secretos entre as salas que os adultos nem conhecem.
+db:c22:e7:M	OPCAO	Viu algum por perto?
+db:c22:e8:M	OPCAO	Divirta-se com isso.
+db:c22:e9:D	FALA:Carla	Tá vendo aquele garoto ali? A versão punk do gordinho da nossa última escola? 
+db:c22:e10:M	OPCAO	O que tem ele?
+db:c22:e11:D	FALA:Carla	Acho que ele quer quebrar uma janela. Isso pode ser bem útil pra passar pela moça cantarolante que vigia a porta.
+db:c22:e12:M	OPCAO	Parece um plano.
+db:c22:e13:M	OPCAO	Isso não é bem um plano.
+db:c22:e14:D	FALA:Carla	Nem tudo precisa de laser, bomba e robô, seu bobo. Às vezes uma pedra no lugar certo é tudo que você precisa.
+db:c22:e15:D	FALA:Carla	Com certeza é bem mais simples que as coisas que a gente fez ontem.
+db:c22:e16:M	OPCAO	Justo.
+db:c22:e17:M	OPCAO	Padrão baixo, hein.
+db:c22:e18:D	FALA:Carla	Vai convencer ele a quebrar a janela enquanto eu distraio a professora pra ela não ver.
+db:c22:e19:M	OPCAO	Tá bom.
+db:c22:e21:D	FALA:Carla	...Então você tá dizendo que tem um sistema de dutos de ar? Por acaso teria um duto num lugar fácil de chegar, tipo...<kgwait>sei lá...<kgwait> o banheiro?
+db:c22:e22:D	FALA:Teacher	<wave>Sim, é verdade! Tem um duto pro ar passar!<kgwait><br>Mas que suspeito. Por que quer saber? Pode falar!</wave>
+db:c22:e23:D	FALA:Carla	Por nada. Só tô interessada no meu novo lugar de aprendizado, só isso.
+db:c22:e25:M	OPCAO	Que diferença faz se ela vir?
+db:c22:e26:M	OPCAO	Me dá um segundo.
+db:c22:e28:D	FALA:Carla	Porque se ela vir, não vai deixar a gente passar por uma janela quebrada. Dã.
+db:c22:e29:D	FALA:Carla	Tá, mas anda logo. Quero isso feito antes de o sinal tocar.
+db:c22:e30:M	OPCAO	Claro.
+db:c22:e31:D	FALA:Carla	Ótimo. Você já sabe como é, garoto. Seja rápido. Não vou prender a atenção dela por muito tempo.
+db:c22:e32:M	OPCAO	Entendido.
+db:c22:e33:D	FALA:Carla	Pronto pra convencer aquele garoto a quebrar aquela janela?<kgwait> Eu seguro a atenção da professora enquanto isso.
+db:c22:e35:D	FALA:Carla	Não dá pra não reparar que a janela não está quebrada.
+db:c22:e36:M	OPCAO	Que olho bom.
+db:c22:e37:D	FALA:Carla	É, valeu.<kgwait> Pelo visto, o que eu não tenho é olho bom pra escolher parceiro de atalho.<kgwait> Some daqui.
+db:c22:e38:M	OPCAO	Sumir daqui.
+db:c22:e39:D	FALA:Carla	Some daqui, garoto. Você já estragou tudo hoje.
+db:c22:e40:M	OPCAO	Droga.
+db:c22:e41:D	FALA:Carla	Bom trabalho, garoto! Vamos lá conferir.
+db:c22:e42:M	OPCAO	Vamos.
+db:c22:e43:D	FALA:Carla	Droga!<kgwait> O Stevie está bem ali! Você tem que entrar lá e distrair ele pra eu conseguir entrar no banheiro.
+db:c22:e45:M	OPCAO	Deixa comigo.
+db:c22:e46:M	OPCAO	O banheiro?
+db:c22:e47:D	FALA:Carla	É!<kgwait> A professora disse que tem um duto de ventilação lá. Vou ver se consigo entrar no sistema de dutos pra achar atalhos!
+db:c22:e48:D	FALA:Carla	E aí? Conseguiu? Todos os dutos estão abertos?
+db:c22:e49:M	OPCAO	Feito e bem feito.
+db:c22:e50:M	OPCAO	Hummm... não.
+db:c22:e51:D	FALA:Carla	Mandou bem, parceiro!<kgwait> Isso é demais! Eu sabia que podia confiar em você!
+db:c22:e52:M	OPCAO	Sou muito confiável.
+db:c22:e53:D	FALA:Carla	Tá, tá.<kgwait> Toma uma coisa pra você. Fiz um mapa de todos os dutos. Deve te ajudar a andar por eles.
+db:c22:e54:M	OPCAO	Maneiro.
+db:c22:e55:D	FALA:Carla	É. Hehe. Acho que vou topar com você lá dentro.<kgwait> A gente se vê, garoto.
+db:c22:e56:M	OPCAO	A gente se vê.
+db:c22:e57:D	FALA:Carla	Ah. Nossa, achei que você tinha conseguido.<kgwait> Belo tropeço na linha de chegada, garoto.
+db:c22:e58:M	OPCAO	Foi por pouco.
+db:c22:e59:D	FALA:Carla	É, bom, "por pouco" não serve no meu ramo.<kgwait> Me devolve minha chave de fenda e some daqui.
+db:c22:e60:M	OPCAO	(Sumir daqui.)
+db:c22:e61:M	OPCAO	Viu algum por perto?
+db:c22:e62:D	FALA:Carla	Vi, mas a gente não vai fazer isso na demo. Fica com a professora, garoto.
+db:c22:e63:M	OPCAO	Tá bom.
+db:c22:e64:M	OPCAO	Quer atuar numa peça?
+db:c22:e65:D	FALA:Carla	*Pff*<kgwait> Até parece.<kgwait> Nem morta eu faço uma peça.
+db:c22:e66:M	OPCAO	Um simples 'não' já bastava.
+db:c22:e67:M	OPCAO	A pedra acertou aquela menina.
+db:c22:e68:D	FALA:Carla	Ah. Droga!<kgwait> Menino não faz nada direito!<kgwait> A gente devia tirar ela do caminho antes de ele jogar a pedra da próxima vez.
+db:c22:e69:M	OPCAO	Boa ideia.
+db:c22:e70:D	FALA:Carla	A gente tenta de novo amanhã, garoto.
+db:c22:e71:M	OPCAO	Tá bom.
+db:c22:e72:D	FALA:Carla	Droga. Lá se vai o plano.
+db:c22:e73:M	OPCAO	Que plano?
+db:c22:e74:M	OPCAO	(Ir embora.)
+db:c22:e75:D	FALA:Carla	Eu ia tentar passar escondida pela janela depois que aquele garoto quebrasse, mas o Stevie está bloqueando.
+db:c22:e76:M	OPCAO	Droga.
+db:c22:e77:M	OPCAO	Quer ajudar com um jardim?
+db:c22:e78:D	FALA:Carla	Nem pensar. Estas mãos são só para operações de contrabando.
+db:c22:e79:M	OPCAO	Justo.
+db:c22:e81:M	OPCAO	Me dá um minuto.
+db:c81:e2:D	FALA:Carla	É tão alto lá em cima...<kgwait> Como eu abro aquilo?
+db:c81:e3:M	OPCAO	Do que você está falando?
+db:c81:e4:M	OPCAO	(Deixar ela resmungar sozinha.)
+db:c81:e5:D	FALA:Carla	Interessante...
+db:c81:e7:D	FALA:Carla	Nada. Só fazendo planos. Cuida da sua vida, garoto.
+db:c81:e8:M	OPCAO	(Cuidar da minha vida.)
+db:c81:e9:D	FALA:Carla	EI, você!<kgwait> Aqui em cima!
+db:c81:e11:D	FALA:Carla	Ainda bem que você me ouviu!<kgwait> Tô meio enrascada.
+db:c81:e12:M	OPCAO	O que houve?
+db:c81:e13:D	FALA:Carla	A única saída desses dutos é por onde eu entrei, e tem alguém lá agora... <kgwait>fazendo suas necessidades, se é que você me entende.
+db:c81:e14:M	OPCAO	E o que eu faço?
+db:c81:e15:D	FALA:Carla	Você vai usar minha chave de fenda pra abrir isso.<kgwait> A gente precisa de um jeito de você subir aqui pra me tirar. 
+db:c81:e16:M	OPCAO	É bem alto.
+db:c81:e17:D	FALA:Carla	É, mas ouvi dizer que a professora gosta de montar peças!<kgwait> Vai ver ela tem uma escada ou um cenário que a gente possa montar?
+db:c81:e18:M	OPCAO	Entendido.
+db:c81:e19:D	FALA:Carla	E se você puder se apressar...<kgwait> Tá começando a feder.
+db:c81:e20:M	OPCAO	(Correr.)
+db:c81:e21:D	FALA:Carla	Bom trabalho, garoto!<kgwait> Esse atalho vai ser muito útil nos próximos dias!
+db:c81:e22:M	OPCAO	Fico feliz em ajudar.
+db:c81:e23:D	FALA:Carla	Vamos descer daqui.
+db:c81:e24:M	OPCAO	Boa ideia.
+db:c81:e25:D	FALA:Carla	Onde você estava?!
+db:c81:e26:M	OPCAO	Por aí.
+db:c81:e27:D	FALA:Carla	Não onde eu precisava de você!
+db:c81:e28:M	OPCAO	Parece um problema seu.
+db:c81:e29:D	FALA:Carla	É. Acho que é problema MEU.<kgwait> Pelo jeito vou ter que fazer tudo EU MESMA.<kgwait> ME deixa em paz.
+db:c81:e30:M	OPCAO	Tá bom. Credo.
+db:c81:e31:D	FALA:Carla	Não me incomoda mais, garoto. Pelo jeito não dá pra contar com você.
+db:c81:e32:M	OPCAO	Pelo jeito.
+db:c81:e33:D	FALA:Carla	Lá-lá-lá. Que tempo bom hoje. Nada de doido acontecendo aqui. Nada de robôs assassinos. Não tô vendo nada.
+db:c81:e34:M	OPCAO	Quê?
+db:c81:e35:D	FALA:Carla	Olha, garoto, depois de tudo que a gente enfrentou na última escola, eu só finjo que não vejo nada robótico e assassino.
+db:c81:e36:M	OPCAO	Justo.
+db:c81:e38:D	FALA:Carla	Caramba, garoto.<kgwait> Você fez parecer fácil. Cadê essa energia com a Penny ontem?
+db:c81:e39:M	OPCAO	É meio complicado.
+db:c81:e40:D	FALA:Carla	O Stevie sempre estraga meus planos.<kgwait> Amanhã a gente começa mais cedo.
+db:c81:e41:M	OPCAO	Parece bom.
+db:c81:e42:D	FALA:Carla	Andar por este lugar vai ser moleza.<kgwait> Um sistema de dutos inteiro, todo aberto. Com o que mais uma garota poderia sonhar?
+db:c81:e43:M	OPCAO	Um pônei?
+db:c81:e44:D	FALA:Carla	Bom, é.<kgwait> Um pônei seria ótimo, mas dutos ficam num segundo lugar bem de perto.
+db:c81:e45:M	OPCAO	Eu também.
+db:c82:e3:D	FALA:Carla	Ei, garoto! Eu queria mesmo te ver.
+db:c82:e4:M	OPCAO	Queria?
+db:c82:e21:D	FALA:Carla	Ei, garoto. Queria que você tivesse vindo antes. Eu tinha bolado um plano bem interessante, mas acho que vai ficar pra outra vez.
+db:c82:e22:M	OPCAO	Que pena.
+db:c82:e31:M	OPCAO	Que legal. Tchau.
+db:c82:e50:D	FALA:Carla	Vi a professora te dar uma coisinha depois que todo mundo saiu. Era um cartão da biblioteca, né?
+db:c82:e51:M	OPCAO	É.
+db:c82:e52:D	FALA:Carla	Legal. Vou te propor um trato. O cartão da biblioteca por uma distração pra você sair daqui. Que tal?
+db:c82:e53:M	OPCAO	Fechado.
+db:c82:e54:M	OPCAO	Nada feito.
+db:c82:e55:D	FALA:Carla	Azar o seu. Me avisa se mudar de ideia.
+db:c82:e56:M	OPCAO	Justo.
+db:c82:e57:D	FALA:Carla	Demais! Não vou devolver, então termina de usar antes de me dar.
+db:c82:e58:M	OPCAO	Aqui está.
+db:c82:e59:M	OPCAO	Me dá um minuto.
+db:c82:e60:D	FALA:Carla	Trato é trato. Vou distrair a Applegate um pouquinho. Boa sorte com o que você estiver fazendo.
+db:c82:e61:M	OPCAO	Valeu!
+db:c82:e62:D	FALA:Carla	Na hora certa. Pronto pra abrir mais uns dutos?
+db:c82:e63:M	OPCAO	Pode apostar.
+db:c82:e64:M	OPCAO	Ainda não.
+db:c82:e65:D	FALA:Carla	Ótimo. Temos muito que fazer, então presta atenção.<kgwait> Faltam abrir mais quatro dutos.<kgwait> Tem um aqui, na enfermaria, na biblioteca e no depósito do zelador.
+db:c82:e66:M	OPCAO	Como você sabe disso?
+db:c82:e67:D	FALA:Carla	Passei um tempo engatinhando lá em cima. Acho que consegui mapear direitinho os dois sistemas de dutos.
+db:c82:e68:M	OPCAO	Por onde a gente começa?
+db:c82:e69:D	FALA:Carla	Vou distrair a Applegate pra você.<kgwait> Enquanto ela não estiver olhando, abre o duto atrás dela e sai daqui antes que te vejam.
+db:c82:e70:M	OPCAO	E depois?
+db:c82:e71:D	FALA:Carla	Caso você não tenha reparado, o Nugget não está aqui. Ele deve estar na sala ainda, com as pernas quebradas.
+db:c82:e72:M	OPCAO	Deve estar.
+db:c82:e73:D	FALA:Carla	Se você contar pra enfermeira que ele se machucou, ela vai ter que sair pra ajudar ele, e o duto da sala dela vai ficar sem vigia!
+db:c82:e74:M	OPCAO	Aaaaah.
+db:c82:e75:D	FALA:Carla	Só abre esse duto, e a gente se preocupa com os outros dois na Sala de Estudos.
+db:c82:e76:M	OPCAO	Por mim tudo bem.
+db:c82:e77:D	FALA:Carla	Pronto pra fazer isso?
+db:c82:e78:D	FALA:Carla	Tá bom. Quando estiver pronto, eu distraio ela.
+db:c82:e79:M	OPCAO	Estou pronto.
+db:c82:e80:M	OPCAO	Ainda não.
+db:c82:e81:D	FALA:Carla	Tá bom. Boa sorte!
+db:c82:e82:M	OPCAO	Pra você também.
+db:c82:e83:D	FALA:Carla	Desculpa. Pode me dizer as opções de novo?<kgwait> Com toda essa comida nova, fica tão difícil decidir!
+db:c82:e84:D	FALA:Applegate_Lunch	Claro, claro.<kgwait> Até parece que eu tenho coisa melhor pra fazer.
+db:c82:e86:M	OPCAO	Dois sistemas?
+db:c82:e87:D	FALA:Carla	É! Pelo que eu vi, tem um sistema que liga o refeitório, a sala de aula e o banheiro. O outro liga a biblioteca, a enfermaria e o depósito do zelador.
+db:c82:e88:D	FALA:Carla	Cara! Que raios foi isso?!
+db:c82:e89:M	OPCAO	Ah, oi, Carla.
+db:c82:e90:D	FALA:Carla	Nem vem!<kgwait> Você me largou lá em cima naquele duto fedido! Qual é a sua?!
+db:c82:e91:M	OPCAO	Fiz o meu melhor.
+db:c82:e92:D	FALA:Carla	Seu 'melhor' é uma piada. Me devolve minha chave de fenda.<kgwait> Some daqui.
+db:c82:e93:M	OPCAO	Tá bom.
+db:c82:e94:D	FALA:Carla	Ah, não, nem pensar.<kgwait> Você já me largou num duto fedido a manhã toda.<kgwait> Cansei de você.
+db:c82:e95:M	OPCAO	Que seja, Carla.
+db:c82:e96:M	OPCAO	Preciso de ajuda com o Stevie.
+db:c82:e97:D	FALA:Carla	Ahã.<kgwait> E o que eu ganho com isso?
+db:c82:e98:M	OPCAO	O que você quer?
+db:c82:e99:D	FALA:Carla	Vi a professora te dar um cartão da biblioteca depois daquele showzinho de manhã. Pode começar com isso.
+db:c82:e100:M	OPCAO	Beleza. Fechado.
+db:c82:e101:D	FALA:Carla	Opa, opa, opa. Não é só isso.
+db:c82:e102:M	OPCAO	O que mais?
+db:c82:e103:D	FALA:Carla	Vi que ela também te deu um passe do corredor. Quero ele também.
+db:c82:e104:M	OPCAO	Não está mais comigo.
+db:c82:e105:D	FALA:Carla	Então é melhor ir achar.<kgwait> O cartão e o passe pra eu tirar o Stevie do caminho.
+db:c82:e106:M	OPCAO	Já volto.
+db:c82:e107:D	FALA:Carla	E aí, como está esse passe?
+db:c82:e108:M	OPCAO	Ainda estou vendo isso.
+db:c82:e109:M	OPCAO	Consegui.
+db:c82:e110:D	FALA:Carla	Excelente.<kgwait> Trato é trato.
+db:c82:e111:M	OPCAO	Ótimo.
+db:c82:e112:D	FALA:Carla	Ei, Stevie!<kgwait> Você já sabe como é.
+db:c82:e113:D	FALA:Stevie	Hoje não, por favor, Carla.
+db:c82:e114:D	FALA:Carla	É, infelizmente pra você, é hoje com certeza.
+db:c82:e115:D	FALA:Stevie	Eu não vou sair daqui! E também não vou correr atrás de você!<kgwait> Eu só tenho que bloquear esta por-
+db:c82:e117:D	FALA:Stevie	<size=100>AAAAAHHHH!!!</size>
+db:c82:e118:D	FALA:Stevie	Devolve isso!<kgwait> Eu preciso disso pra monitorar o corredor!
+db:c82:e120:D	FALA:Carla	Pronto.<kgwait> Acho que ele não vai-<kgwait> Acho que ele não CONSEGUE mais te incomodar.
+db:c82:e121:M	OPCAO	Hã, valeu.
+db:c82:e122:D	FALA:Carla	É, não tô me sentindo muito bem com isso.<kgwait> Toma a muleta dele, caso queira fazer alguma coisa com ela.
+db:c82:e123:M	OPCAO	Talvez eu faça.
+db:c82:e124:D	FALA:Carla	Foi um prazer fazer negócio com você.
+db:c82:e125:M	OPCAO	É sempre, Carla.
+db:c82:e126:M	OPCAO	Não muito.
+db:c82:e127:M	OPCAO	Nem pensar.
+db:c82:e128:D	FALA:Carla	Tá bom. Boa sorte achando outro jeito de passar por ele.
+db:c82:e129:M	OPCAO	Valeu.
+db:c82:e130:D	FALA:Carla	Qual é, Stevie!<kgwait> Não tem ninguém aqui! Me deixa passar!
+db:c82:e131:D	FALA:Stevie	Não!<kgwait> Não me importa se liberaram a escola mais cedo! Eu ainda estou em serviço e me mandaram vigiar esta porta, então é isso que eu vou fazer!

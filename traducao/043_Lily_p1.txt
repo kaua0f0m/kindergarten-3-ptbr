@@ -1,0 +1,200 @@
+db:c84:e2:D	FALA:Lily	Mas você não entende!<kgwait> Estão capturando crianças e fazendo experiências nelas!<kgwait> A gente tem que-
+db:c84:e3:D	FALA:Teacher	<wave>Eu não tenho que fazer nada! Que desânimo me dá!<kgwait><br>Matou aula o dia inteiro, pra Sala de Estudos já!</wave>
+db:c84:e4:D	FALA:Lily	Eu não matei aula por diversão! Eu estava-<kgwait> Isso rimou?<kgwait> Deixa pra lá. Só me deixa-
+db:c84:e5:D	FALA:Teacher	<wave>Não vou deixar nada! Pra dentro, sem demora!<kgwait><br>Se não me escutar, eu tenho um treco agora!</wave>
+db:c84:e6:D	FALA:Lily	*Argh!*<kgwait> Tá bom!
+db:c84:e7:D	FALA:Lily	Oi, Nugget. *Aham*<kgwait> Você consegue, Alice!<kgwait> Vai salvar o Kevin!
+db:c84:e9:D	FALA:Nugget	Olá, linda Lily.
+db:c84:e12:D	FALA:Lily	Bom trabalho!<kgwait> Vocês vão pra aula pra não se meterem em encrenca.<kgwait> Vejam se conseguem escapar e me encontrar na sala do Scippio.
+db:c84:e13:D	FALA:Nugget	Nugget aguarda ansioso o reencontro com a linda Lily.
+db:c84:e14:D	FALA:Lily	Certo...<kgwait> Todo mundo sabe o plano-
+db:c84:e15:M	OPCAO	Até mais.
+db:c84:e16:D	FALA:Nugget	O Passarinho diz que temos meros instantes antes que ele remova nossos intestinos à moda de Prometeu.
+db:c84:e17:D	FALA:Lily	Então vamos dar o fora daqui, caramba!<kgwait> Vejo vocês daqui a pouco.
+db:c84:e19:D	FALA:Lily	Pega aquela pá pro Nugget. Só temos até o sinal tocar pra ele cavar esse buraco!
+db:c84:e20:M	OPCAO	Peguei.
+db:c84:e21:D	FALA:Lily	Ótimo. Vai entregar pra ele, pra ele começar a trabalhar.
+db:c84:e22:M	OPCAO	Ah, é.
+db:c84:e23:M	OPCAO	Certo. Certo.
+db:c84:e24:D	FALA:Lily	Entrega essa pá pro Nugget pra ele começar a trabalhar.
+db:c84:e25:M	OPCAO	Entreguei.
+db:c84:e26:D	FALA:Lily	Então agora precisamos dos nuggets.<kgwait> Ele falou alguma coisa sobre o pássaro levar você até eles, seja lá o que isso quer dizer.
+db:c84:e27:M	OPCAO	Ah, é.
+db:c84:e28:M	OPCAO	Hmmm...
+db:c84:e29:D	FALA:Lily	O Nugget disse alguma coisa sobre o pássaro saber dos nuggets.
+db:c84:e30:D	FALA:Lily	A gente se encontra lá embaixo, garoto!
+db:c84:e32:M	OPCAO	Ele diz que não dá tempo.
+db:c84:e33:D	FALA:Lily	Espera... <kgwait>por que você demorou tanto pra pegar a pá?
+db:c84:e34:M	OPCAO	Coisas.
+db:c84:e35:D	FALA:Lily	Droga, garoto!<kgwait> Já estava apertado! Se o Nugget não cavar aquela caverna antes do sinal tocar, a gente não salva o Kevin!
+db:c84:e36:M	OPCAO	E agora?
+db:c84:e37:D	FALA:Lily	Agora... <kgwait>a gente tenta de novo amanhã. Vamos fazer melhor.<kgwait> Vamos fazer do jeito certo.
+db:c84:e38:M	OPCAO	Justo.
+db:c84:e39:D	FALA:Lily	Acho que vou só esperar aqui até o sinal tocar. Não confio em ninguém que rima com tanto entusiasmo.
+db:c84:e40:M	OPCAO	Boa ideia.
+db:c84:e41:D	FALA:Lily	Tá todo mundo bem aqui fora?<kgwait> Ouvi um monte de coisa. Achei que alguém já tinha virado ração de cachorro.
+db:c84:e42:D	FALA:Nugget	Está resolvido, linda Lily. Nugget e o amigo cura-gosma do Nugget salvaram o pobre cachorrinho, o passarinho, o peixinho e os coelhinhos.
+db:c84:e43:D	FALA:Lily	Uau.<kgwait> Que ótimo!<kgwait> Vocês sabem alguma coisa do Kevin?
+db:c84:e44:D	FALA:Nugget	Nugget ouve o Kevin debaixo da escola. O jacaré amigável vai nos levar até ele.
+db:c84:e45:D	FALA:Lily	Hmmm... <kgwait>tá. Seja lá o que isso quer dizer.
+db:c84:e46:D	FALA:Nugget	Todo mundo siga o Nugget até o jacaré amigável!
+db:c84:e47:M	OPCAO	(Seguir o Nugget.)
+db:c277:e2:D	FALA:Lily	Mas que-?!<kgwait>Você não devia estar aqui!<kgwait> Os coelhos deviam ter te barrado!
+db:c277:e3:D	FALA:Lily	Ah, oi!<kgwait> Que bom que você veio!<kgwait> Estamos tentando bolar um plano pra lidar com aquele monstro e entrar no laboratório secreto.
+db:c277:e4:D	FALA:Alice	É!<kgwait> Tenho quase certeza de que o escorregador leva pra lá.
+db:c277:e5:D	FALA:Lily	E eu tenho certeza de que ele captura crianças conforme a reação delas à gosma!
+db:c277:e6:M	OPCAO	De explodir a cabeça.
+db:c277:e7:D	FALA:Lily	Então ele vai capturar a Alice, mas não eu, já que aquilo me deixa doente.
+db:c277:e8:M	OPCAO	Eu também.
+db:c277:e9:D	FALA:Lily	O Regis tem um controlinho que deixa ele comandar o escorregador. Vamos precisar de um pra descer lá.
+db:c277:e10:M	OPCAO	Isto aqui?
+db:c277:e11:D	FALA:Lily	Sim!<kgwait> Ah, isso é perfeito!<kgwait> Você sempre dá conta dos meus planinhos!
+db:c277:e12:M	OPCAO	É um dom.
+db:c277:e13:D	FALA:Alice	Então agora só falta lidar com aquele negócio de cachorro monstro. 
+db:c277:e14:M	OPCAO	Atropelei ele com um cortador de grama.
+db:c277:e15:D	FALA:Alice	Então tá seguro?<kgwait> É a nossa chance!<kgwait> Vamos!
+db:c277:e16:M	OPCAO	Logo atrás de você.
+db:c277:e17:D	FALA:Lily	Então é só disso que você precisa?<kgwait> Uma pá e uns nuggets?
+db:c277:e18:D	FALA:Nugget	Sim, linda Lily. Nugget vai cavar para você uma linda Caverna do Nugget... <kgwait>do Amor.
+db:c277:e19:D	FALA:Lily	Nugget...<kgwait> Foco. Agora precisamos descobrir-
+db:c277:e20:D	FALA:Nugget	Ah, olá, amigo tira-gosma do Nugget.
+db:c277:e21:D	FALA:Lily	Você não pode ficar aqui-<kgwait> Ah... <kgwait>é você! Bom, acho que você pode ajudar. Você sempre dá conta pra mim.
+db:c277:e22:M	OPCAO	Sou muito confiável.
+db:c277:e23:D	FALA:Lily	Eu estava contando o plano pro Nugget. Ele vai cavar pra gente uma Caverna do Nugget até o laboratório secreto embaixo desta escola!
+db:c277:e24:M	OPCAO	Por quê?
+db:c277:e25:D	FALA:Lily	Acho que esta escola é especializada em escanear crianças atrás de um certo "gene da gosma". Acabei de examinar o escorregador. Tem uma tecnologia esquisita nele. Tenho quase certeza de que é assim que eles fazem.
+db:c277:e26:M	OPCAO	...Por quê?
+db:c277:e27:D	FALA:Lily	Quando crianças com o gene são expostas à gosma e a um trauma, elas viram monstros!<kgwait> Acho que um dos alunos desta escola está no laboratório agora! Temos que salvar ele. 
+db:c277:e28:M	OPCAO	Entendi.
+db:c277:e29:D	FALA:Lily	O Nugget vai cavar até o laboratório, então vamos ter que achar nuggets e uma pá pra ele.
+db:c277:e30:M	OPCAO	Onde a gente acha isso?
+db:c277:e31:D	FALA:Lily	Agora, eu tô mais preocupada com o zelador maluco lá fora.
+db:c277:e32:M	OPCAO	É um zelador maluco diferente do de sempre.
+db:c277:e33:D	FALA:Lily	Haha. É.<kgwait> Precisamos nos livrar desse cara e me fazer ver um tal de Scippio. Alguma ideia?
+db:c277:e34:D	FALA:Nugget	Nugget tem uma ideia!<kgwait> Nugget ouviu coisas. Sussurros. A gosma fala.
+db:c277:e35:D	FALA:Lily	Não sei se eu gosto de ouvir isso, Nugget.
+db:c277:e36:D	FALA:Nugget	Confie no Nugget. Nugget sabe.
+db:c277:e37:D	FALA:Lily	Se você insiste. Vou ficar aqui até você se livrar dele.
+db:c277:e39:D	FALA:Lily	É melhor você ir com ele.<kgwait> Ele pode ser... <kgwait>pouco confiável.
+db:c277:e40:M	OPCAO	Tenho umas perguntas.
+db:c277:e41:M	OPCAO	Pode deixar.
+db:c277:e42:D	FALA:Lily	Ah, é. Acho que eu devia te pôr a par. O que você quer saber?
+db:c277:e43:M	OPCAO	Cadê o Billy?
+db:c277:e44:D	FALA:Lily	Ele está comandando uma operação em outra escola. A gente espera se encontrar de novo amanhã.
+db:c277:e45:M	OPCAO	Você precisa ver o Scippio?
+db:c277:e46:D	FALA:Lily	É. O Billy achou uns papéis no laboratório ontem com esse nome.<kgwait> O Billy me disse pra falar com ele, mas pelo jeito isso é pedir demais.
+db:c277:e47:M	OPCAO	O que você quer do laboratório?
+db:c277:e48:D	FALA:Lily	Segundo uns papéis que achamos ontem, a Alice foi uma das duas crianças capturadas aqui.<kgwait> O outro, o Kevin, provavelmente ainda está lá embaixo. Precisamos salvar ele.
+db:c277:e49:M	OPCAO	Vou ajudar o Nugget.
+db:c277:e50:D	FALA:Lily	Boa ideia. Esse tal de Regis só quer a mim, então você pode sair tranquilo e ajudar o Nugget a se livrar dele.
+db:c277:e51:M	OPCAO	Entendido.
+db:c277:e52:M	OPCAO	Onde isso estaria?
+db:c277:e53:D	FALA:Lily	Meu palpite é que está escondido em algum lugar da diretoria, mas agora deve estar bem difícil de pegar.
+db:c277:e54:M	OPCAO	Droga.
+db:c277:e55:M	OPCAO	Eu cuido disso.
+db:c277:e56:D	FALA:Alice	Legal! Volta aqui quando aquele negócio sumir!
+db:c277:e57:M	OPCAO	Pode deixar.
+db:c277:e58:M	OPCAO	Eles tentaram...
+db:c277:e59:D	FALA:Lily	Ah, é você!<kgwait> Quanto tempo!
+db:c277:e60:M	OPCAO	Só faz um dia.
+db:c277:e61:D	FALA:Lily	Certo.<kgwait> É.<kgwait> É que foi uma semana doida. Parece mais tempo, sabe?
+db:c277:e62:M	OPCAO	Sei.
+db:c277:e63:D	FALA:Lily	Bom...<kgwait> sem querer ser grossa, mas eu não quero mesmo ninguém chamando atenção pro meu esconderijinho aqui.<kgwait> Por favor, sai escondido por onde você entrou.
+db:c277:e64:M	OPCAO	Tá bom, então.
+db:c277:e65:D	FALA:Lily	Não posso arriscar você me entregar.<kgwait> Sai daqui e tenta não ser visto!
+db:c277:e66:M	OPCAO	Vou tentar.
+db:c277:e68:D	FALA:Lily	Ah, oi de novo.<kgwait> Tomara que amanhã esse tal de Regis não fique tanto no meu pé.
+db:c277:e69:M	OPCAO	Tomara.
+db:c277:e70:D	FALA:Lily	Você pode tentar lidar com aquele negócio de cachorro, mas sem aquele controle não temos como entrar no laboratório.
+db:c277:e71:M	OPCAO	Droga.
+db:c277:e72:D	FALA:Lily	Você deu conta daquele cachorro maluco lá fora?
+db:c277:e73:D	FALA:Alice	Eu não quero mesmo ser comida.
+db:c291:e2:D	FALA:Lily	O Nugget deixou ele apavorado mesmo.<kgwait> Temos que fazer ele voltar a falar.
+db:c291:e3:M	OPCAO	Alguma ideia?
+db:c291:e4:D	FALA:Lily	Ele falou alguma coisa sobre jogar fora uma bebida de que gostava, mas não sei o que isso tem a ver.
+db:c291:e5:M	OPCAO	Vou pensar em algo.
+db:c291:e6:D	FALA:Lily	Tá. Consegui quase tudo que eu queria saber.<kgwait> O Billy vai ficar muito interessado em ouvir tudo isso.
+db:c291:e7:M	OPCAO	E agora?
+db:c291:e8:D	FALA:Lily	Agora a gente pega as coisas que o Nugget precisa pra Caverna do Nugget-
+db:c291:e9:D	FALA:Nugget	<size=100>DO AMOR!!</size>
+db:c291:e10:D	FALA:Lily	...Certo.<kgwait> Então só precisamos de nuggets e uma pá, né, Nugget?
+db:c291:e11:D	FALA:Nugget	Originalmente sim, mas os parâmetros da Caverna do Amor do Nugget mudaram ligeiramente.
+db:c291:e12:D	FALA:Lily	Do que mais você precisa?
+db:c291:e13:D	FALA:Nugget	Nugget precisa da cura que o homem do copinho de bico mencionou. Nugget não consegue cavar com uma garra.
+db:c291:e14:D	FALA:Lily	Que mais?
+db:c291:e15:D	FALA:Nugget	Nugget precisa que a linda Lily estrele com ele em Romeu e Julieta.
+db:c291:e16:D	FALA:Lily	Nugget...<kgwait> A gente não tem tempo pra isso, sério.
+db:c291:e17:D	FALA:Nugget	Mas se a linda Lily não fizer, Nugget vai pra Sala de Estudos e aí não vai poder cavar a Caverna do Amor do Nugget e aí Nugget vai morrer sozinho e aí-
+db:c291:e18:D	FALA:Lily	TÁ BOM!...<kgwait> Tá bom.<kgwait> Vamos fazer a peça.
+db:c291:e19:D	FALA:Nugget	Isso traz alegria ao Nugget.
+db:c291:e20:D	FALA:Lily	Você pode pegar a cura com a enfermeira? Vou falar com essa professora e ver se tem um jeito de escapar disso.
+db:c291:e21:M	OPCAO	Deixa comigo.
+db:c291:e22:D	FALA:Lily	<size=100>NUGGET, NÃO!!</size>
+db:c291:e23:D	FALA:Lily	O que aconteceu com ele?! Pra onde ele foi?!
+db:c291:e24:D	FALA:Scippio	Eu salvei a gente de um monstro assustador. Por favor, não leve para o lado pessoal.<kgwait> Agora, com licença, vou continuar tendo meu colapso nervoso.
+db:c291:e25:D	FALA:Lily	Droga!<kgwait> Agora tenho duas crianças pra salvar!<kgwait> Vamos precisar de reforços.
+db:c291:e26:M	OPCAO	Reforços?
+db:c291:e27:D	FALA:Lily	É, esse dia inteiro saiu do controle. Vou me encontrar com o Billy e a gente volta pra salvar todo mundo amanhã.
+db:c291:e28:M	OPCAO	Hã... tá.
+db:c291:e29:D	FALA:Lily	Se cuida, garoto. A gente se fala.
+db:c291:e30:M	OPCAO	Tchau.
+db:c291:e31:M	OPCAO	Foi muito sangue.
+db:c291:e32:D	FALA:Lily	É, mas é o Nugget. Ele já caiu de lugares mais altos e provavelmente já passou por coisa pior do que o que tem lá embaixo.
+db:c291:e33:M	OPCAO	E os seus reforços?
+db:c293:e2:D	FALA:Lily	Essa mulher é louca!<kgwait> De jeito nenhum que eu vou me esfaquear!
+db:c293:e3:D	FALA:Nugget	Mas aí Nugget vai pra Sala de Estudos,<kgwait> e aí Nugget não vai poder cavar a Caverna do Amor do Nugget,<kgwait> e aí Nugget vai ficar sozinho,<kgwait> e aí Nugget vai ter gatos demais e aí-
+db:c293:e4:D	FALA:Lily	Nugget!<kgwait> A gente dá um jeito! Relaxa!<kgwait> Tenho certeza de que dá pra fingir.
+db:c293:e5:M	OPCAO	Fingir?
+db:c293:e6:D	FALA:Lily	É!<kgwait> Com certeza dá pra arrumar sangue falso ou algo assim, mas vamos precisar rápido.
+db:c293:e7:M	OPCAO	Vou ver o que dá pra fazer.
+db:c293:e8:D	FALA:Lily	Ótimo! E Nugget, existe uma chance bem real de ela ter te dado veneno de verdade. NÃO beba. Só finge que bebe.
+db:c293:e9:D	FALA:Nugget	Nugget fará o seu melhor.
+db:c293:e10:D	FALA:Lily	Claro que vai. Vou passar minhas falas mais uma vez. Volta com um jeito de fingir minha morte.
+db:c293:e11:M	OPCAO	Tô nessa.
+db:c293:e12:D	FALA:Lily	"Ó, punhal feliz?"<kgwait> Nossa. E eu achando que eu tinha problemas.
+db:c293:e13:M	OPCAO	Você tem.
+db:c293:e14:D	FALA:Lily	É, mas pelo menos eu não vou me matar por causa de um menino que conheci quatro dias atrás.
+db:c293:e15:M	OPCAO	Esses adolescentes malucos.
+db:c293:e16:D	FALA:Lily	É. Acho que eu só quero ter cinco anos pra sempre.
+db:c293:e17:M	OPCAO	Eu também.
+db:c293:e18:D	FALA:Lily	Enfim... <kgwait>Tem alguma coisa pra me ajudar a fingir minha morte?
+db:c293:e19:M	OPCAO	Ketchup!
+db:c293:e20:D	FALA:Lily	É!<kgwait> Isso vai funcionar direitinho!<kgwait> Eu finjo que me esfaqueio, saio espirrando ketchup pra todo lado e me faço de morta um tempo! Ela não vai perceber a diferença!
+db:c293:e21:M	OPCAO	Assim espero.
+db:c293:e22:D	FALA:Lily	Acho que ela vai começar a peça.<kgwait> Deseja sorte pra gente.
+db:c293:e23:M	OPCAO	Arrasem lá.
+db:c293:e24:M	OPCAO	Ainda procurando.
+db:c293:e25:D	FALA:Lily	Tá, mas por favor, corre.<kgwait> Acho que ela vai começar a peça logo.
+db:c293:e26:M	OPCAO	Certo.
+db:c293:e27:D	FALA:Lily	Alguma sorte em fingir minha morte?
+db:c293:e28:M	OPCAO	Ainda não.
+db:c293:e29:D	FALA:Lily	Nossa, Nugget!<kgwait> Eu falei pra você não beber o veneno!
+db:c293:e30:D	FALA:Nugget	Nugget- *gugh*<kgwait> esqueceu quando beijou a linda Lily. Nugget não gosta deste *gugh*<kgwait> veneno. Normalmente Nugget não liga para veneno, mas este veneno dói muito no Nugget.
+db:c293:e31:D	FALA:Lily	Temos que fazer alguma coisa!<kgwait> Hmmm... <kgwait>você acha que a professora conta pra gente se tem um antídoto?
+db:c293:e32:M	OPCAO	Vale a tentativa.
+db:c293:e33:D	FALA:Lily	Tá. Vai falar com ela.<kgwait> Vou ver se a enfermeira tem alguma coisa.
+db:c293:e34:D	FALA:Lily	Tudo bem pra senhora, Ms. Applegate?
+db:c293:e35:D	FALA:Applegate_Lunch	Eu nem sabia que você ainda frequentava a escola.
+db:c293:e36:D	FALA:Lily	Ótimo. <kgwait>Não vai morrer na minha mão, Nugget. A gente volta já, já.
+db:c293:e37:D	FALA:Nugget	*gugh*<kgwait> Nugget vai aguentar pela linda Lily.
+db:c293:e39:D	FALA:Lily	<size=100>NUGGET!! VOCÊ ESTÁ VIVO!!</size>
+db:c293:e41:D	FALA:Lily	Eu fiquei tão preocupada!<kgwait> A enfermeira disse que só tinha cura pra flores azuis e pra cachorros que comeram chocolate!<kgwait> Achei que você já era!
+db:c293:e42:D	FALA:Nugget	Sim, Nugget está bem!<kgwait> O amigo tira-gosma do Nugget também é o amigo cura-veneno do Nugget!
+db:c293:e44:D	FALA:Nugget	<size=100>-DO AMOR!!</size>
+db:c293:e45:D	FALA:Lily	Uma Caverna do Amor do Nugget.<kgwait> Certo. Você consegue?
+db:c293:e46:D	FALA:Nugget	Nugget consegue cavar desde que tenha os nuggets e a pá!
+db:c293:e47:D	FALA:Lily	Isso!<kgwait> Tá!<kgwait> Vai dar tudo certo!<kgwait> Vou procurar um lugar pra cavar.<kgwait> Encontro vocês lá fora!
+db:c293:e48:M	OPCAO	Entendido.
+db:c293:e49:D	FALA:Lily	<size=100>NUGGET!!<kgwait> NÃÃÃÃÃO!!</size>
+db:c293:e51:D	FALA:Lily	Desculpa, Nugget.<kgwait> A enfermeira não tinha nada.<kgwait> Me desculpa mesmo, mesmo, mesmo.
+db:c293:e52:D	FALA:Nugget	Não chore, linda Lily.<kgwait> Nugget está indo para o grande nugget no céu.<kgwait> Nugget fica feliz que a última coisa que ele vê é a linda Lily.
+db:c293:e53:D	FALA:Lily	Adeus, Nugget.
+db:c293:e54:D	FALA:Nugget	Adeus, linda Lil-
+db:c293:e56:D	FALA:Lily	Tenho que sair daqui.<kgwait> O Billy vai saber o que fazer.
+db:c293:e58:M	OPCAO	Por que demorou tanto?
+db:c293:e59:D	FALA:Lily	Tive que passar escondida do tal de Regis pra chegar na enfermeira e aí dei de cara com aquela menina, a Alice, de ontem, no corredor. Foi estranho.
+db:c293:e60:M	OPCAO	Por quê?
+db:c293:e61:D	FALA:Lily	Ela parecia não lembrar de mim.<kgwait> Não sei o que foi aquilo. 
+db:c293:e62:M	OPCAO	Estranho.
+db:c293:e63:D	FALA:Lily	Enfim... <kgwait>Nugget, tá bem?<kgwait> Consegue cavar pra gente uma Caverna do Nugget-
+db:c293:e64:D	FALA:Lily	Então a gente não vai conseguir cavar aquela Caverna do Nugget...

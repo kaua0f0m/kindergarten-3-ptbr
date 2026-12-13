@@ -1,0 +1,200 @@
+db:c24:e1:D	FALA:Davey	Não se preocupa, Linda. Eu não vou deixar ele te machucar! 
+db:c24:e2:M	OPCAO	(Ir embora.)
+db:c24:e3:M	OPCAO	Quem tentou machucar a Linda?
+db:c24:e4:D	FALA:Davey	Foi aquele zelador da sua antiga escola. Ele tentou enfiar o esfregão no crânio da Linda, mas ela deu conta dele.
+db:c24:e6:D	FALA:Davey	Você não tá prestando atenção? Diretores de várias escolas primárias andam sequestrando crianças e fazendo experiências nelas.
+db:c24:e7:M	OPCAO	Ah. Isso.
+db:c24:e8:M	OPCAO	Quem é Linda?
+db:c24:e9:D	FALA:Davey	Ah, oi, garoto. Eu sou o Davey e essa é a Linda,<kgwait> a mascote DE VERDADE da escola. Não os patos idiotas. Meu pai sempre quis se livrar dela, mas agora ele sumiu, então pelo menos a gente pode ficar com ela.
+db:c24:e10:M	OPCAO	Você... você tá falando do jacaré?
+db:c24:e11:M	OPCAO	Seu pai sumiu?
+db:c24:e12:D	FALA:Davey	Dã! Ela não é a coisa mais legal?! Aposto que a gente é a única escola do condado com um jacaré de verdade!
+db:c24:e13:D	FALA:Davey	É. Tenho quase certeza que ele é do mal mesmo, então já vai tarde. Eu só preciso da Linda.
+db:c24:e14:M	OPCAO	Por que seu pai é do mal?
+db:c24:e77:D	FALA:Davey	É.<kgwait> ISSO.<kgwait> Agora deixa a gente em paz. Preciso ver se a Linda tá bem depois daquele ataque. 
+db:c24:e78:M	OPCAO	A gente devia proteger ela!
+db:c24:e79:D	FALA:Davey	É! A gente devia-<kgwait> Ei!<kgwait> Como eu sei que você não trabalha pra aquele zelador?
+db:c24:e80:M	OPCAO	Trabalhar pra ele?
+db:c24:e81:M	OPCAO	Com certeza não.
+db:c24:e82:D	FALA:Davey	É! Você pode ser um espião! Não confio em você! Prova que você não é espião!
+db:c24:e83:M	OPCAO	Como eu provo?
+db:c24:e84:D	FALA:Davey	Ah, é?<kgwait> Então prova!
+db:c24:e85:D	FALA:Davey	Vai defender a honra da Linda! Manda aquele zelador deixar ela em paz de uma vez!
+db:c24:e86:M	OPCAO	Tenho certeza que vai dar supercerto.
+db:c24:e89:D	FALA:Davey	Tá bom. Você definitivamente não é espião.
+db:c24:e90:M	OPCAO	Ah, é mesmo?
+db:c24:e91:D	FALA:Davey	É. Isso foi dedicação. A Linda ia adorar que você me ajudasse a matar aquele zelador.
+db:c24:e92:M	OPCAO	Esse é o plano?
+db:c24:e93:D	FALA:Davey	Isso. A Linda planejou tudo. Eu só preciso roubar o machado de incêndio da sala de aula.
+db:c24:e94:M	OPCAO	Ah, só isso?
+db:c24:e95:D	FALA:Davey	É. Segundo a Linda, o ponto fraco do zelador é levar uma machadada que racha a cabeça dele.
+db:c24:e96:M	OPCAO	Como a gente pega o machado?
+db:c24:e97:D	FALA:Davey	A gente precisa de uma cópia do Livro de Peças da Professora. Temos que encenar Chapeuzinho Vermelho. É a única que usa o machado.
+db:c24:e98:M	OPCAO	Tenho uma cópia.
+db:c24:e99:M	OPCAO	Como a gente consegue uma?
+db:c24:e100:D	FALA:Davey	Ela só dá cópia pras crianças que se dedicam às produções de teatro malucas dela. Vai ajudar ela e volta com ele amanhã.
+db:c24:e101:D	FALA:Davey	Uau, não acredito!<kgwait> Que demais! Não é à toa que a Linda escolheu você.
+db:c24:e102:M	OPCAO	É. Não é à toa.
+db:c24:e103:D	FALA:Davey	Tá, beleza. Vai dizer pra professora que você quer encenar aquela peça. A gente vai pegar aquele machado e salvar a Linda!
+db:c24:e104:M	OPCAO	Deixa comigo.
+db:c24:e106:D	FALA:Davey	Não falo com você até você defender a honra da Linda!<kgwait> Até lá, você é um espião!
+db:c24:e107:M	OPCAO	Tá bom, tá bom.
+db:c24:e109:D	FALA:Davey	E aí?<kgwait> A gente vai encenar a peça?
+db:c24:e110:M	OPCAO	Aham.
+db:c24:e111:M	OPCAO	Ainda não pedi.
+db:c24:e112:D	FALA:Davey	Qual é, garoto! Anda logo! A gente tem que encenar Chapeuzinho Vermelho pra eu pegar o machado! A vida da Linda depende disso!
+db:c24:e113:M	OPCAO	Deixa comigo.
+db:c24:e114:D	FALA:Davey	Demais! Quando ela chamar o elenco, eu me ofereço pra ser o lenhador.<kgwait> Você só precisa se concentrar em recrutar os outros personagens e arrumar o capuz.
+db:c24:e115:M	OPCAO	Que outros personagens?
+db:c24:e116:D	FALA:Davey	Bom, a gente precisa de uma Chapeuzinho Vermelho e de um lobo. Eu focaria em arrumar a Chapeuzinho, porque tem umas crianças aqui fora que podem topar o papel.
+db:c24:e117:M	OPCAO	Boa ideia.
+db:c24:e118:D	FALA:Davey	Ah, e mais uma coisa.<kgwait> A Linda dá isso pra quem ela considera amigo. Toma.
+db:c24:e119:M	OPCAO	O que é isso?
+db:c24:e120:D	FALA:Davey	Ela chama de Nuggets da Amizade. Tomara que seja útil pra você.
+db:c24:e121:M	OPCAO	Ah, acho que pode ser.
+db:c24:e123:M	OPCAO	Não diga!
+db:c24:e124:D	FALA:Davey	A Linda é bem esperta, então acho que ela tem razão.
+db:c24:e125:M	OPCAO	Ah, que pena.
+db:c24:e126:M	OPCAO	(Ir embora.)
+db:c24:e127:M	OPCAO	Boa sorte com isso.
+db:c24:e128:M	OPCAO	Faça isso.
+db:c24:e129:M	OPCAO	Não vou me dar o trabalho.
+db:c24:e130:D	FALA:Davey	Não dá nessa demo. Só a missão da professora funciona.
+db:c24:e131:M	OPCAO	Ah.
+db:c24:e132:M	OPCAO	Quer fazer uma peça?
+db:c24:e133:D	FALA:Davey	Vai ajudar a proteger a Linda?
+db:c24:e134:M	OPCAO	Quem é Linda?
+db:c24:e135:D	FALA:Davey	A linda jacaré bem na sua frente!<kgwait> Dã!
+db:c24:e136:M	OPCAO	Acho que uma peça não vai ajudar ela.
+db:c24:e137:D	FALA:Davey	Então eu não vou.
+db:c24:e138:M	OPCAO	Justo.
+db:c24:e139:M	OPCAO	Acho que uma peça não vai ajudar ela.
+db:c24:e140:D	FALA:Davey	Vamos, Linda!<kgwait> Volta!<kgwait> Por favor, volta!<kgwait> Escuta o som da minha voz!
+db:c24:e141:M	OPCAO	(Deixar ele trabalhar.)
+db:c24:e142:D	FALA:Davey	Acho que ela me ouviu!<kgwait> Vamos, Linda!<kgwait> Por favor!<kgwait> A gente precisa de você!
+db:c24:e144:D	FALA:Davey	Você veio!<kgwait> Obrigado, Linda!<kgwait> Eu vou poder ver meu pai de novo!
+db:c24:e145:D	FALA:Davey	Beleza, garoto!<kgwait> Você tá pronto-
+db:c24:e146:D	FALA:Davey	Ah. Nossa...<kgwait> Tem um monte de vocês.
+db:c24:e147:M	OPCAO	Isso é um problema?
+db:c24:e148:D	FALA:Davey	Hummm...<kgwait> Deixa eu perguntar.
+db:c24:e149:M	OPCAO	Faça isso.
+db:c24:e150:D	FALA:Davey	Entendi.<kgwait> É, parece justo.<kgwait> Valeu, Linda!
+db:c24:e151:D	FALA:Davey	Tá tudo certo. Vamos!
+db:c24:e152:M	OPCAO	Tá tudo certo?
+db:c24:e153:D	FALA:Davey	Hum...<kgwait> É. Ela disse que pega a parte dela depois.
+db:c24:e154:M	OPCAO	A parte dela?
+db:c24:e155:D	FALA:Davey	Escuta, garoto, se você quer fazer isso, essa é a nossa única opção. Agora vamos!
+db:c24:e156:M	OPCAO	Justo.
+db:c24:e157:D	FALA:Nugget	TODOS OS AMIGOS DO NUGGET, ANIMAIS E NÃO ANIMAIS! ENTREM EM MAIS UM ANIMAL!
+db:c24:e158:D	FALA:Lily	*Suspiro*<kgwait> O que eu faço pra salvar as crianças...
+db:c24:e160:D	FALA:Nugget	Booboo diz que ele e o Birdy vão descer pelo escorregador.
+db:c24:e161:M	OPCAO	Isso vai dar certo?
+db:c24:e162:D	FALA:Nugget	Sim. O escorregador detecta genes de gosma. Booboo e Birdy têm genes de gosma. Nugget e os amigos dele podem embarcar no jacaré. 
+db:c24:e163:M	OPCAO	(Embarcar.)
+db:c24:e164:M	OPCAO	Onde eu arrumo isso?
+db:c24:e165:D	FALA:Davey	Acho que eles guardam lençóis e toalhas extras em algum lugar do banheiro.<kgwait> Mas eles são brancos, então você vai ter que dar um jeito de deixar vermelho.
+db:c24:e167:D	FALA:Davey	Eu vou ser o lenhador. Foca nos outros personagens agora. Também não ia fazer mal arrumar um lençol pra eles vestirem.
+db:c24:e168:M	OPCAO	Deixa comigo.
+db:c24:e169:D	FALA:Davey	Você também devia tentar achar algum tipo de capuz.
+db:c24:e170:M	OPCAO	Vamos fazer Romeu e Julieta.
+db:c24:e171:D	FALA:Davey	Droga!<kgwait> Essa peça só usa veneno e faca!<kgwait> A gente nunca vai pegar aquele machado agora!
+db:c24:e172:M	OPCAO	Foi mal.
+db:c24:e173:D	FALA:Davey	Vou pensar em outra coisa.<kgwait> A gente se vê, garoto.
+db:c24:e174:M	OPCAO	Até mais.
+db:c24:e175:D	FALA:Davey	Romeu e Julieta.<kgwait> Que piada.<kgwait> A gente vai pensar em outra coisa, Linda.
+db:c24:e176:M	OPCAO	(Deixar ele resmungando sozinho.)
+db:c24:e177:M	OPCAO	Eu tô sangrando.
+db:c24:e178:D	FALA:Davey	É!<kgwait> É isso!<kgwait> A gente pode usar seu sangue pra deixar um lençol vermelho!
+db:c24:e179:M	OPCAO	Eca.
+db:c24:e180:D	FALA:Davey	São tempos desesperados, garoto. Não vai na enfermeira até ter aquele lençol.
+db:c24:e181:M	OPCAO	Eu sou amigo da Linda.
+db:c24:e182:D	FALA:Davey	Ah!<kgwait> Que demais!<kgwait> É bom saber que a Linda tem mais amigos por aqui além de mim.
+db:c24:e183:M	OPCAO	O que eu faço com isso?
+db:c24:e184:D	FALA:Davey	Você pode dar pra Linda comer e ela te leva pro covil secreto dela!<kgwait> Faz tempo que eu não vou, mas é um cantinho legal.
+db:c24:e185:M	OPCAO	Bom saber.
+db:c24:e186:M	OPCAO	É. Ainda bem.
+db:c24:e187:D	FALA:Davey	É bem legal a Linda confiar em mais alguém por aqui.
+db:c24:e188:M	OPCAO	É, sim.
+db:c67:e1:D	FALA:Davey	Patos idiotas. Agora que o papai sumiu, a gente pode começar a trocar eles por Lindinhas!
+db:c67:e2:M	OPCAO	Parece divertido.
+db:c67:e3:M	OPCAO	Isso parece idiota.
+db:c67:e4:D	FALA:Davey	É, vai ser! Eu fiz esses enfeites de mesa de jacaré pra substituir os patos!
+db:c67:e5:M	OPCAO	Boa ideia.
+db:c67:e7:D	FALA:Davey	Bom trabalho me ajudando a tirar aquele machado da caixa.<kgwait> Agora a gente só precisa pegar ele antes que o zelador dê fim no corpo dela.
+db:c67:e8:M	OPCAO	Como a gente faz isso?
+db:c67:e9:D	FALA:Davey	Ele deve estar arrastando ela pro poço que abre na diretoria. A gente tem que impedir antes que ele jogue ela lá dentro.
+db:c67:e10:M	OPCAO	Tá bom.
+db:c67:e11:D	FALA:Davey	O módulo de controle do alçapão fica no depósito do zelador, mas a gente vai precisar de algo afiado pra cortar os fios.
+db:c67:e12:M	OPCAO	Alguma ideia?
+db:c67:e13:D	FALA:Davey	Hummm...<kgwait> Já sei!<kgwait> A enfermeira tem um bisturi! É perfeito!
+db:c67:e14:M	OPCAO	Vamos pegar.
+db:c67:e15:D	FALA:Davey	Eu finjo que tô doente pra distrair ela enquanto você entra pelo duto de ventilação e rouba!
+db:c67:e16:M	OPCAO	Parece um bom plano.
+db:c67:e17:D	FALA:Davey	Tá bom. Vou indo agora. Chega lá o mais rápido possível!
+db:c67:e18:M	OPCAO	Pode deixar.
+db:c67:e19:D	FALA:Davey	Ei, garoto!
+db:c67:e21:D	FALA:Davey	Parece que a gente não tem muito tempo!<kgwait> Volta pra aquele duto na biblioteca!
+db:c67:e22:M	OPCAO	Certo.
+db:c67:e23:M	OPCAO	O Stevie não me deixa passar.
+db:c67:e24:D	FALA:Davey	Ah, que saco!<kgwait> A gente tem que se livrar dele!
+db:c67:e25:M	OPCAO	Como?
+db:c67:e26:D	FALA:Davey	E eu lá vou saber?<kgwait> Você conhece ele há mais tempo que eu!<kgwait> Não tem ninguém da sua outra escola que consiga se livrar dele?
+db:c67:e27:M	OPCAO	Talvez tenha.
+db:c67:e28:D	FALA:Davey	O que aconteceu?!<kgwait> Cadê você?!
+db:c67:e29:M	OPCAO	Meio que esqueci.
+db:c67:e30:D	FALA:Davey	O sangue da Linda vai estar nas suas mãos! Acabou pra gente.
+db:c67:e31:M	OPCAO	Tchau, Davey.
+db:c67:e32:D	FALA:Davey	Você me decepcionou e, pior ainda, decepcionou a Linda.<kgwait> Vai embora!
+db:c67:e33:M	OPCAO	(Ir embora.)
+db:c67:e34:D	FALA:Davey	Ela tá condenada.
+db:c67:e35:M	OPCAO	Como assim?
+db:c67:e36:D	FALA:Davey	Você tá vendo um machado gigante?!<kgwait> É a única coisa que a Linda disse que pode matar ele!
+db:c67:e37:M	OPCAO	Ainda dá pra pegar.
+db:c67:e38:D	FALA:Davey	Não dá, não!<kgwait> Ele ainda tá acorrentado na sala de aula e a professora só me deixa pegar quando a gente faz uma peça! Acabou! A gente falhou! Vou ter que enfrentar aquele zelador do jeito antigo.
+db:c67:e39:M	OPCAO	Que pena.
+db:c67:e40:M	OPCAO	Cadê ele?
+db:c67:e41:D	FALA:Davey	A professora pôs ele de volta na parede e acorrentou. Agora não dá pra pegar!
+db:c67:e42:M	OPCAO	Então a gente falhou?
+db:c67:e43:D	FALA:Davey	É. Acho que vou ter que enfrentar aquele zelador do jeito antigo.
+db:c67:e44:D	FALA:Davey	Ms. Lovelett, minha barriga tá doendo muito e acho que se eu não sair agora mesmo eu vou VOMITAR!!
+db:c67:e45:D	FALA:Teacher	<wave>Minha nossa, que horror! Pode sair, vá voando!<kgwait><br>Vá à enfermeira antes de sair vomitando!</wave>
+db:c67:e46:D	FALA:Davey	Obrigado!!
+db:c90:e2:D	FALA:Davey	Ei, garoto! Vem cá.
+db:c90:e4:D	FALA:Davey	Isso não foi muito esperto.
+db:c90:e5:M	OPCAO	Como assim?
+db:c90:e6:D	FALA:Davey	Desafiar a Ms. Lovelett daquele jeito. Ela vai te destruir numa batalha de rap... <kgwait>a não ser que...
+db:c90:e7:M	OPCAO	Senão o quê?
+db:c90:e8:D	FALA:Davey	Bom...<kgwait>no começo do ano, ela era a SENHORA Rhinehart.
+db:c90:e9:M	OPCAO	Ela mudou de nome?
+db:c90:e10:D	FALA:Davey	Não!<kgwait> Bom...<kgwait>sim, mas ninguém deixa de ser SENHORA Fulano à toa. Algo aconteceu com o marido dela.
+db:c90:e11:M	OPCAO	O que aconteceu?
+db:c90:e12:D	FALA:Davey	Não sei, mas sei que ela tem um diário. Acho que ela esconde ele em algum lugar aqui dentro.
+db:c90:e13:M	OPCAO	Bom saber.
+db:c90:e14:M	OPCAO	Por que você tá me ajudando?
+db:c90:e15:D	FALA:Davey	Você só ouviu ela rimar por 5 minutos. Eu tô ouvindo isso há meses! Essa mulher é muito irritante!
+db:c90:e16:M	OPCAO	Valeu pela ajuda.
+db:c90:e17:D	FALA:Davey	E aí?<kgwait> Pegou o peixe?
+db:c90:e18:M	OPCAO	Aham.
+db:c90:e19:D	FALA:Davey	Demais! Valeu! A Linda vai amar ele!<kgwait> Trato é trato. Pega a coroa idiota.
+db:c90:e20:M	OPCAO	Valeu!
+db:c90:e21:M	OPCAO	Ainda não.
+db:c90:e22:D	FALA:Davey	Hehehe...<kgwait> Mal posso esperar pra te dar pra Linda, peixinho.
+db:c90:e23:M	OPCAO	(Ir embora.)
+db:c90:e24:D	FALA:Davey	Saudações, plebeu!<kgwait> Que assunto tendes com o Rei do Parquinho?
+db:c90:e25:M	OPCAO	Eu preciso dessa coroa.
+db:c90:e26:D	FALA:Davey	É mesmo?<kgwait> Que oferenda trazeis vós?
+db:c90:e27:M	OPCAO	O que você quer?
+db:c90:e28:D	FALA:Davey	Hmmmm...<kgwait> Talvez eu abra mão da minha coroa se me ajudardes a alimentar a Linda.
+db:c90:e29:M	OPCAO	Alimentar a Linda?
+db:c90:e30:D	FALA:Davey	É!<kgwait> Ela comeu todos os patos da escola, então eu tô tentando achar outras coisas pra ela comer.<kgwait> O peixe deve servir.
+db:c90:e31:M	OPCAO	Quer que eu roube o peixe?
+db:c90:e32:D	FALA:Davey	É! O peixe pela coroa! Mexa-se, plebeu!
+db:c90:e33:M	OPCAO	(Mexer-se.)
+db:c90:e34:M	OPCAO	Rei do Parquinho?
+db:c90:e35:D	FALA:Davey	É! Todo dia um de nós usa a coroa e vira rei!<kgwait> Quem é rei decide quais crianças podem subir pro topo do parquinho!
+db:c90:e36:M	OPCAO	Interessante.
+db:c90:e37:D	FALA:Davey	Ah, que saco!<kgwait> O vidro ainda tá tampando o machado!<kgwait> A gente tem que dar um jeito de quebrar!
+db:c90:e38:M	OPCAO	Vou ver o que dá pra fazer.
+db:c90:e39:D	FALA:Davey	Cara, essa coisa é pesada!<kgwait> Aquele lobo nem vai saber o que acertou ele!
+db:c90:e40:M	OPCAO	Acho que vai saber.
+db:c90:e50:D	FALA:Davey	Saudações, plebeus! Que assunto tendes com o Rei do Parquinho?

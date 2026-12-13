@@ -1,0 +1,64 @@
+db:c196:e96:M	OPCAO	Tenho o capuz vermelho.
+db:c196:e97:D	FALA:Teacher	<wave>Sinto muito, mas não, esse cobertor é branquinho!<kgwait><br>Deixe ele vermelho, e aí fica certinho!
+db:c196:e98:M	OPCAO	Ah.
+db:c196:e99:D	FALA:Teacher	<wave>Ah, que esplêndido! Eu sabia que você ia brilhar!<kgwait><br>Venha! Depressa! Leve à nossa estrela sem demorar!</wave>
+db:c196:e102:M	OPCAO	Pode deixar.
+db:c197:e1:D	FALA:Teacher	<wave>Com licença! Estou aqui, e pode soar severo,<kgwait><br>mas que mexam nas minhas coisas eu não tolero!</wave>
+db:c197:e2:M	OPCAO	Justo.
+db:c199:e19:D	FALA:Teacher	<wave>É o sinal! Hora de mastigar!<kgwait><br>Por favor, saiam para almoçar!</wave>
+db:c199:e20:M	OPCAO	(Ir almoçar.)
+db:c199:e104:D	FALA:Teacher	<wave>É o sinal! Em fila, saiam já!<kgwait><br>Menos você! Fique um pouco por cá.
+db:c199:e105:M	OPCAO	(Ficar um pouco.)
+db:c199:e106:D	FALA:Teacher	<wave>Ah, não! Que triste! O tempo voou.<kgwait><br>É hora do almoço. Pra peça, tempo não sobrou.</wave>
+db:c199:e107:M	OPCAO	(Ir almoçar.)
+db:c199:e108:M	OPCAO	(Ir almoçar.)
+db:c206:e91:D	FALA:Teacher	<wave>Ah, claro! Uma peça para mim e para você!<kgwait><br>Então me diga, jovem aluno, qual vamos fazer?
+db:c206:e92:M	OPCAO	Chapeuzinho Vermelho.
+db:c206:e93:D	FALA:Teacher	<wave>Eu adoro a história da doce Chapeuzinho.<kgwait><br>Só umas coisinhas antes de seguir o caminho.</wave>
+db:c206:e94:M	OPCAO	Quais são?
+db:c206:e95:D	FALA:Teacher	<wave>Precisamos de atores e adereços pra começar.<kgwait><br>Vou dizer os dois, pra você saber o que buscar.</wave>
+db:c206:e96:M	OPCAO	De que atores precisamos?
+db:c206:e97:M	OPCAO	De que adereços precisamos?
+db:c206:e98:D	FALA:Teacher	<wave>Um capuz vermelho, então um lençol ou cobertor.<kgwait><br>E também um machado! Que delícia, que amor!</wave>
+db:c206:e99:D	FALA:Teacher	<wave>Precisamos de alguém pra fazer a Chapeuzinho.<kgwait><br>Na história ela é loira, então uma criança loira fica certinho.</wave>
+db:c206:e100:M	OPCAO	Quem mais?
+db:c206:e101:D	FALA:Teacher	<wave>Precisamos de uma mulher grande, que come criança como ninguém.<kgwait><br>Ela fará o lobo disfarçado de vovó também!</wave>
+db:c206:e102:M	OPCAO	Mais alguém?
+db:c206:e103:D	FALA:Teacher	<wave>Só falta o lenhador pra equipe fechar.<kgwait><br>Qualquer um que topar o machado balançar!</wave>
+db:c206:e104:M	OPCAO	Vou começar.
+db:c206:e105:M	OPCAO	Como pego o machado?
+db:c206:e106:D	FALA:Teacher	<wave>Eu tiro as correntes quando a aula começar.<kgwait><br>Mas o vidro é você quem vai ter que quebrar!</wave>
+db:c206:e107:M	OPCAO	Cadê o lençol?
+db:c206:e108:D	FALA:Teacher	<wave>Ah, você acha um com certeza, seu tolinho inocente.<kgwait><br>Afinal, cobertores ajudam quem foi valente!</wave>
+db:c206:e109:D	FALA:Teacher	<wave>Uma peça? Agora? Sangrando nessa situação?<kgwait=1><br>Eu adoraria!<kgwait> Isso é que é dedicação!
+db:c206:e111:M	OPCAO	Deixa pra lá.
+db:c206:e112:M	OPCAO	Ah, que bom.
+db:c206:e115:M	OPCAO	Eu não sei ler.
+db:c206:e116:D	FALA:Teacher	<wave>Ah, que trágico! Confesso, que horror!<kgwait><br>Eu não sabia que você era analfabeto, meu amor!</wave>
+db:c206:e117:M	OPCAO	Eu tenho cinco anos.
+db:c206:e118:D	FALA:Teacher	<wave>Bem, este livro alguns alunos sabem de cor.<kgwait><br>Alguém pode querer. Vá olhar, é melhor!</wave>
+db:c206:e119:M	OPCAO	Hã. Tá bom.
+db:c208:e64:M	OPCAO	Cadê o Sr. Scippio?
+db:c208:e65:D	FALA:Teacher	<wave>Vou contar um conto de bebida e desvario. Ouça agora a história do Scippio!</wave>
+db:c208:e66:M	OPCAO	Continue.
+db:c208:e67:D	FALA:Teacher	<wave>Um bebum fracassado, um professor de araque,<kgwait> deixou criaturas levarem Alice e Kevin num ataque!</wave>
+db:c208:e68:D	FALA:Teacher	<wave>Sua mente não aguentou! Não estava à altura!<kgwait> Trancou a sala e jogou o cantil fora, que loucura!</wave>
+db:c208:e69:M	OPCAO	E depois?
+db:c208:e70:M	OPCAO	Posso ir ver ele?
+db:c208:e71:D	FALA:Teacher	<wave>Ah, não, eu não iria. Aquele homem é um tormento.<kgwait> Só a enfermeira visita ele no momento!</wave>
+db:c208:e72:M	OPCAO	Anotado.
+db:c258:e2:D	FALA:Teacher	<wave>O Sr. Huxley nunca contou que tinha um filho! Que mentira, que traição!<kgwait><br>É por isso que estou tão triste. É essa a razão! A razão!
+db:c258:e3:D	FALA:Scippio	Certo. Aham. Mas eu já te disse, não tenho bebida nenhuma. Larguei isso depois do que aconteceu com a Alice.
+db:c258:e4:D	FALA:Teacher	<wave>E eu nem te contei a pior parte!<kgwait><br>Ah, não aguento! Meu pobre coração se parte!</wave>
+db:c258:e5:D	FALA:Scippio	Acho que vou só deixar você desabafar.
+db:c258:e6:D	FALA:Teacher	<wave>Hoje é aniversário dele!<kgwait> Tínhamos encontro marcado!<kgwait><br>Mas agora temo que ele- ele- já tenha alguém ao lado!</wave>
+db:c258:e7:D	FALA:Scippio	É. Que barra. Sinto muito.<kgwait> Pode ir embora agora? Estou tentando ter meu próprio colapso nervoso.
+db:c258:e8:D	FALA:Teacher	<wave>Sim, acho que devo voltar aos meus alunos, com certeza.<kgwait><br>Terei que agir com a máxima prudência e esperteza!</wave>
+db:c258:e9:D	FALA:Teacher	<wave>Ei! O que faz aqui dentro?! Não pode ficar espionando!<kgwait><br>E não deve ficar ouvindo enquanto os adultos estão conversando!
+db:c258:e10:M	OPCAO	Foi mal.
+db:c258:e11:D	FALA:Teacher	<wave>Hora de voltar pra onde devemos estar.<kgwait><br>Mas você aprontou, então recreio não vai ganhar!</wave>
+db:c258:e12:M	OPCAO	Ótimo.
+db:c294:e1:D	FALA:Teacher	<wave>O que está fazendo? Duto não é pra brincar.<kgwait><br>Nada de se esgueirar. É aqui que você vai ficar!</wave>
+db:c294:e2:M	OPCAO	Tudo bem.
+db:c341:e1:D	FALA:Teacher	<wave>Com licença! Aí não é lugar pra você ir!<kgwait><br>Essa sala está fechada. Da janela, pode sair!</wave>
+db:c341:e2:M	OPCAO	Tá bom.

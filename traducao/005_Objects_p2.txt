@@ -1,0 +1,200 @@
+db:c129:e25:M	OPCAO	É bem autêntica.
+db:c129:e26:D	FALA:PlayerCharacter	Tá. Que seja. Vamos pegar e ir embora.
+db:c129:e27:M	OPCAO	(Pegar e ir embora.)
+db:c129:e28:M	OPCAO	Framboesa Vermelha.
+db:c129:e29:M	OPCAO	Turquesoesa Roxa.
+db:c129:e30:M	OPCAO	A Amarela.
+db:c129:e31:M	OPCAO	IPA Branca de Esgoto.
+db:c129:e33:D	FALA:PlayerCharacter	É uma máquina de refrigerante. O Monty deixou dentro dela o bilhete que ele leu.
+db:c129:e34:M	OPCAO	(Ler o bilhete de novo.)
+db:c129:e35:D	FALA:PlayerCharacter	Eu não sei ler.
+db:c129:e36:M	OPCAO	Eu sei!
+db:c129:e37:D	FALA:PlayerCharacter	Mas dizia: "Pato do meio, pato da direita, pato da gosma, e tal.<kgwait><br>Pato amarelo, pato vermelho, pato da esquerda, azul."
+db:c129:e38:M	OPCAO	Obrigado.
+db:c129:e39:M	OPCAO	(Sacudir a máquina.)
+db:c129:e40:M	OPCAO	(Ir embora.)
+db:c132:e1:D	FALA:PlayerCharacter	Tem um cadeado nesta cerca.
+db:c132:e2:M	OPCAO	(Abrir o cadeado.)
+db:c132:e3:M	OPCAO	Que pena.
+db:c133:e1:D	FALA:PlayerCharacter	Esta parte do escorregador parece sair do tubo principal.
+db:c133:e2:M	OPCAO	Estranho.
+db:c134:e1:D	FALA:PlayerCharacter	É aqui que o escorregador termina.
+db:c134:e2:M	OPCAO	Concordo.
+db:c135:e1:D	FALA:PlayerCharacter	Desço pelo escorregador?
+db:c135:e2:M	OPCAO	Uhuuuuuuu!
+db:c135:e3:M	OPCAO	Talvez depois.
+db:c135:e4:M	OPCAO	(Usar o controle remoto.)
+db:c137:e2:D	FALA:PlayerCharacter	Tem um pedaço de terra aqui.
+db:c137:e3:M	OPCAO	(Colocar a armadilha.)
+db:c137:e4:D	FALA:PlayerCharacter	Será que eu uso alguma isca?
+db:c137:e5:M	OPCAO	Terra é legal.
+db:c137:e6:M	OPCAO	Esta cenoura.
+db:c137:e7:M	OPCAO	Não.
+db:c137:e8:D	FALA:PlayerCharacter	Parece que eu peguei o coelho.
+db:c137:e9:M	OPCAO	Que nojo, mas vou levar.
+db:c137:e10:M	OPCAO	Não vou encostar nisso.
+db:c137:e11:D	FALA:PlayerCharacter	Pus uma armadilha aqui.
+db:c137:e12:M	OPCAO	Mandei bem.
+db:c137:e13:M	OPCAO	(Colocar a cenoura.)
+db:c137:e14:D	FALA:PlayerCharacter	Pus uma cenoura aqui.
+db:c137:e15:M	OPCAO	Mandei bem.
+db:c139:e1:D	FALA:PlayerCharacter	Parece que o zelador desenhou um X aqui.
+db:c139:e2:M	OPCAO	(Colocar a isca.)
+db:c139:e3:M	OPCAO	Bom pra ele.
+db:c140:e2:D	FALA:PlayerCharacter	Ganhei um item novo!<kgwait> É um livro com várias peças que a professora pode querer montar! Também posso mostrar para a megera da sarjeta e ela me dá um cobertor.
+db:c140:e3:M	OPCAO	Oba!
+db:c140:e4:M	OPCAO	Eu ainda não sei ler.
+db:c140:e5:D	FALA:PlayerCharacter	Tá, tá. Eu sei.
+db:c140:e6:M	OPCAO	(Encerrar o dia.)
+db:c140:e7:D	FALA:PlayerCharacter	Ganhei um item novo!<kgwait> É um mapa dos dutos de ventilação desenhado pela Carla! Se eu trouxer para a escola, todos os dutos vão estar abertos.
+db:c140:e8:M	OPCAO	Maneiro.
+db:c140:e9:D	FALA:PlayerCharacter	Ganhei um item novo!<kgwait> É o esfregão velho do zelador!<kgwait> Ele aterroriza as outras crianças e, por sorte, cabe direitinho no buraco de golfe da diretoria.
+db:c140:e10:M	OPCAO	Dá um pouco de medo.
+db:c140:e11:D	FALA:PlayerCharacter	Ganhei um item novo!<kgwait> É um Nugget da Amizade<sup>TM</sup> especial! Mostra que eu sou amigo da Linda, a jacaré! Se eu der para ela, ela me leva para o covil secreto dela!
+db:c140:e12:M	OPCAO	É bom ter amigos.
+db:c140:e13:D	FALA:PlayerCharacter	Ganhei um item novo!<kgwait> É uma flor branca do jardim da Emmy!<kgwait> Pelo jeito ela neutraliza alguns efeitos da gosma. Os coelhos também não gostam dela.
+db:c140:e14:M	OPCAO	Ótimo.
+db:c140:e15:D	FALA:PlayerCharacter	Ganhei um item novo!<kgwait> É um químico estranho feito pela Applesoft!<kgwait> Pelo jeito ele reverte os efeitos da mutação da gosma, se eu achar o equipamento certo pra ele.
+db:c140:e16:M	OPCAO	Fascinante.
+db:c140:e17:D	FALA:PlayerCharacter	Ganhei um item novo!<kgwait> É uma lente decodificadora especial. Olhando por ela, consigo ler os códigos na parede do laboratório secreto!
+db:c140:e18:M	OPCAO	Pelo menos isso eu sei ler.
+db:c140:e19:D	FALA:PlayerCharacter	Ganhei um item novo!<kgwait> É um controle remoto de carrinho. Ele controla qualquer carrinho da escola!
+db:c140:e20:M	OPCAO	Que divertido.
+db:c141:e1:D	FALA:PlayerCharacter	É uma estante. Tem livros nela.
+db:c141:e2:M	OPCAO	Achei O Mágico de Oz!
+db:c141:e3:M	OPCAO	Aham.
+db:c142:e2:M	OPCAO	(Colher umas flores azuis.)
+db:c142:e4:M	OPCAO	(Não pegar nenhuma flor.)
+db:c142:e8:D	FALA:Emmy	Com licença!<kgwait> Por favor, não pegue essas!
+db:c142:e9:M	OPCAO	Tá bom.
+db:c142:e10:D	FALA:PlayerCharacter	Tem umas flores azuis crescendo aqui. Elas têm um cheiro meio esquisito.
+db:c143:e1:D	FALA:PlayerCharacter	Era assim que ele ia querer partir.
+db:c143:e2:M	OPCAO	Era?
+db:c143:e3:D	FALA:PlayerCharacter	Provavelmente não. Foi bem horrível.
+db:c143:e4:M	OPCAO	É...
+db:c143:e5:D	FALA:PlayerCharacter	Mas ele ainda está usando aquela coroa.
+db:c143:e6:M	OPCAO	Agora é minha!
+db:c143:e7:M	OPCAO	Prefiro não saquear o corpo.
+db:c145:e2:D	FALA:PlayerCharacter	É uma árvore grande. Acho que estou vendo um coelhinho lá dentro.
+db:c145:e3:M	OPCAO	(Bater na árvore.)
+db:c145:e4:M	OPCAO	(Ir embora.)
+db:c145:e5:D	FALA:PlayerCharacter	É uma árvore. Tem um buraco na frente que parece grande o bastante pra eu passar engatinhando.
+db:c145:e6:M	OPCAO	(Entrar na árvore.)
+db:c145:e7:M	OPCAO	(Ficar aqui fora.)
+db:c147:e2:D	FALA:PlayerCharacter	É um balanço.
+db:c147:e3:M	OPCAO	Eu quero balançar!
+db:c147:e4:M	OPCAO	Eu não quero balançar.
+db:c147:e5:M	OPCAO	(Sacudir um pouco os balanços.)
+db:c147:e6:M	OPCAO	Me leve até os nuggets!
+db:c147:e8:D	FALA:PlayerCharacter	O passarinho está brilhando. Acho que o Nugget já curou ele.
+db:c147:e9:M	OPCAO	Socorro, Passarinho!
+db:c147:e10:M	OPCAO	Bom pro Passarinho.
+db:c147:e11:D	FALA:PlayerCharacter	Ele parece meio feliz lá em cima.
+db:c147:e12:M	OPCAO	Parece mesmo.
+db:c147:e13:D	FALA:PlayerCharacter	Parece que o Nugget consegue mesmo falar com o passarinho.
+db:c147:e14:M	OPCAO	Ele é tão talentoso.
+db:c151:e2:D	FALA:PlayerCharacter	Tem um machado de incêndio na parede. Espero que nada pegue fogo.
+db:c151:e3:M	OPCAO	Alguma coisa vai pegar.
+db:c151:e4:D	FALA:PlayerCharacter	O Austin quebrou o vidro mesmo não sendo uma emergência.
+db:c151:e6:M	OPCAO	Que vândalo.
+db:c151:e7:D	FALA:PlayerCharacter	Dá pra alcançar o machado, mas ele é pesado demais pra mim.
+db:c151:e8:M	OPCAO	É mesmo?
+db:c151:e9:D	FALA:PlayerCharacter	É.<kgwait> Alguém com sérios problemas de raiva deve ser mais indicado pra ele.
+db:c151:e10:M	OPCAO	Tá bom, então.
+db:c151:e11:D	FALA:PlayerCharacter	O Davey sabe mesmo manejar um machado.
+db:c151:e12:M	OPCAO	Sabe mesmo.
+db:c152:e1:D	FALA:PlayerCharacter	Tem alguns livros aqui. Este verde está bem em destaque.
+db:c152:e2:M	OPCAO	(Pegar o livro verde.)
+db:c152:e3:M	OPCAO	Destaque é palavra de criança grande.
+db:c152:e4:M	OPCAO	Eu ainda não sou muito de ler.
+db:c152:e5:D	FALA:PlayerCharacter	E aonde quer chegar?
+db:c152:e6:M	OPCAO	Criança pequena não fala isso.
+db:c152:e7:D	FALA:PlayerCharacter	Tem um livro que parece muito legal e verde e bonito e bom.<kgwait> Melhorou?
+db:c152:e8:M	OPCAO	Claro.
+db:c152:e9:D	FALA:PlayerCharacter	Esplêndido.<kgwait> Eu quero ou não quero?
+db:c152:e10:M	OPCAO	Não muito.
+db:c152:e11:D	FALA:PlayerCharacter	Que seja. Você quer ou não quer?
+db:c152:e13:D	FALA:PlayerCharacter	Eu já peguei o único livro interessante desta estante.
+db:c152:e14:M	OPCAO	Ah.
+db:c152:e15:D	FALA:PlayerCharacter	Não tem nenhum livro interessante na estante.
+db:c152:e16:M	OPCAO	Que pena.
+db:c153:e3:D	FALA:PlayerCharacter	Parece que a Emmy plantou alguma coisa aqui.
+db:c153:e4:M	OPCAO	(Passar gosma nela.)
+db:c153:e5:M	OPCAO	Faz sentido.
+db:c153:e6:D	FALA:PlayerCharacter	É um pé de feijão que cresce ridiculamente rápido.
+db:c153:e7:M	OPCAO	(Subir no pé de feijão.)
+db:c153:e8:M	OPCAO	Não sou muito de escalar.
+db:c153:e9:D	FALA:Teacher	<wave>Ó, criança genérica! Ouça este refrão!<kgwait><br>Escalar sem ter uma peça? Isso não!</wave>
+db:c153:e10:M	OPCAO	Mas eu quero.
+db:c153:e11:M	OPCAO	Tá bom.
+db:c153:e12:D	FALA:Teacher	<wave>Então vamos montar uma peça! Vá procurar!<kgwait><br>Num desses livros tem um pé de feijão pra escalar!</wave>
+db:c153:e13:M	OPCAO	Certo.
+db:c153:e14:D	FALA:Teacher	<wave>Você! É, você!<kgwait> Seus braços são de leão!<kgwait><br>Nossa nova estrela! Sobe, João! SOBE, JOÃO!!</wave>
+db:c153:e15:M	OPCAO	Pode deixar.
+db:c153:e17:D	FALA:PlayerCharacter	Será que eu desço?
+db:c153:e18:M	OPCAO	Aham.
+db:c153:e19:M	OPCAO	Ainda não.
+db:c153:e23:D	FALA:Teacher	<wave>Céus, de jeito nenhum! A peça está um estouro!<kgwait><br>Você só desce quando voltar com um tesouro!</wave>
+db:c153:e24:M	OPCAO	Certo.
+db:c153:e27:M	OPCAO	Tesouro?
+db:c153:e28:D	FALA:Teacher	<wave>Sim! Tesouro! Riquezas! Algo lá do alto!<kgwait><br>Traga algo do reino do céu, num salto!
+db:c153:e29:M	OPCAO	Isso é tesouro?
+db:c153:e30:D	FALA:Teacher	<wave>Sim, suponho. Flores azuis lá do céu!<kgwait><br>Mas lave-as antes que você vá pro beleléu.<kgwait>
+db:c153:e31:M	OPCAO	Boa ideia.
+db:c153:e33:M	OPCAO	(Subir no pé de feijão.)
+db:c153:e34:M	OPCAO	Isso é tesouro?
+db:c153:e35:D	FALA:Teacher	<wave>Não! Isso não é tesouro! Não é bonito nem belo!<kgwait><br>Traga um de verdade! Volte lá pro castelo!</wave>
+db:c153:e36:D	FALA:Nugget	Nuggets são tesouro pro Nugget!
+db:c153:e37:D	FALA:Teacher	<wave>Ninguém liga pra lanchinho do telhado, não!<kgwait><br>Suba o pé de feijão! Ignore o caído João!</wave>
+db:c153:e38:M	OPCAO	Tá bom. Credo.
+db:c153:e39:M	OPCAO	Aham.
+db:c154:e2:D	FALA:PlayerCharacter	É um duto de ventilação. Parece que a Carla está presa lá dentro.
+db:c154:e3:M	OPCAO	(Abrir o duto.)
+db:c154:e4:M	OPCAO	Azar o dela.
+db:c154:e5:D	FALA:PlayerCharacter	É um duto de ventilação. É bem alto aqui em cima.
+db:c154:e6:M	OPCAO	É mesmo.
+db:c154:e8:D	FALA:Teacher	<wave>Ei! Não foi por aí que o João foi, não!<kgwait><br>Ele sobe no pé de feijão, não entra na ventilação!</wave>
+db:c154:e9:M	OPCAO	Tá bom.
+db:c158:e1:D	FALA:PlayerCharacter	A porta só está trancada com uma trava simples. Dá pra destrancar, se eu quiser.
+db:c158:e2:M	OPCAO	(Destrancar.)
+db:c158:e3:M	OPCAO	(Deixar assim.)
+db:c158:e4:M	OPCAO	(Destrancar.)
+db:c159:e1:D	FALA:PlayerCharacter	É um duto de ar.
+db:c159:e2:M	OPCAO	(Abrir o duto.)
+db:c159:e3:M	OPCAO	É, sim.
+db:c159:e8:D	FALA:PlayerCharacter	O duto está aberto, mas parece não levar a lugar nenhum.
+db:c159:e9:M	OPCAO	Que pena.
+db:c160:e1:D	FALA:PlayerCharacter	O duto está aberto. Será que eu entro?
+db:c160:e2:M	OPCAO	(Ir ao banheiro.)
+db:c160:e3:M	OPCAO	(Ir à sala de aula.)
+db:c160:e4:M	OPCAO	(Ir ao refeitório.)
+db:c160:e5:M	OPCAO	(Ir à enfermaria.)
+db:c160:e6:M	OPCAO	(Ir à biblioteca.)
+db:c160:e7:M	OPCAO	(Ir ao depósito.)
+db:c160:e8:M	OPCAO	Não.
+db:c160:e9:D	FALA:PlayerCharacter	O duto está aberto. Será que eu entro?
+db:c160:e10:D	FALA:PlayerCharacter	Para onde eu vou?
+db:c160:e11:M	OPCAO	(Ir à sala de aula.)
+db:c160:e12:M	OPCAO	(Ir ao refeitório.)
+db:c160:e13:M	OPCAO	Deixa pra lá.
+db:c160:e14:M	OPCAO	(Ir ao banheiro.)
+db:c160:e15:D	FALA:PlayerCharacter	Eu iria, mas acho que tem alguém usando a privada embaixo desse duto agora.
+db:c160:e16:M	OPCAO	(Não entrar no duto.)
+db:c162:e23:D	FALA:PlayerCharacter	Esta pilha de caixas está chorando.
+db:c162:e24:M	OPCAO	Caixas não choram.
+db:c162:e25:M	OPCAO	Coitadas das caixas.
+db:c162:e26:D	FALA:PlayerCharacter	Ei! É!<kgwait> Não choram mesmo!
+db:c162:e27:M	OPCAO	Olá, pessoa atrás das caixas!
+db:c162:e28:M	OPCAO	Vou deixar as caixas chorosas em paz.
+db:c162:e58:D	FALA:PlayerCharacter	Acho que vou deixar ele em paz agora.
+db:c162:e59:M	OPCAO	Provavelmente é melhor.
+db:c162:e63:D	FALA:PlayerCharacter	É uma pilha de caixas.
+db:c162:e64:M	OPCAO	Muito observador.
+db:c162:e66:M	OPCAO	Olá, pessoa atrás das caixas!
+db:c162:e67:D	FALA:PlayerCharacter	Será que eu incomodo ele de novo?
+db:c162:e68:M	OPCAO	Sim, quero.
+db:c162:e69:M	OPCAO	Não, não quero.
+db:c162:e70:D	FALA:PlayerCharacter	Será que eu incomodo ele de novo?
+db:c162:e71:M	OPCAO	Sim, quero.
+db:c162:e72:M	OPCAO	Não, não quero.
+db:c162:e73:D	FALA:PlayerCharacter	É uma pilha de caixas.

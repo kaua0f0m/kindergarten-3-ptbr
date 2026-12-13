@@ -1,0 +1,200 @@
+db:c74:e111:D	FALA:Nugget	Nugget não entende qual é a questão.
+db:c74:e112:M	OPCAO	Deixa pra lá. O que eu faço?
+db:c74:e113:M	OPCAO	O que eu faço?
+db:c74:e114:D	FALA:Nugget	O amigo tira-gosma e cura-veneno do Nugget deve falar com o Passarinho. O Passarinho vai te levar até os nuggets.
+db:c74:e115:M	OPCAO	Acho que vou.
+db:c74:e116:D	FALA:Nugget	O Passarinho também sabe onde tem nuggets e leva qualquer amigo do Nugget até eles, é só pedir.
+db:c74:e117:M	OPCAO	Que maneiro.
+db:c74:e118:D	FALA:Nugget	Ah!<kgwait> Nugget quase esqueceu! Você vai precisar da Bolsa Nugget especial do Nugget!<sup>TM</sup>
+db:c74:e119:M	OPCAO	Bolsa Nugget<sup>TM</sup>?
+db:c74:e120:D	FALA:Nugget	Sim!<kgwait> É como o Nugget carrega suas vastas quantidades de nuggets!<kgwait> Por favor, não a perca!<kgwait> Ela passou por gerações de Nuggets.
+db:c74:e121:M	OPCAO	Tem um cheiro esquisito.
+db:c74:e122:D	FALA:Nugget	Nugget gosta do cheiro.
+db:c74:e123:M	OPCAO	Então eu vou indo.
+db:c74:e124:D	FALA:Nugget	Sim! Volte com nuggets!
+db:c74:e125:M	OPCAO	(Voltar com nuggets.)
+db:c74:e126:D	FALA:Nugget	O amigo tira-gosma e cura-veneno do Nugget deve ir buscar nuggets. O Passarinho sabe onde eles estão!
+db:c74:e127:M	OPCAO	Ah, é.
+db:c74:e128:D	FALA:Nugget	Está chovendo nuggets! Igualzinho à terra natal do Nugget!<kgwait> Que dia maravilhoso foi hoje.
+db:c74:e129:D	FALA:Lily	Ainda não acabou, Nugget.<kgwait> Temos um garoto pra salvar-
+db:c74:e130:D	FALA:Teacher	<wave>O quê? Você aqui?! Que traição sem perdão!<kgwait><br>Você morreu na peça! Devia estar no caixão!</wave>
+db:c74:e131:D	FALA:Lily	Tá! Hora de ir! Anda, Nugget! Eu não quero me esfaquear de verdade!
+db:c74:e132:D	FALA:Nugget	Sim. Nugget vai mergulhar feliz nos nuggets! UIIIIIII!!!
+db:c74:e134:M	OPCAO	Aqui está a pá.
+db:c74:e135:D	FALA:Nugget	O que você espera que o Nugget faça com isso?
+db:c74:e136:M	OPCAO	Cavar a Caverna?
+db:c74:e137:D	FALA:Nugget	Nugget não faz milagre!<kgwait> Nugget não consegue cavar a Caverna do Nugget super ultra rápido! Nugget precisava da pá antes!
+db:c74:e138:M	OPCAO	Ah.
+db:c74:e139:D	FALA:Nugget	Agora o Nugget não pode cavar!<kgwait> É tarde demais para o Nugget! <kgwait>Nugget está triste!
+db:c74:e140:M	OPCAO	Foi mal.
+db:c74:e141:D	FALA:Nugget	Sim, sim.<kgwait> A Caverna do Amor do Nugget está ficando pronta. O amigo tira-gosma e cura-veneno do Nugget devia estar buscando os nuggets do Nugget.
+db:c74:e142:M	OPCAO	Tô nessa.
+db:c74:e143:D	FALA:Nugget	Nugget está quase terminando o trabalho. Depois é hora dos nuggets.<kgwait> Você tem os nuggets?
+db:c74:e144:D	FALA:Nugget	Nugget terminou!<kgwait> O amigo tira-gosma e cura-veneno do Nugget está com os nuggets?
+db:c74:e145:M	OPCAO	Não.
+db:c74:e146:D	FALA:Nugget	Então o Nugget não cavou uma Caverna do Amor do Nugget... cavou uma caverna comum do desespero.
+db:c74:e147:M	OPCAO	Se você quer fazer drama.
+db:c74:e148:D	FALA:Nugget	Nugget acha que merece um pouco de drama!<kgwait> Nugget está muito chateado!
+db:c74:e149:D	FALA:Lily	Tudo bem, Nugget. Pelo menos o buraco tá cavado. A gente pega os nuggets amanhã. Hoje foi um bom dia.
+db:c74:e150:M	OPCAO	Foi?
+db:c74:e151:D	FALA:Lily	Quer dizer... <kgwait>não. Na verdade, não. Mas a gente chegou bem longe. Tomara que amanhã a gente consiga salvar o Kevin.
+db:c74:e152:M	OPCAO	E agora?
+db:c74:e153:D	FALA:Lily	Vou esperar aqui até o sinal bater. Não confio em ninguém que rima com tanto entusiasmo.
+db:c74:e154:M	OPCAO	Boa ideia.
+db:c74:e155:D	FALA:Nugget	Nugget ainda está muito chateado por não ter cavado uma Caverna do Amor do Nugget.<kgwait> Nugget merecia mais.
+db:c74:e156:M	OPCAO	Merecia, sim.
+db:c74:e157:D	FALA:Nugget	*Ufa*<kgwait> Nugget terminou! O amigo do Nugget devia vir ver a Caverna do Amor do Nugget!!
+db:c74:e158:M	OPCAO	(Ir ver.)
+db:c74:e159:D	FALA:Nugget	Que bom! O diretor de mentira foi embora!<kgwait> Agora, por favor, ajude o Nugget com o cachorrinho mau. Nugget sente os braços se soltando!
+db:c74:e160:M	OPCAO	Vou pensar em alguma coisa.
+db:c74:e161:D	FALA:Nugget	Nugget está livre!<kgwait> Agora o Nugget livra o Booboo da gosma!
+db:c74:e163:D	FALA:Nugget	O Booboo está livre da gosma! Venham, coelhinhos! Nugget vai salvar vocês também!
+db:c74:e165:D	FALA:Nugget	Nugget acha que o braço dele está se soltando!
+db:c74:e167:D	FALA:Nugget	Ai.<kgwait> Cachorro mau.
+db:c74:e169:D	FALA:Nugget	Claro que o braço do Nugget é gostoso!<kgwait> Achou que o Nugget teria gosto ruim?!
+db:c74:e171:D	FALA:Nugget	O AMIGO CURA-GOSMA DO NUGGET DEVE CORRER!! O BUBU MAU QUER MAIS BRAÇOS!!
+db:c74:e172:M	OPCAO	Ih, rapaz.
+db:c74:e173:D	FALA:Nugget	Nugget liberta vocês da gosma, coelhinhos fofos!
+db:c74:e175:D	FALA:Nugget	Acalme-se, coração do Nugget. A linda Lily está aqui...
+db:c74:e176:M	OPCAO	Que ótimo, Nugget.
+db:c74:e177:M	OPCAO	Faz isso.
+db:c74:e178:D	FALA:Nugget	Bom...<kgwait> Nugget TERIA falado com o Passarinho...<kgwait> se o Passarinho não tivesse acabado de voar embora.
+db:c74:e179:M	OPCAO	Ah.
+db:c74:e180:D	FALA:Nugget	Sim, talvez o Nugget mostre os poderes animais dele para você outro dia.
+db:c74:e181:M	OPCAO	Talvez.
+db:c185:e2:D	FALA:Nugget	Hummm...<kgwait=1>
+db:c185:e4:D	FALA:Nugget	Ãhhhh...<kgwait=1>
+db:c185:e6:D	FALA:Nugget	Nugget está perdido.<kgwait=1>
+db:c185:e8:D	FALA:Nugget	Nugget está perdido. Nugget não acha a enfermeira. Nugget sente falta do tempo antes da vontade de gosma.
+db:c185:e9:M	OPCAO	Ei, Nugget.
+db:c185:e10:M	OPCAO	(Deixar ele bater a cabeça.)
+db:c185:e11:D	FALA:Nugget	Ah, olá, amigo diretor de elenco do Nugget.
+db:c185:e12:M	OPCAO	Quer ajuda pra achar a enfermeira?
+db:c185:e13:D	FALA:Nugget	Ah, sim!<kgwait> Nugget se perdeu. Nugget gostaria de ver a enfermeira.
+db:c185:e14:M	OPCAO	Me segue.
+db:c185:e15:D	FALA:Nugget	Não, não.<kgwait> Traga a enfermeira até o Nugget.
+db:c185:e16:M	OPCAO	Aff. Tá bom.
+db:c185:e17:D	FALA:Nugget	Você é uma enfermeira para o Nugget?
+db:c185:e18:M	OPCAO	Não sou.
+db:c185:e19:D	FALA:Nugget	Ah.<kgwait=2>
+db:c185:e20:M	OPCAO	Pois é.
+db:c185:e21:D	FALA:Nugget	Nugget precisa chegar até a linda Lily!<kgwait> Não tente impedir o Nugget!<kgwait> A linda Lily tem que ser a Julieta, senão o Nugget vai pra Sala de Estudos e não vai poder cavar a Caverna do Amor do Nugget!
+db:c185:e22:D	FALA:Stevie	Você não tem passe do corredor!<kgwait> Não pode sair aí!<kgwait> Para! Por favor! Eu tô sem a minha muleta!
+db:c185:e23:D	FALA:Nugget	O braço do Nugget está formigando!
+db:c185:e24:D	FALA:Stevie	Deve tá ficando dormente porque eu tô segurando muito forte!<kgwait> Eu sou muito bom nisso!<kgwait> Agora, se você parasse de se debater-
+db:c185:e27:D	FALA:Stevie	AAAAHHH!!<kgwait> Não vale!<kgwait> Ai!<kgwait> Você não pode simplesmente criar uma garra de monstro! Eu tô cansado de como vocês são esquisitos!
+db:c185:e28:D	FALA:Nugget	Nugget não é esquisito!<kgwait> Nugget é-<kgwait=1.5> Tá bom, o Nugget é um pouco esquisito.<kgwait> Agora, com licença. Nugget tem um encontro com a linda Lily.
+db:c185:e35:D	FALA:Nugget	Nugget esqueceu do passarinho bravo.<kgwait> Nugget vai achar outro jeito de entrar na sala do homem doido do copinho de bico.
+db:c185:e36:D	FALA:Nugget	Deixa o Nugget ver.<kgwait> Sim.<kgwait> Nugget sente a beleza vindo do outro lado desta porta.<kgwait> Se o Nugget usar a garra nova...
+db:c185:e38:D	FALA:Nugget	A garra do Nugget é muito útil!<kgwait> A linda Lily aguarda!
+db:c185:e41:D	FALA:Nugget	NÃÃÃÃO!!<kgwait> Cachorro mau! Muito muito muito mau!
+db:c185:e42:D	FALA:PlayerCharacter	Parece que isso vem do parquinho.
+db:c185:e43:M	OPCAO	Vem mesmo.
+db:c198:e1:D	FALA:Nugget	Testando opções
+db:c198:e2:M	OPCAO	Requer cobertor
+db:c198:e3:M	OPCAO	Não requer nada
+db:c198:e4:D	FALA:Nugget	é, tamo lá dentro
+db:c198:e5:M	OPCAO	É.
+db:c251:e17:D	FALA:Nugget	MatPat e Steph são amigos de verdade do Nugget!<kgwait> Nugget deseja a eles todos os nuggets do mundo!
+db:c287:e2:D	FALA:Nugget	Nugget está confuso.
+db:c287:e3:M	OPCAO	Confuso com o quê?
+db:c287:e4:D	FALA:Nugget	Nugget nunca usou uma dessas geringonças antes.
+db:c287:e5:M	OPCAO	Você nunca tomou banho?
+db:c287:e6:D	FALA:Nugget	O Nugget tem cara ou cheiro de quem já tomou banho?
+db:c287:e7:M	OPCAO	Bem lembrado.
+db:c287:e8:D	FALA:Nugget	Por favor, ajude o Nugget.
+db:c287:e9:M	OPCAO	Claro, amigão.
+db:c287:e10:D	FALA:Nugget	Por favor, ajude o Nugget. Nugget não sabe ligar a água.
+db:c287:e11:M	OPCAO	Deixa comigo.
+db:c287:e12:D	FALA:Nugget	Nugget está limpo!<kgwait> Nugget se sente um pouquinho melh-
+db:c287:e13:D	FALA:Nugget	Ih...
+db:c287:e14:M	OPCAO	Que foi?
+db:c287:e15:D	FALA:Nugget	Nugget esqueceu.<kgwait> Nugget esqueceu!<kgwait> NUGGET ESQUECEU!!<kgwait> A gosma fez o Nugget esquecer!
+db:c287:e16:M	OPCAO	Esqueceu o quê?
+db:c287:e17:D	FALA:Nugget	Nugget tinha que encontrar a linda Lily na árvore do parquinho!
+db:c287:e18:M	OPCAO	Ah.
+db:c287:e19:D	FALA:Nugget	Nugget está muito muito muito muito atrasado!<kgwait> Nugget precisa ir agora mesmo!<kgwait> Gosma má! Gosma idiota!<kgwait> Chega de gosma para o Nugget!
+db:c287:e21:D	FALA:Nugget	Nugget não consegue!<kgwait> Nugget não sabe como essa- essa- essa- geringonça de limpar funciona!<kgwait> Nugget precisa se esconder de vergonha!
+db:c287:e23:D	FALA:Nugget	Nugget está vergonhosamente coberto de gosma!<kgwait> Nugget nunca achou que teria que limpar outra coisa além de gordura de nugget, mas estava enganado! Nugget estava enganado!
+db:c287:e24:M	OPCAO	Isso parece trabalho para um profissional.
+db:c290:e2:D	FALA:Scippio	Para trás!<kgwait> Monstro!<kgwait> Afaste-se!
+db:c290:e3:D	FALA:Lily	Sr. Scippio, por favor!<kgwait> Finge que ele não tá aqui!<kgwait> O senhor tava me contando sobre-
+db:c290:e4:D	FALA:Scippio	Nem mais uma palavra!<kgwait> Você está do lado deles!<kgwait> Me deixem em paz!
+db:c290:e5:D	FALA:Nugget	Nugget pode ir embora.
+db:c290:e6:D	FALA:Lily	Acho que o estrago já tá feito.<kgwait> Se a gente não arrumar alguma coisa pra ele voltar a falar, vamos ter problemas.
+db:c290:e8:D	FALA:Nugget	Nugget assustou o homem do copinho de bico.
+db:c290:e9:M	OPCAO	A garra assusta um pouco.
+db:c298:e2:D	FALA:Nugget	Não, Kevin!<kgwait> Kevin mau!<kgwait> Nugget é amigo!
+db:c298:e3:D	FALA:Lily	Ele não tá ouvindo!<kgwait> Faz alguma coisa, Nugget!
+db:c298:e4:D	FALA:Nugget	Nugget não pode desviar o olhar do Kevin, senão o Kevin quebra a cara do Nugget! Nugget precisa de uma oferta de paz para o Kevin!
+db:c298:e5:D	FALA:Lily	Hummm... <kgwait>caramba!<kgwait> Eu não sei o que fazer!
+db:c298:e7:D	FALA:Nugget	Para trás, amigo tira-gosma e cura-veneno do Nugget!<kgwait> O Kevin está com medo e não vê a gente como amigos!
+db:c298:e8:M	OPCAO	Dá isso pra ele.
+db:c298:e9:M	OPCAO	(Ficar para trás.)
+db:c298:e10:D	FALA:Nugget	Mas é claro!<kgwait> Um Nugget da Amizade!<sup>TM</sup> Isso com certeza vai acalmar o Kevin!
+db:c298:e11:M	OPCAO	Espero que sim.
+db:c298:e12:D	FALA:Nugget	Ah, pobre Kevin triste! Por favor, aceite este Nugget da Amizade!<sup>TM</sup> Saiba que somos amigos!
+db:c298:e14:D	FALA:Nugget	O Kevin aceita nossa oferta.
+db:c298:e15:D	FALA:Lily	Bom trabalho, pessoal.<kgwait> Caramba... <kgwait>eu não esperava que ele estivesse assim... <kgwait>desse jeito.
+db:c298:e16:D	FALA:Nugget	Sim.<kgwait> A gosma fez muito mais com o Kevin do que fez com o Nugget.
+db:c298:e18:D	FALA:Nugget	Nugget entende. Nugget vai respeitar a vontade do Kevin.
+db:c298:e20:D	FALA:Nugget	Nugget está tão triste. Nugget se sente como quando o Billy sumiu.
+db:c298:e21:D	FALA:Lily	O que ele te disse?
+db:c298:e22:D	FALA:Nugget	O Kevin não pode ser salvo e, quando o diretor de mentira passar por aquela porta...<kgwait> coisas ruins vão acontecer.
+db:c298:e23:M	OPCAO	Que coisas ruins?
+db:c298:e24:D	FALA:Nugget	O diretor de mentira provavelmente vai matar a gente.
+db:c298:e25:M	OPCAO	O que a gente faz?
+db:c298:e26:D	FALA:Nugget	O Kevin deu este aparelho para o Nugget.<kgwait> O Kevin diz que ele faz carrinhos andarem. O Kevin disse para usar e apertar os botões da fileira de baixo, em linha reta, começando pelo círculo, para abrir a jaula.
+db:c298:e27:M	OPCAO	E depois?
+db:c298:e28:D	FALA:Nugget	Dirija até o botão verde ligado à tela para abrir o portão, mas cuidado!<kgwait> Se o código estiver errado, os amigos do Nugget estão perdidos.
+db:c298:e29:M	OPCAO	Entendi.
+db:c298:e30:D	FALA:Nugget	O Kevin diz que, quando a gente sair da jaula, ele vai dar o código especial para fugir.
+db:c298:e31:M	OPCAO	Justo.
+db:c298:e32:D	FALA:Nugget	O Kevin diz que vai atacar o diretor de mentira quando ele passar pela porta.
+db:c298:e33:D	FALA:Lily	Ótimo. Ele merece.
+db:c298:e34:D	FALA:Nugget	O Kevin diz que existe um código especial para fugir. É [var=Code.Linda]. 
+db:c298:e35:D	FALA:Lily	E como isso nos tira daqui?
+db:c298:e36:D	FALA:Nugget	Confie no Kevin. O Nugget confia.
+db:c298:e37:D	FALA:Lily	*Suspiro*<kgwait> Tá bom. A gente chegou até aqui. Acho que dá pra apostar no Kevin.
+db:c298:e38:D	FALA:Lily	Vai lá e digita esse código. Vou procurar mais coisas importantes nessa jaula.
+db:c298:e39:M	OPCAO	Deixa comigo.
+db:c298:e40:D	FALA:Nugget	O amigo tira-gosma e cura-veneno do Nugget deve digitar o código especial que o Kevin deu antes que todo mundo exploda.
+db:c298:e41:M	OPCAO	Qual era o código mesmo?
+db:c298:e42:M	OPCAO	Ah, é.
+db:c298:e43:D	FALA:Nugget	O Kevin disse que a chave para fugir é [var=Code.Linda].
+db:c298:e68:D	FALA:Computer	ALERTA!!<kgwait> ALERTA!!<kgwait> SEGURANÇA DO LABORATÓRIO COMPROMETIDA!! ESPÉCIME KEVIN FUGIU DO CATIVEIRO!!
+db:c298:e69:D	FALA:Computer	MEDIDA DE SEGURANÇA DO LABORATÓRIO ATIVADA. SEQUÊNCIA DE AUTODESTRUIÇÃO INICIADA.
+db:c298:e70:D	FALA:Nugget	Nugget não gosta de como isso soa.
+db:c298:e71:D	FALA:Lily	Parece que a gente vai ter que sair daqui mais cedo do que pensava. Vai digitar esse código, garoto!
+db:c298:e72:M	OPCAO	Certo.
+db:c298:e73:D	FALA:Nugget	O Kevin diz que o crocodilo-
+db:c298:e75:D	FALA:Nugget	Jacaré. O jacaré se chama Linda e ela pode ajudar a gente a fugir pelo preço certo.
+db:c298:e76:D	FALA:Lily	A gente não tem nada pra pagar um jacaré!<kgwait> Isso é loucura!<kgwait> A gente vai explodir!
+db:c298:e77:D	FALA:Nugget	Nugget tem um bom pressentimento sobre o jacaré. Nugget acredita que vamos escapar.
+db:c298:e79:D	FALA:Nugget	Nugget acredita que vamos escapar! Nugget acredita no Kevin e na Linda e na Lily e no amigo tira-gosma e cura-veneno do Nugget!
+db:c298:e80:M	OPCAO	Valeu, Nugget.
+db:c298:e81:D	FALA:Nugget	O amigo tira-gosma e cura-veneno do Nugget domou o jacaré! Nugget e os amigos dele não vão explodir!
+db:c298:e83:D	FALA:Nugget	Pule na boca, linda Lily!
+db:c298:e84:D	FALA:Lily	Isso é loucura!<kgwait> Ela vai comer a gente!
+db:c298:e85:D	FALA:Nugget	Você confia no Nugget?
+db:c298:e86:D	FALA:Lily	Confio, Nugget! Mas não confio num jacaré gigante e escamos-
+db:c298:e87:D	FALA:Computer	AUTODESTRUIÇÃO IMINENTE. RECUE PARA UMA DISTÂNCIA SEGURA AGORA.
+db:c298:e88:D	FALA:Lily	*Suspiro*<kgwait> Acho que é melhor ser comida por um jacaré do que morrer numa explosão de gosma.
+db:c298:e90:D	FALA:Lily	E o que acontece agora-
+db:c298:e92:D	FALA:Nugget	Não, Kevin!<kgwait> Nós somos amigos!
+db:c298:e94:D	FALA:Nugget	O Kevin diz que a gente deve usar o carrinho para sair da jaula. O Kevin diz para apertar os botões da fileira de baixo, em linha reta, começando pelo círculo, para abrir a jaula.
+db:c298:e95:D	FALA:Nugget	Nugget e os amigos do Nugget chegaram para salvar o Kevin!
+db:c298:e96:D	FALA:Lily	Todo mundo bem?<kgwait> Andar dentro de um jacaré é tão... <kgwait>nojent-
+db:c298:e97:D	FALA:Lily	EI!!<kgwait> Tá faltando um dos coelhos!
+db:c298:e98:D	FALA:Davey	É... <kgwait>hã...<kgwait> Essa é a parte da Linda.
+db:c298:e99:D	FALA:Lily	Ai, caramba. 
+db:c298:e100:D	FALA:Nugget	Nugget sente que, pelo carma, tudo vai ficar melhor se a gente salvar o Kevin.
+db:c298:e101:D	FALA:Lily	*Suspiro* Então acho melhor a gente ir logo.
+db:c298:e102:M	OPCAO	(Ir logo.)
+db:c298:e103:D	FALA:Nugget	Nugget e todos os amigos animais do Nugget estão prontos para salvar o Kevin!
+db:c298:e104:M	OPCAO	Eu sei que estão.
+db:c323:e2:D	FALA:Nugget	Os amigos animais do Nugget fizeram tudo o que podiam! O amigo cura-gosma do Nugget precisa salvar o Davey!
+db:c323:e3:M	OPCAO	Vou pensar em alguma coisa.
+db:c323:e4:D	FALA:Nugget	Venha, bravo Guppy.<kgwait> Nugget vai levar você até a câmara.
+db:c323:e5:D	FALA:Lily	Você sabe mexer nessa coisa?<kgwait> Consegue consertar ele?
+db:c323:e6:D	FALA:Davey	Sei, sei. Me dá um segundo. Meu pai acabou de me dizer o que fazer. Só mais uma coisa e...

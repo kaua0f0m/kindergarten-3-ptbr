@@ -1,0 +1,63 @@
+db:c293:e65:D	FALA:Nugget	-DO AMOR!!... <kgwait>Hããã...<kgwait> Não, não vamos. Nugget sente muito.
+db:c293:e66:D	FALA:Lily	*Suspiro*<kgwait> Tudo bem, Nugget. Vou bolar um plano novo e tentar de novo amanhã. Vejo vocês lá.
+db:c293:e67:M	OPCAO	Você vai embora?
+db:c293:e68:D	FALA:Lily	Vou. Vou contar pro Billy o que a gente conseguiu do Scippio e ver o que ele quer fazer agora. Valeu por tudo hoje. Boa sorte.
+db:c293:e69:M	OPCAO	Tchau.
+db:c299:e2:D	FALA:Lily	Aí está você!<kgwait> Temos que correr se não quisermos que o Kevin mate a gente!
+db:c299:e3:M	OPCAO	O que a gente faz?
+db:c299:e4:D	FALA:Lily	Precisamos de um símbolo de amizade pro Kevin... <kgwait>seja lá o que isso for!
+db:c299:e5:M	OPCAO	Vou achar alguma coisa.
+db:c299:e6:D	FALA:Lily	Precisamos de alguma coisa pra provar nossa amizade pro Kevin. Deve ter alguma coisa por aqui!
+db:c299:e7:M	OPCAO	Tipo isto?
+db:c299:e8:D	FALA:Lily	Acho que sim?<kgwait> Já aconteceram coisas mais esquisitas.
+db:c299:e9:M	OPCAO	Vou tentar.
+db:c299:e10:M	OPCAO	Ainda estou procurando.
+db:c299:e11:D	FALA:Lily	Esse tal núcleo de gosma parece bem assustador.<kgwait> Será que ele deixou isso aqui pra mutar o Kevin ainda mais?
+db:c299:e12:M	OPCAO	Talvez.
+db:c299:e13:D	FALA:Lily	Essa é a nossa saída?!<kgwait> Ser comido por um jacaré?!<kgwait> Como isso é melhor do que explodir?!
+db:c299:e15:D	FALA:Lily	O que é que se dá pra um jacaré?!<kgwait> A gente tá tão ferrado!
+db:c299:e16:M	OPCAO	Vou pensar em algo.
+db:c299:e39:D	FALA:Computer	Sobrecarga do núcleo de gosma detectada!<kgwait> ALERTA!<kgwait> ALERTA!<kgwait> EXPLOSÃO IMINEN- 
+db:c299:e41:D	FALA:Lily	Espero que aquele carrinho de controle remoto tire mesmo a gente daqui. Prefiro não morrer nesta jaula.
+db:c299:e42:M	OPCAO	Eu também.
+db:c299:e43:D	FALA:Lily	O Kevin está depois desta porta. Estamos logo atrás de você.
+db:c299:e44:M	OPCAO	A gente consegue.
+db:c303:e2:D	FALA:Lily	Ei, você pegou alguma coisa interessante enquanto a gente estava lá embaixo?
+db:c303:e3:M	OPCAO	Este pato!
+db:c303:e4:M	OPCAO	Este controle do carrinho.
+db:c303:e5:D	FALA:Davey	Ei! Deixa eu ver isso!
+db:c303:e7:D	FALA:Lily	Ah, legal!<kgwait> É, isso ajudou muito a abrir a porta da jaula. O Billy tem um igual. Parece que todos usam a mesma frequência.
+db:c303:e8:M	OPCAO	Ah, é mesmo?
+db:c303:e9:D	FALA:Lily	É, então um controle comanda todos eles. É bem engraçado.
+db:c303:e10:M	OPCAO	Hilário.
+db:c303:e11:D	FALA:Lily	Valeu por ajudar em tudo hoje.<kgwait> Queria que a gente tivesse conseguido resgatar o Kevin e dar uma lição naquele tal de Regis, mas explodir o laboratório dele já é bem bom.
+db:c303:e12:M	OPCAO	Quase tão bom.
+db:c303:e13:D	FALA:Lily	Tenho que levar tudo o que eu descobri hoje pro Billy.<kgwait> Talvez eu te veja amanhã. Tchau!
+db:c303:e14:M	OPCAO	Tchau.
+db:c303:e15:D	FALA:Lily	Tá...<kgwait> Espero que isso não fosse importante demais. Você achou mais alguma coisa?
+db:c303:e16:D	FALA:Lily	Ei, garoto!
+db:c303:e18:D	FALA:Lily	Que bom que te achei antes de ir embora.
+db:c303:e19:M	OPCAO	Você vai embora?
+db:c303:e20:D	FALA:Lily	Vou. Aquele tal de Scippio surtou e abriu um alçapão debaixo dos pés do Nugget!
+db:c303:e21:M	OPCAO	Ele está bem?
+db:c303:e22:D	FALA:Lily	Ele é o Nugget. Com certeza está bem, mas agora vamos ter que resgatar ele e o Kevin. Vou buscar reforços.
+db:c303:e23:M	OPCAO	Reforços?
+db:c303:e31:D	FALA:Lily	É, este dia inteiro saiu do controle. Vou me encontrar com o Billy e a gente volta amanhã pra salvar todo mundo.
+db:c303:e32:M	OPCAO	Hã... tá bom.
+db:c303:e33:D	FALA:Lily	Se cuida, garoto. A gente se fala.
+db:c303:e34:M	OPCAO	Tchau.
+db:c319:e2:D	FALA:Lily	Está tão escuro. Não consigo ver nada!
+db:c319:e3:D	FALA:Nugget	Prepare-se, linda Lily! <kgwait>Nugget sente algo na escuridão.<kgwait> Nugget e seus amigos não estão sozinhos.
+db:c319:e5:D	FALA:Nugget	Os amigos animais do Nugget dizem que querem ajudar! Nugget só precisa dizer quando atacar! Quem o Nugget deve mandar primeiro?
+db:c319:e6:M	OPCAO	Mande o Passarinho!
+db:c319:e7:M	OPCAO	Mande o Booboo!
+db:c319:e8:M	OPCAO	Mande o Coelhinho!
+db:c319:e9:M	OPCAO	Mande o Guppy!
+db:c319:e10:D	FALA:Nugget	Passarinho!<kgwait> Proteja o Nugget e seus amigos do robô mau!
+db:c319:e12:D	FALA:Nugget	Booboo!<kgwait> Avante, e nos proteja do robô mau!
+db:c319:e14:D	FALA:Nugget	Coelhinho!<kgwait> Avante, e nos proteja do robô mau!
+db:c319:e16:D	FALA:Lily	Você tem que achar um jeito de desarmar o Regis antes que ele atire no Davey! Precisamos dele pra ativar aquele computador!
+db:c319:e17:M	OPCAO	Vou pensar em algo.
+db:c319:e18:D	FALA:Nugget	Avante, nobre Guppy! Avante, e nos proteja do robô mau!
+db:c319:e20:D	FALA:Lily	Não!<kgwait> Ele era o único que sabia operar o computador!<kgwait> Fracassamos...
+db:c319:e21:M	OPCAO	Ah, cara.

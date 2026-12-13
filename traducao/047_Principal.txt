@@ -1,0 +1,146 @@
+db:c225:e2:D	FALA:Principal	Padrão
+db:c225:e3:M	OPCAO	Legal.
+db:c225:e4:D	FALA:Huxley	Aqui é o Huxley.
+db:c225:e5:M	OPCAO	Oi.
+db:c225:e6:D	FALA:Huxley	Oi?<kgwait> Você é uma criança? Como conseguiu este número?
+db:c225:e7:M	OPCAO	O Felix me deu.
+db:c225:e8:D	FALA:Huxley	E por que o Felix te deu este número?
+db:c225:e9:M	OPCAO	Você mandou ele pra escola errada.
+db:c225:e10:D	FALA:Huxley	A escola errada?<kgwait> Não. Ele está na Academia-<kgwait> Hmmm... Estou vendo que você está ligando daquela outra espelunca de escola.
+db:c225:e11:M	OPCAO	Isso mesmo.
+db:c225:e12:D	FALA:Huxley	E o Felix está aí? Não o Ted? Como isso aconteceu?
+db:c225:e13:M	OPCAO	O Ted trocou de roupa com ele.
+db:c225:e14:D	FALA:Huxley	Hehehe...<kgwait> O Ted tem me surpreendido muito ultimamente. Mostrou iniciativa de verdade. Talvez eu o tenha julgado cedo demais.
+db:c225:e15:M	OPCAO	E o Felix?
+db:c225:e16:D	FALA:Huxley	No que me diz respeito, o Felix merece estar onde está... <kgwait>mas acabei de ter uma ideia!
+db:c225:e17:M	OPCAO	Que bom pra você.
+db:c225:e18:D	FALA:Huxley	Vou mandar um pacotinho de ajuda pro Felix. Se ele conseguir sair dessa escola até o fim do dia, vou considerar mandar meus dois meninos pra Academia.
+db:c225:e19:M	OPCAO	Você é um pai ruim.
+db:c225:e20:D	FALA:Huxley	E o seu provavelmente é fraco.
+db:c225:e21:M	OPCAO	Você é material de Pai do Ano.
+db:c225:e22:D	FALA:Huxley	Eu sei! Meus meninos vão ser forjados na competição brutal até um deles valer a minha empresa.
+db:c225:e23:M	OPCAO	Vamos deixar o Sr. PlayerCharacter fora disso.
+db:c225:e24:M	OPCAO	Incrível.
+db:c225:e25:D	FALA:Huxley	Agora vá contar o trato pro Felix.<kgwait> Estou curioso pra ver no que isso vai dar.
+db:c225:e26:M	OPCAO	Eu também, sinceramente.
+db:c225:e27:D	FALA:Principal	Hã?!<kgwait> Quem é você?!<kgwait> O que está fazendo aqui?
+db:c225:e28:M	OPCAO	Só de bobeira.
+db:c225:e29:D	FALA:Principal	O quê?<kgwait> Você não pode ficar aqui! O Regis programou este lugar pra explodir! Você tem que sair-<kgwait>
+db:c225:e30:D	FALA:Principal	<size=100>ALICE!!</size>
+db:c225:e31:D	FALA:Principal	Ah, não!<kgwait> Pegaram você de novo!<kgwait> Temos que tirar ela dali! Você tem que fugir antes que este lugar exploda!
+db:c225:e32:M	OPCAO	Como a gente faz isso?
+db:c225:e33:D	FALA:Principal	Você vai ter que digitar os códigos usando esses ladrilhos coloridos do chão.
+db:c225:e34:M	OPCAO	Quais são os códigos?
+db:c225:e35:D	FALA:Principal	Vamos começar impedindo o chão elétrico de ligar.<kgwait> É só digitar o código anterior na ordem inversa.
+db:c225:e36:M	OPCAO	Entendi.
+db:c225:e37:D	FALA:Principal	Só tome cuidado. Se você digitar algo que o computador não reconheça, ele vai ativar o sistema de segurança.
+db:c225:e38:M	OPCAO	Ótimo.
+db:c225:e39:D	FALA:Principal	Muito bem!<kgwait> Isso deve impedir o chão de matar a gente.
+db:c225:e40:M	OPCAO	Isso é bom.
+db:c225:e41:D	FALA:Principal	Certo. Acho que o código pra abrir o tubo era só de triângulos. Começava com vermelho e terminava com azul.
+db:c225:e42:M	OPCAO	Entendi.
+db:c225:e43:D	FALA:Principal	Rápido, por favor. Aquele tubo vai mutar ela a qualquer momento e você não vai querer estar aqui quando isso acontecer.
+db:c225:e44:M	OPCAO	Não, não vou.
+db:c225:e45:D	FALA:Computer	Carga do chão elétrico abortada.
+db:c225:e46:D	FALA:Computer	Espécime com gene de gosma detectado.
+db:c225:e47:D	FALA:Principal	O código pra abrir o tubo onde a Alice está presa é só de triângulos. Acho que começa com vermelho e termina com azul.
+db:c225:e48:M	OPCAO	Entendi.
+db:c225:e49:D	FALA:Principal	Por favor, cuide bem dela.<kgwait> Gosto mais dela do que do meu próprio filho.
+db:c225:e50:M	OPCAO	É, ele é meio esquisito.
+db:c225:e51:D	FALA:Principal	Eu sei!<kgwait> Puxou isso da mãe. Eu juro!<kgwait> E o que é essa fascinação dele por aquele jacaré idiota-
+db:c225:e52:M	OPCAO	O laboratório vai explodir.
+db:c225:e53:D	FALA:Principal	Ah, é.<kgwait> Acho que não devo mais te segurar. Hmmm... <kgwait>tchau.
+db:c225:e54:M	OPCAO	Tchau.
+db:c225:e55:D	FALA:Principal	Olá?<kgwait> Quem é você?<kgwait> O que está fazendo aqui dentro?
+db:c225:e56:M	OPCAO	A gente tentou salvar o Kevin.
+db:c225:e57:D	FALA:Principal	*Suspiro*<kgwait> Quem dera...<kgwait> O trabalho da minha vida gasto arruinando a vida de crianças.<kgwait> Espero que a sala dos professores do inferno tenha uma boa máquina de café.
+db:c225:e58:M	OPCAO	Como dá pra curar ele?
+db:c225:e59:D	FALA:Principal	A gente precisaria de um químico especial da Applesoft e da minha arma especial de disparar químicos pra começar o processo, mas você chegou tarde.
+db:c225:e60:M	OPCAO	Por quê?
+db:c225:e61:D	FALA:Principal	A gente precisaria começar o processo mais cedo e, agora que o Kevin saiu, o Regis é obrigado a explodir o laboratório... <kgwait>não importa quem ainda esteja nele.
+db:c225:e62:M	OPCAO	Ah.
+db:c225:e63:D	FALA:Principal	O que o Kevin está fazendo aqui?
+db:c225:e64:M	OPCAO	Provavelmente não tem.
+db:c225:e65:D	FALA:Principal	Não. Você tem razão. Mas um homem pode sonhar.
+db:c225:e68:M	OPCAO	Esperando o Regis.
+db:c225:e69:D	FALA:Principal	Ele saiu com a Alice pouco antes de você chegar. Deve ter recebido um aviso da falha de segurança. Ele não vai voltar aqui, receio.
+db:c225:e70:M	OPCAO	Então, e agora?
+db:c225:e71:D	FALA:Principal	A não ser que você saiba algo que eu não sei, a gente só... <kgwait>como vocês, crianças, dizem... <kgwait>'fica de boa.'
+db:c225:e72:M	OPCAO	Você ajudou muito.
+db:c225:e73:D	FALA:Principal	Infelizmente todos temos que esperar nosso fim prematuro.<kgwait> Eu vou só...'ficar de boa.'
+db:c225:e74:M	OPCAO	(Deixar ele 'ficar de boa'.)
+db:c225:e75:D	FALA:Principal	Ooooh, um carrinho!<kgwait> Que extravagante!
+db:c225:e76:M	OPCAO	(Ir embora dirigindo.)
+db:c225:e77:D	FALA:Principal	Mas se você conseguir escapar, pode me fazer um favor?<kgwait> Entregue isto ao meu filho, o Davey.<kgwait> Ele vai...<kgwait> ele vai saber o que significa.
+db:c225:e78:M	OPCAO	Hã... claro.
+db:c225:e79:D	FALA:Principal	Mas que-?!<kgwait> Como você abriu a jaula? Quem é você?
+db:c225:e80:M	OPCAO	Usei um carrinho.
+db:c225:e81:M	OPCAO	Sou só uma criança.
+db:c225:e82:M	OPCAO	Sou novo aqui.
+db:c225:e83:D	FALA:Principal	Engenhoso!<kgwait> Mas como você sabia quais botões apertar?
+db:c225:e84:M	OPCAO	Estão escritos na parede.
+db:c225:e85:D	FALA:Principal	Estão?!<kgwait> Você vê algum que dê pra usar pra desativar os lasers daquela parede ali?<kgwait> Isso é de vital importância. Por favor!
+db:c225:e87:D	FALA:Principal	O Kevin também era... <kgwait>e olha pra ele agora.<kgwait> Um monstro...<kgwait> Enfim, como você abriu a jaula?
+db:c225:e88:D	FALA:Principal	Ah! Bem... hã... <kgwait>bem-vindo?<kgwait> Desculpa. Normalmente eu estou mais apresentável quando conheço alunos novos.
+db:c225:e89:M	OPCAO	Você está indo muito bem.
+db:c225:e90:D	FALA:Principal	Quem me dera...<kgwait> Enfim, como você abriu aquela jaula?
+db:c225:e91:M	OPCAO	Acho que sim.
+db:c225:e92:D	FALA:Principal	Ah, espera. Esqueci. A entrega da Applesoft atrasou. Se ao menos a gente tivesse aquilo, talvez desse pra curar o Kevin.
+db:c225:e93:M	OPCAO	É isto?
+db:c225:e94:D	FALA:Principal	Ora, é sim!<kgwait> Que estupendo!<kgwait> Tem um aparelho especial que eu inventei atrás dos lasers!<kgwait> Coloque a cura nele! Rápido, antes que o sinal toque e o Kevin acorde!
+db:c225:e95:M	OPCAO	Vou ver o que posso fazer.
+db:c225:e96:M	OPCAO	Ah, droga.
+db:c225:e97:D	FALA:Principal	Pois é. É melhor você sair daqui quando o sinal tocar. Se o Kevin acordar e a gente não tiver como pará-lo, provavelmente vamos morrer.
+db:c225:e98:M	OPCAO	Então já vou indo.
+db:c225:e99:D	FALA:Principal	Pegue o código pra desativar os lasers! Rápido!<kgwait> Antes que o Kevin acorde!
+db:c225:e100:M	OPCAO	Tô nessa.
+db:c225:e101:D	FALA:Principal	Você precisa sair daqui antes que o sinal toque! Vai acordar o Kevin e aí ele vai te matar!
+db:c225:e102:M	OPCAO	Isto é a cura?
+db:c225:e103:M	OPCAO	(Ir embora.)
+db:c225:e104:D	FALA:Principal	Espero que você tenha feito isso direito!<kgwait> Atire a cura nele! Depressa! Fogo!
+db:c225:e105:M	OPCAO	(Disparar a arma.)
+db:c225:e106:D	FALA:Principal	Kevin?<kgwait> Você está bem? Ainda está aí dentro?
+db:c225:e108:D	FALA:Principal	Haha!<kgwait> Muito bem, Kevin!<kgwait> Acho que está na hora de tomarmos a nossa escola de volta do nosso zelador traiçoeiro! O que me diz?
+db:c225:e110:D	FALA:Principal	Tem tanta coisa pra fazer! Temos que curar você, claro, e tem a segurança pra resolver, e o próprio Regis.
+db:c225:e112:D	FALA:Computer	ALERTA!!<kgwait> ALERTA!!<kgwait> SEGURANÇA DO LABORATÓRIO COMPROMETIDA!! ESPÉCIME KEVIN ESCAPOU DO CATIVEIRO!!
+db:c225:e113:D	FALA:Computer	MEDIDA DE SEGURANÇA DO LABORATÓRIO ATIVADA. SEQUÊNCIA DE AUTODESTRUIÇÃO INICIADA.
+db:c225:e114:D	FALA:Principal	Não se depender de mim!
+db:c225:e116:D	FALA:Principal	Devo conseguir anular tudo por este console!<kgwait> Ninguém vai explodir hoje! Não senhor!
+db:c225:e117:D	FALA:Principal	Pronto!<kgwait> Isso deve impedir, mas o Regis vai ter recebido um aviso de que algo deu errado aqui embaixo.
+db:c225:e118:M	OPCAO	Então, e agora?
+db:c225:e119:D	FALA:Principal	Vou mandar você de volta pra sua sala pelo sistema de alçapões. Precisamos do máximo possível de animais infectados pela gosma. Cure eles do jeito que você curou o Kevin e traga eles aqui pra baixo.
+db:c225:e120:M	OPCAO	Por quê?
+db:c225:e121:D	FALA:Principal	A versão curta é que tudo que é curado começa a produzir antigosma.<kgwait> Se a gente juntar antigosma suficiente, dá pra reverter totalmente o processo de mutação!
+db:c225:e122:M	OPCAO	Antigosma?
+db:c225:e123:D	FALA:Principal	Algum problema?
+db:c225:e124:M	OPCAO	Não.
+db:c225:e125:M	OPCAO	É um nome bobo.
+db:c225:e126:D	FALA:Principal	Eu disse pro Scippio que era um nome bobo!<kgwait> Eu sabia! A gente devia ter chamado de 'Amsog.'
+db:c225:e127:M	OPCAO	Gostei.
+db:c225:e128:M	OPCAO	Não é melhor.
+db:c225:e129:M	OPCAO	Amsog?
+db:c225:e130:D	FALA:Principal	'Gosma' de trás pra frente!<kgwait> 'AMSOG!'<kgwait> É genial, não é?
+db:c225:e131:M	OPCAO	Sim.
+db:c225:e132:M	OPCAO	Não.
+db:c225:e133:D	FALA:Principal	Haha!<kgwait> Eu sabia que ia gostar de você! O Scippio não entende nada de marketing. Tome. Fique com uma pelúcia Monstermon por ser esperto.
+db:c225:e134:M	OPCAO	Valeu!
+db:c225:e135:D	FALA:Principal	Quem diria?!<kgwait> Não importa o nome, você vai precisar curar os dois coelhinhos, o peixe, o passarinho e o Booboo.
+db:c225:e136:D	FALA:Principal	Hmmm... <kgwait>Tá bom.<kgwait> Enfim, devem ter dois coelhinhos, um peixe, um passarinho e o Booboo.
+db:c225:e137:M	OPCAO	Tô nessa.
+db:c225:e138:D	FALA:Principal	A câmara de reversão que pode consertar o Kevin fica logo depois desta porta à minha direita. Vou começar a hackear pra ver se consigo abrir.
+db:c225:e139:M	OPCAO	Vai com Deus.
+db:c225:e140:D	FALA:Principal	Ah!<kgwait> Antes de ir. Pegue isto. Entregue ao Davey.<kgwait> Ele vai... <kgwait>ele vai saber o que significa.
+db:c225:e141:M	OPCAO	Hmmm... tá.
+db:c225:e142:D	FALA:Principal	Certo. Isso deve resolver. Uma criança, SUBINDO!
+db:c225:e143:M	OPCAO	(Subir.)
+db:c225:e144:D	FALA:Principal	Agora, de volta ao trabalho. Você vai precisar curar os dois coelhinhos, o peixe, o passarinho e o Booboo.
+db:c225:e145:D	FALA:Computer	ANULAÇÃO DE EMERGÊNCIA ATIVADA. SEQUÊNCIA DE AUTODESTRUIÇÃO ENCERRADA. TENHA UM BOM DIA.
+db:c225:e147:D	FALA:Principal	Ache aquele código e tire a Alice daqui!<kgwait> É a única coisa boa que pode sair desta semana miserável.
+db:c225:e148:M	OPCAO	Tô trabalhando nisso.
+db:c225:e149:D	FALA:Computer	ERRO! CÓDIGO INVÁLIDO DIGITADO! ATIVANDO MEDIDAS DE SEGURANÇA BIP-BOP.
+db:c225:e151:D	FALA:Principal	Você tem que digitar o código anterior pra impedir o chão elétrico de ativar.
+db:c225:e152:M	OPCAO	Não vi o código.
+db:c225:e153:M	OPCAO	Tô nessa.
+db:c225:e154:D	FALA:Principal	Ah!<kgwait> Hã... <kgwait>bom, eu sei que começava e terminava com um círculo e tinha uma forma azul no meio.
+db:c225:e155:M	OPCAO	Isso ajuda um pouco.
+db:c225:e156:D	FALA:Computer	ERRO! ALTITUDE DO DIRETOR REGISTRADA ACIMA DO LABORATÓRIO. MEDIDAS DE SEGURANÇA ATIVADAS.

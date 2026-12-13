@@ -1,0 +1,200 @@
+tt:1014:GameBy	UI:CreditsScene	Um jogo de<br>Connor Boyle e Sean Young
+tt:1014:OST1	UI:CreditsScene	Trilha sonora do Kindergarten 3 por<br>Mo Jaux
+tt:1014:OST2	UI:CreditsScene	Trilha sonora do Kindergarten 2 por<br>Bashi Boizu
+tt:1014:OST3	UI:CreditsScene	Trilha sonora do Kindergarten por<br>Muz Station Productions
+tt:1014:AlphaTesters	UI:CreditsScene	Testadores Alfa
+tt:1014:Garrett	UI:CreditsScene	Garrett Boyle
+tt:1014:Lindsey	UI:CreditsScene	Lindsey Westbrook
+tt:1014:Haley	UI:CreditsScene	Haley Sehgal
+tt:1014:Ryan	UI:CreditsScene	Ryan Boyle
+tt:1014:Dennis	UI:CreditsScene	Dennis Chambers
+tt:1014:Bella	UI:CreditsScene	Bella Chung
+tt:1014:Colston	UI:CreditsScene	Colston "Scurble" Holbrook
+tt:1014:Scar	UI:CreditsScene	Thomas "ScarC" Carpenter
+tt:1014:Joker	UI:CreditsScene	Lane "JokerFactor" Monson
+tt:1014:Devin	UI:CreditsScene	Devin Cole
+tt:1014:Bucket	UI:CreditsScene	Mr. Bucket
+tt:1014:Cristian	UI:CreditsScene	Cristian Lopina
+tt:1014:SpecialThanks	UI:CreditsScene	Agradecimentos Especiais
+tt:1014:Sibs	UI:CreditsScene	Irmãos, parceiros e Lindsey
+tt:1014:Tendy	UI:CreditsScene	Tendy Tuesday on Wednesday
+tt:1014:Speedrun	UI:CreditsScene	A comunidade de speedrun do Kindergarten
+tt:1014:PixelCrushers	UI:CreditsScene	PixelCrushers
+tt:1014:Theorists	UI:CreditsScene	The Game Theorists
+tt:1014:Jack	UI:CreditsScene	JackSepticEye
+tt:1014:Cory	UI:CreditsScene	CoryXKenshin
+tt:1014:Gloom	UI:CreditsScene	Gloom
+tt:1014:Razz	UI:CreditsScene	RazzBowski
+tt:1014:Ohm	UI:CreditsScene	Ohmwrecker
+tt:1014:8Bit	UI:CreditsScene	8-BitRyan
+tt:1014:Random	UI:CreditsScene	Random Encounters
+tt:1014:Bijuu	UI:CreditsScene	Bijuu Mike
+tt:1014:Waligug	UI:CreditsScene	Waligug
+tt:1014:Kubz	UI:CreditsScene	Kubz Scouts
+tt:1014:Fat	UI:CreditsScene	FatMemeGod
+tt:1014:Captain	UI:CreditsScene	CaptainSauce
+tt:1014:Eazy	UI:CreditsScene	EazySpeezy
+tt:1014:Thanks	UI:CreditsScene	Obrigado por jogar!
+tt:1014:Continue	UI:CreditsScene	Kindergarten continua na quinta-feira.
+tt:1014:ChineseLocalization	UI:CreditsScene	Localização em Chinês
+tt:1014:ZH1	UI:CreditsScene	天哪那是什么
+tt:1014:ZH2	UI:CreditsScene	琪露诺
+tt:1014:ZH3	UI:CreditsScene	叶酸林檎
+tt:1014:ZH4	UI:CreditsScene	LingIka
+tt:1014:ZH5	UI:CreditsScene	Amber
+tt:1014:ZH6	UI:CreditsScene	Reverie
+tt:1014:ZH7	UI:CreditsScene	kfft
+tt:1014:ZH8	UI:CreditsScene	DestinationZero
+tt:1014:ZH9	UI:CreditsScene	联邦猩红电磁镇压警棍
+tt:1014:ZH10	UI:CreditsScene	AZS
+tt:1014:Legal	UI:CreditsScene	Kindergarten, Kindergarten 2, Kindergarten Buddy Edition e Kindergarten 3 são Copyright ©2017-2025 de Con Man Games e SmashGames. Todos os direitos reservados.
+tt:1014:ZHGroupName	UI:CreditsScene	坏人汉化组：
+tt:1014:RussianLocalization	UI:CreditsScene	Localização em Russo
+tt:1014:RU1	UI:CreditsScene	Leon Brucho
+tt:1014:RU2	UI:CreditsScene	Ivan "Vantuzz" Lobachev
+tt:1014:RU3	UI:CreditsScene	Nikita Karton
+tt:1014:RU4	UI:CreditsScene	Pavel "PaulSipid" Kostylev
+tt:1014:RU5	UI:CreditsScene	Ambigram
+tt:1015:Anvil	UI:Deaths	Essa foi a manobra de zeladoria errada.
+tt:1015:BearTrap	UI:Deaths	A armadilha funciona com coelhinhos E com crianças.
+tt:1015:Bird	UI:Deaths	Crá crá crá-crunch!
+tt:1015:Gator	UI:Deaths	Você deu mesmo um 'bup' no jacaré?
+tt:1015:GooPoison	UI:Deaths	Você devia mesmo ir ver a enfermeira antes de o sinal tocar.
+tt:1015:TrapDoor	UI:Deaths	Talvez o Sr. Scippio estivesse tentando te avisar de algo em segredo.
+tt:1015:OfficePit	UI:Deaths	Quem é que põe um buraco gigante na sala do diretor?
+tt:1015:Rabbit	UI:Deaths	É igualzinho àquele coelho daquele filme!
+tt:1015:WrongBook	UI:Deaths	Esse era o livro errado.
+tt:1015:Flowers	UI:Deaths	As flores azuis têm mesmo um cheiro esquisito.
+tt:1015:NuggetMonster	UI:Deaths	O Nugget ficou bem diferente depois que comeu gosma e quebrou as pernas.
+tt:1015:Beanstalk	UI:Deaths	Seria ótimo se tivesse um pé de feijão ali.
+tt:1015:VendingMachine	UI:Deaths	Máquinas de lanches são muito pesadas.
+tt:1015:Kevin	UI:Deaths	Esse sinal é alto mesmo!
+tt:1015:GooDog	UI:Deaths	Cachorrinho feio!
+tt:1015:Fire	UI:Deaths	Tocar no fogo é ruim.
+tt:1015:FireLeaveBathroom	UI:Deaths	Você ia mesmo deixar ela pegando fogo daquele jeito?
+tt:1015:FireUseApple	UI:Deaths	Talvez seja bom tratar a professora em chamas com um pouco mais de urgência.
+tt:1015:Helicopter	UI:Deaths	Esses mísseis funcionam mesmo!
+tt:1015:Electrocution	UI:Deaths	Essas medidas de segurança do laboratório doem mesmo.
+tt:1015:LabExplode	UI:Deaths	Você devia sair do laboratório ANTES de ele explodir. Não depois.
+tt:1015:Creature	UI:Deaths	Eu gostava mais da Alice antes de ela virar uma criatura assassina.
+tt:1015:LawnMower	UI:Deaths	Quem poderia imaginar uma coisa dessas?
+tt:1015:Bird2	UI:Deaths	Esqueceu da promessa do Passarinho?
+tt:1015:BirdNuggetDead	UI:Deaths	O Nugget provavelmente convenceria o pássaro a não fazer isso com você se não estivesse morto.
+tt:1015:BirdNuggetStudyHall	UI:Deaths	O Nugget provavelmente convenceria o pássaro a não fazer isso com você se não estivesse na Sala de Estudos.
+tt:1015:Dive	UI:Deaths	O que você achou que ia acontecer?
+tt:1015:Meteor	UI:Deaths	Tente não estar no telhado quando o dia acabar.
+tt:1015:Kevin2	UI:Deaths	Você devia dar ao Kevin algo que simbolize amizade. Um nugget gostoso, talvez?
+tt:1015:BeepBoop	UI:Deaths	Bip. Bip. Biiiiiiiiiiiiiiiip.
+tt:1015:KevinHay	UI:Deaths	Pisar no feno é um ótimo jeito de acordar o Kevin.
+tt:1015:NoRecruits	UI:Deaths	A professora quer muito essas assinaturas.
+tt:1015:WrongFlowers	UI:Deaths	Essas flores são meio perigosas.
+tt:1015:HaveGun	UI:Deaths	Eu usaria a arma em alguma coisa...ou alguém antes de o robô chegar.
+tt:1015:BeepBoopAustin	UI:Deaths	Se ao menos tivesse alguém que pudesse jogar algo no robô...se ao menos.
+tt:1015:BeepBoopDavey	UI:Deaths	Se ao menos tivesse algo afiado e pesado para fazer o robô em pedaços...
+tt:1015:CannonBackInside	UI:Deaths	Ele não vai simplesmente deixar você voltar para dentro.
+tt:1015:CannonHelpNugget	UI:Deaths	Ele não vai simplesmente deixar você ajudar o Nugget.
+tt:1015:CannonWaitAround	UI:Deaths	Você meio que merece um tiro de canhão na cara se vai ficar só esperando assim.
+tt:1015:BoobooShouldKnow	UI:Deaths	A essa altura, acho que você já devia saber o que acontece quando chega perto demais do Booboo.
+tt:1015:BoobooSniff	UI:Deaths	Ele consegue farejar você em qualquer lugar.
+tt:1015:BoobooSaveNugget	UI:Deaths	Ache um jeito de dominar o Booboo antes que o braço do Nugget não aguente mais.
+tt:1015:BeepboopFinalBooboo	UI:Deaths	O Booboo não tem um bom jeito de parar o Bipbup.
+tt:1015:BeepboopFinalBunny	UI:Deaths	O Coelhinho não tem um bom jeito de parar o Bipbup.
+tt:1015:BeepboopFinalGuppy	UI:Deaths	O Guppy não é tão eficaz quanto uma pedra na hora de parar o Bipbup.
+tt:1015:RegisBunny	UI:Deaths	O Regis sabe lidar com o Coelhinho.
+tt:1015:RegisGuppy	UI:Deaths	O Guppy não basta para impedir o Regis de dar um tiro na sua cara.
+tt:1015:GuppyMissile	UI:Deaths	O Guppy NÃO consegue parar o míssil.
+tt:1015:DaveyDeath	UI:Deaths	Você não consegue salvar o Kevin sem o Davey.
+tt:1015:DaveyDied	UI:Deaths	O Davey morreu.
+tt:1015:YouDied	UI:Deaths	Você morreu.
+tt:1015:LindaDied	UI:Deaths	A Linda morreu.
+tt:1015:NoGuppy	UI:Deaths	Aquela teria sido uma boa hora para mandar o Guppy.
+tt:1015:HideLaser	UI:Deaths	É melhor você se esconder daquele laser.
+tt:1015:DontShootLindaLab3	UI:Deaths	Que tal não atirar no lagarto gigante que está tentando te ajudar?
+tt:1015:DontDoubleShootLab3	UI:Deaths	Que tal mirar num alvo diferente da próxima vez?
+tt:1015:WrongSpot	UI:Deaths	Esse era o esconderijo errado.
+tt:1015:AntiGoo1EarlyLab3	UI:Deaths	O Regis não estava perto o bastante do tanque de antigosma.
+tt:1015:OrbShotLab3	UI:Deaths	Talvez seja melhor lidar com o orbe um pouco mais tarde.
+tt:1015:GetBandagesDeath	UI:Deaths	Ele quer muito, muito esses curativos.
+tt:1015:GoInsideDeath	UI:Deaths	É melhor você entrar para pegar esses curativos.
+tt:1015:NoArmDeath	UI:Deaths	Sem braço. Sem vida.
+tt:1015:NoCarrotDeath	UI:Deaths	Cenouras são ótimas iscas de coelho.
+tt:1015:NoBoopDeath	UI:Deaths	Você devia dar um bup e correr.
+tt:1015:NoBaitDeath	UI:Deaths	Eu poria a isca no X da próxima vez.
+tt:1015:ShowUpDeath	UI:Deaths	Você sabia que ele ia matar alguma coisa hoje.
+tt:1015:Kicked	UI:Deaths	As pernas dele estão MUITO fortes agora.
+tt:1015:GooCore	UI:Deaths	Ache um lugar para pôr aquela coisa de gosma ou ela vai explodir.
+tt:1015:EarlyLab	UI:Deaths	É melhor esperar o Regis sair dali para descer pelo escorregador.
+tt:1015:InvalidCode	UI:Deaths	Esse código não era válido.
+tt:1015:BoobooHallway	UI:Deaths	Algo ruim aconteceu.
+tt:1015:BeepBoopEmmy	UI:Deaths	Talvez alguém pudesse causar uns problemas elétricos no robô?
+tt:1015:VendingMachineDuck	UI:Deaths	Esse não era um quá-código válido.
+tt:1015:BoobooTree	UI:Deaths	Acho que o Booboo está meio territorial com aquela árvore agora.
+tt:1015:BoobooFort	UI:Deaths	Eu ficaria longe do Booboo enquanto ele tenta subir no forte.
+tt:1015:BoobooRock	UI:Deaths	Mesmo que ele esteja distraído, é melhor ficar longe do Booboo.
+tt:1015:BoobooTreeHide	UI:Deaths	Você também não consegue se esconder dele na árvore.
+tt:1015:AlcoveRabbit	UI:Deaths	Você deveria temer o coelhinho.
+tt:1015:ReturnPass	UI:Deaths	Devolva o passe do corredor antes de o sinal tocar.
+tt:1015:DeadFelix	UI:Deaths	Faça a enfermeira consertar a cara do Felix.
+tt:1015:Death.Anvil	UI:Deaths	Essa foi a manobra de zelador errada.
+tt:1015:WrongCarCode	UI:Deaths	Essa era a ordem errada dos carros.
+tt:1016:0	UI:LabCodes	quadrado vermelho
+tt:1016:1	UI:LabCodes	quadrado verde
+tt:1016:2	UI:LabCodes	quadrado azul
+tt:1016:3	UI:LabCodes	círculo vermelho
+tt:1016:4	UI:LabCodes	círculo verde
+tt:1016:5	UI:LabCodes	círculo azul
+tt:1016:6	UI:LabCodes	triângulo vermelho
+tt:1016:7	UI:LabCodes	triângulo verde
+tt:1016:8	UI:LabCodes	triângulo azul
+tt:1017:TeacherDescription	UI:MissionMap	Comece a missão lendo o panfleto na parede e depois falando com a professora.
+tt:1017:JanitorDescription	UI:MissionMap	Comece a missão ajudando o Zelador a conseguir uns curativos.
+tt:1017:CarlaDescription	UI:MissionMap	Comece a missão fazendo a Cindy ajudar no jardim da Emmy e depois falando com a Carla.
+tt:1017:DaveyDescription	UI:MissionMap	Comece a missão provando seu valor ao Davey levando uma surra do Zelador.
+tt:1017:EmmyDescription	UI:MissionMap	Comece a missão fazendo a Cindy ajudar no jardim da Emmy e depois achando um jeito de entrar.
+tt:1017:FelixDescription	UI:MissionMap	Comece a missão conseguindo um núcleo de gosma.
+tt:1017:AliceDescription	UI:MissionMap	Comece a missão devolvendo o diário da Alice.
+tt:1017:NuggetDescription	UI:MissionMap	Comece a tarefa dando a flor branca ao Nugget.
+tt:1017:LilyDescription	UI:MissionMap	Comece a tarefa abrindo a jaula no laboratório.
+tt:1017:TeacherTitle	UI:MissionMap	O Show Tem Que Continuar
+tt:1017:CarlaTitle	UI:MissionMap	A Grade Fuga
+tt:1017:JanitorTitle	UI:MissionMap	Assassino de Sangue Frio
+tt:1017:DaveyTitle	UI:MissionMap	Jacarade
+tt:1017:EmmyTitle	UI:MissionMap	Jardim do Emmyden
+tt:1017:FelixTitle	UI:MissionMap	Pais Helicóptero
+tt:1017:AliceTitle	UI:MissionMap	O Que Aconteceu na Segunda?
+tt:1017:NuggetTitle	UI:MissionMap	Nuggeu e Lilieta
+tt:1017:LilyTitle	UI:MissionMap	Chamando o Dr. Gosmolittle
+tt:1017:Requirement1	UI:MissionMap	Complete {0} para liberar esta tarefa.
+tt:1017:Requirement2	UI:MissionMap	Complete {0} e {1} para liberar esta tarefa.
+tt:1017:Requirement3	UI:MissionMap	Complete {0}, {1} e {2} para liberar esta tarefa.
+tt:1017:Requirement4	UI:MissionMap	Complete {0}, {1}, {2} e {3} para liberar esta tarefa.
+tt:1017:Requirements	UI:MissionMap	Requisitos
+tt:1017:None	UI:MissionMap	Nenhum
+tt:1018:Slurpolotl	UI:Monstermon	Um dos muitos discípulos do Sugador.
+tt:1018:Bung Deetle	UI:Monstermon	Vive em bontes de mosta.
+tt:1018:Stoic Seagull	UI:Monstermon	Totalmente sem expressão enquanto tenta roubar seu sanduíche.
+tt:1018:Bloaty	UI:Monstermon	Isso não é um olho, é o umbigo dele.
+tt:1018:Disappointed Snake	UI:Monstermon	Igualzinha ao seu pai...
+tt:1018:Petty Piranha	UI:Monstermon	Só está um pouco chateada porque você pegou mais carne no último frenesi de comida.
+tt:1018:Carnivorous Nimbus	UI:Monstermon	Conhecido por comer pássaros e aviões. É comum encontrá-los sobre o Triângulo das Bermudas.
+tt:1018:Dumb Fish	UI:Monstermon	Mais burro ainda que um peixinho-dourado comum.
+tt:1018:Hard Boogar	UI:Monstermon	Tirar uma dessas dá uma satisfação estranha.
+tt:1018:Ultralodon	UI:Monstermon	No topo do topo da cadeia alimentar. Só come megalodontes.
+tt:1018:Birb	UI:Monstermon	É só um bom e velho Passarim.
+tt:1018:Suspicious Lion	UI:Monstermon	Ele te olha como se soubesse o que você fez...ou como se fosse te comer.
+tt:1018:Balloon Boar	UI:Monstermon	Isso é só uma espinha. Foram as crianças da escola dele que inventaram o nome.
+tt:1018:Bullzerker	UI:Monstermon	Fica furioso com a cor vermelha. Não mostre um espelho para ele.
+tt:1018:Man On Fire	UI:Monstermon	Alguém quer ajudar ele?
+tt:1018:Cigaretmon	UI:Monstermon	Causa dano dando câncer de pulmão aos oponentes.
+tt:1018:Cyclops Duckling	UI:Monstermon	Não é uma raça especial de patinho. Só teve o olho bicado por um patinho maior.
+tt:1018:Hearty Heart	UI:Monstermon	Ele só fica feliz de ver os outros felizes.
+tt:1018:Jawless Dog	UI:Monstermon	Só comida pastosa.
+tt:1018:Chair of Spikes	UI:Monstermon	Ainda é mais confortável que a maioria das cadeiras de escola.
+tt:1018:Frowny Frog	UI:Monstermon	Alguém comeu as pernas dele. :(
+tt:1018:Mean Green Penguin	UI:Monstermon	O que é estranho, porque pinguins verdes costumam ser muito amigáveis.
+tt:1018:Tree Froggy	UI:Monstermon	Você já sabe que isso é só uma perereca feita de árvore.
+tt:1018:Thikorita	UI:Monstermon	Usa a folha na cabeça para cortar..nada. É uma folha.
+tt:1018:Shrewd Goblin	UI:Monstermon	Vende qualquer coisa para qualquer um, a menos que a pessoa não queira comprar.
+tt:1018:Literally Grass	UI:Monstermon	Só meio que cresce ali.
+tt:1018:Ohfaka Tornado	UI:Monstermon	Dizem que quem o vê não resiste a dizer o nome dele.
+tt:1018:Monstrous Flytrap	UI:Monstermon	A única espécie de planta conhecida por caçar suas presas.

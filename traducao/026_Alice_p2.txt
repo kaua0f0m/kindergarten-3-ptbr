@@ -1,0 +1,176 @@
+db:c88:e90:D	FALA:Cindy	O quê?! Achei que a calculadora era pra ajudar!
+db:c88:e91:D	FALA:Alice	Nossa. Mesmo com calculadora, sua filha ainda vai repetir de ano.
+db:c88:e92:D	FALA:Cindy	Cala a boca! A gente vai descobrir o que houve!
+db:c88:e93:D	FALA:Cindy	Seja sincero comigo! Você ficou bêbado o tempo todo enquanto ajudava na lição de casa?
+db:c88:e94:M	OPCAO	Sim.
+db:c88:e95:M	OPCAO	Não.
+db:c88:e96:D	FALA:Cindy	Nossa, credo. Nem vai dourar a pílula pra mim? Tá bom. Pega essa sua bebida idiota de volta. Pelo jeito, esconder não está adiantando!
+db:c88:e97:D	FALA:Cindy	Mentiroso. 
+db:c88:e98:M	OPCAO	Tá bom. Sim.
+db:c88:e99:D	FALA:Teacher	<wave>Tocou o sinal! Hora de mastigar!<kgwait><br>Podem sair, que é hora de almoçar!</wave>
+db:c88:e100:D	FALA:Alice	Vamos resolver isso no almoço.
+db:c88:e101:D	FALA:Cindy	Ah, faça-me o favor. Não vou te ajudar.
+db:c88:e102:D	FALA:Alice	Ainda bem que eu só estava falando com quem tem cérebro na cabeça.<kgwait> Vamos sair daqui.
+db:c88:e103:M	OPCAO	(Sair daqui.)
+db:c88:e104:D	FALA:Alice	*Suspiro*<kgwait> Não é a mesma coisa sem o Kevin.
+db:c88:e105:M	OPCAO	O que foi?
+db:c88:e106:M	OPCAO	(Ir embora.)
+db:c88:e107:D	FALA:Alice	Ah, oi. <kgwait>É que eu brincava de casinha com o Kevin, mas ele sumiu. Sinto que sei o que aconteceu com ele, mas não consigo lembrar.
+db:c88:e108:M	OPCAO	Que chato.
+db:c88:e109:D	FALA:Alice	Aquela coisa é horrível demais. Por favor, tira ela de perto de mim.
+db:c88:e110:M	OPCAO	Tô tentando.
+db:c88:e112:D	FALA:Alice	Destrói essa coisa horrorosa enquanto ela tá caída! Quebra em pedacinhos!
+db:c88:e113:D	FALA:Alice	Aquilo disse que ia se autodestruir?!<kgwait> Eu odeio tanto essa coisa! Você tem que impedir!
+db:c88:e114:D	FALA:Alice	Ainda bem que finalmente acabou-<kgwait> Ei, que barulho é esse?
+db:c88:e115:M	OPCAO	Esta coisa.
+db:c88:e116:D	FALA:Alice	Bom, se vem daquele robô monstruoso, deve ser má notícia. Eu jogaria fora.
+db:c88:e117:D	FALA:Alice	*Afe*<kgwait> Essa menina horrível vai transformar a brincadeira de casinha num saco.<kgwait> Consegue fazer ela entrar na brincadeira?
+db:c88:e118:M	OPCAO	Vou tentar.
+db:c88:e119:D	FALA:Alice	Você devia ir buscar a sua filha.<kgwait> O Austin vai voltar a qualquer minuto com o meu filho.
+db:c88:e120:M	OPCAO	Deixa comigo.
+db:c88:e121:D	FALA:Alice	Odeio dividir com pirralha. Do que ela tá falando? Alguma coisa de metal?
+db:c88:e122:M	OPCAO	Sei lá.
+db:c89:e2:D	FALA:Alice	Hmmm...<kgwait> Não parece ter nada fora do normal.
+db:c89:e3:M	OPCAO	O que você está fazendo?
+db:c89:e4:M	OPCAO	(Ir embora.)
+db:c89:e5:D	FALA:Alice	Tô tentando lembrar o que aconteceu comigo na segunda. A última coisa que eu lembro é de descer pelo escorregador.
+db:c89:e6:M	OPCAO	Acho que ele vai pra debaixo da terra.
+db:c89:e7:M	OPCAO	O que aconteceu na segunda?
+db:c89:e8:D	FALA:Alice	A última coisa que eu lembro é de descer pelo escorregador. O resto do dia é um borrão.
+db:c89:e9:M	OPCAO	Interessante.
+db:c89:e10:D	FALA:Alice	Ei, acha que pode me fazer um favor? Pode descer pelo escorregador e ver o que acontece?
+db:c89:e11:M	OPCAO	Claro.
+db:c89:e12:M	OPCAO	Por que não você?
+db:c89:e13:M	OPCAO	De jeito nenhum.
+db:c89:e14:D	FALA:Alice	Afe.<kgwait> Tá bom. Vou achar alguém que não seja tão medroso.
+db:c89:e15:M	OPCAO	Faça isso.
+db:c89:e16:D	FALA:Alice	Porque da última vez que eu desci nessa coisa, eu acordei numa poça de gosma! E aí, vai ou não vai?
+db:c89:e17:D	FALA:Alice	Demais!<kgwait> Vou ficar aqui esperando você, tomara, reaparecer.
+db:c89:e18:M	OPCAO	Tomara?
+db:c89:e19:D	FALA:Alice	É! Você vai ficar bem. Vai logo!
+db:c89:e20:M	OPCAO	(Ir logo.)
+db:c89:e21:D	FALA:Alice	A gente consegue. Dá pra salvar o Kevin mesmo sem a Lily. Usa o controle do escorregador e vamos lá!
+db:c89:e22:M	OPCAO	Deixa comigo.
+db:c89:e23:D	FALA:Alice	Ah!<kgwait> É o sinal!<kgwait> Rápido!<kgwait> Vamos!
+db:c89:e24:M	OPCAO	(Ir.)
+db:c89:e25:D	FALA:Alice	Nossa! Foi muito doido!<kgwait> Não acredito nesse dia. Essa história toda vai muito mais fundo!
+db:c89:e26:M	OPCAO	Como assim?
+db:c89:e27:D	FALA:Austin	A gente ficou tão preocupado!<kgwait> Tentei descer atrás de vocês, mas não me deixou!
+db:c89:e28:D	FALA:Alice	É! Foi muito doido!<kgwait> Tem tubos! E jaulas! E o diretor tá lá emba-
+db:c89:e40:D	FALA:Alice	...Estava. Ele estava lá embaixo.
+db:c89:e41:D	FALA:Austin	Mas você lembra o que aconteceu com você?
+db:c89:e42:D	FALA:Alice	Lembro!<kgwait> O escorregador escaneia as crianças atrás de um certo gene que reage à gosma verde! Algumas crianças aguentam a gosma, e isso faz elas poderem virar monstros!
+db:c89:e43:D	FALA:Lily	Foi o que eu pensei!<kgwait> É por isso que levaram o Billy! Ele tem o gene!
+db:c89:e44:D	FALA:Alice	Isso! Eu também!<kgwait> Depois que a gente é exposto à gosma e passa por um trauma, a gente vira monstro!
+db:c89:e45:D	FALA:Lily	Então como você foi parar na escola em que estava ontem?
+db:c89:e46:D	FALA:Alice	Tem uma série de túneis ligando as escolas primárias da região! Parecia uma escola bem antiga, só que debaixo da terra!
+db:c89:e47:D	FALA:Austin	E o Kevin?
+db:c89:e48:D	FALA:Alice	Ele já tinha sumido quando a gente chegou.<kgwait> Devem estar levando ele pra outra escola da região. A gente vai ter que seguir eles amanhã.
+db:c89:e49:D	FALA:Austin	Bom plano.<kgwait> Eu bem que preciso descansar depois do que aconteceu hoje... <kgwait>E, hã... <kgwait>Alice...<kgwait> Eu-<kgwait> Que bom que você tá bem.
+db:c89:e51:D	FALA:Alice	A gente também devia ir pra casa.<kgwait> Você ainda tem meu decodificador?
+db:c89:e52:M	OPCAO	Tenho.
+db:c89:e53:M	OPCAO	Não.
+db:c89:e54:D	FALA:Alice	Hmmm...<kgwait> Acho que ele não serve muito pra gente agora que o laboratório explodiu.<kgwait> Pode ficar com ele se quiser.
+db:c89:e55:M	OPCAO	Acho que vou ficar.
+db:c89:e56:D	FALA:Lily	Vou falar com o Billy e contar o que descobrimos hoje. Vamos bolar um plano pra amanhã.
+db:c89:e57:M	OPCAO	Beleza.
+db:c89:e58:D	FALA:Lily	Vamos nessa!
+db:c89:e59:M	OPCAO	(Ir nessa.)
+db:c89:e60:D	FALA:Alice	Espera...<kgwait> Então como você sabia o código pra ligar o escorregador?
+db:c89:e61:M	OPCAO	Chute de sorte?
+db:c89:e62:D	FALA:Alice	Seeeeeei.<kgwait> Você sabe que tem mais de 700 combinações, e você simplesmente chutou a certa?
+db:c89:e63:D	FALA:Lily	Ele sempre parece saber do que eu vou precisar pros meus planos. Como você faz isso?
+db:c89:e64:M	OPCAO	(Dar de ombros.)
+db:c89:e65:D	FALA:Alice	Hmmm...<kgwait> Tanto faz.<kgwait> Acho que deu certo, mas tô de olho em você.
+db:c89:e66:D	FALA:Lily	De qualquer jeito, conseguimos muita informação boa hoje. Vou falar com o Billy e a gente bola um plano pra achar o Kevin amanhã.
+db:c234:e88:D	FALA:Alice	Ei, Austin!<kgwait> Preciso te pedir um favor.
+db:c234:e89:D	FALA:Austin	Ah!<kgwait> Hã...<kgwait> *aham*<kgwait> Oi, Alice!<kgwait> E aí?
+db:c234:e90:D	FALA:Alice	Preciso da sua ajuda pra recriar o meu dia. Quer brincar de casinha comigo na aula da manhã?
+db:c234:e91:D	FALA:Austin	Hã, quero!<kgwait> Claro!
+db:c234:e92:D	FALA:Austin	Quer dizer... <kgwait>é, acho que seria legal.
+db:c234:e93:D	FALA:Alice	Legal! Valeu!
+db:c234:e94:D	FALA:Austin	Ei! Quer me ver jogar esta pedra através daquela janela?
+db:c234:e95:D	FALA:Alice	Hummmm... não muito-
+db:c234:e96:D	FALA:Austin	*IÁÁ!*
+db:c234:e98:D	FALA:Austin	Ei! Você me viu jogar aquela pedra mais cedo?
+db:c234:e99:D	FALA:Alice	Foi por isso que a Emmy estava chorando?
+db:c234:e100:D	FALA:Austin	Hããã...<kgwait> Não! Aquilo foi outra coisa!<kgwait> Enfim, te vejo na aula da manhã!
+db:c236:e2:D	FALA:Alice	Sr. Scippio?! Qual é, abre aí! Sou eu! A Alice!<kgwait> Preciso falar com você!
+db:c236:e3:M	OPCAO	Eu tenho uísque!
+db:c236:e4:M	OPCAO	(Deixar ela gritar com a porta.)
+db:c236:e5:D	FALA:Alice	Ouvi a porta destrancar. Boa ideia, garoto!
+db:c236:e6:M	OPCAO	Sou cheio delas.
+db:c236:e7:D	FALA:Alice	Vamos falar com ele. Aposto que ele sabe alguma coisa do meu sumiço.
+db:c236:e8:M	OPCAO	Logo atrás de você.
+db:c236:e9:D	FALA:Alice	Droga!<kgwait> Ele não responde!<kgwait> Vou ter que pensar em outra coisa.
+db:c236:e12:D	FALA:Alice	Ah, oi!<kgwait> Acabaram de me chamar na sala do diretor. Acho que vou confrontar o Regis e ver o que ele sabe.
+db:c236:e13:M	OPCAO	Boa sorte.
+db:c236:e14:M	OPCAO	Ele vai te jogar num buraco.
+db:c236:e15:D	FALA:Alice	Ah! Isso é tipo... <kgwait>nada bom. Hummm... <kgwait>Acho que eu devia me esconder então, né?
+db:c236:e16:M	OPCAO	Faz sentido.
+db:c236:e17:D	FALA:Alice	Tá bom. Vou ver se consigo esperar ele desistir no parquinho. Tomara que nada de ruim aconteça.
+db:c236:e18:M	OPCAO	Tomara.
+db:c236:e19:D	FALA:Alice	Ah, oi! Você cortou aquele fio?
+db:c236:e20:M	OPCAO	Cortei.
+db:c236:e21:D	FALA:Alice	Ótimo.<kgwait> Talvez agora eu consiga umas respostas. Me deseje sorte.
+db:c236:e22:M	OPCAO	Não cortei.
+db:c237:e2:D	FALA:Alice	Oi, Sr. Scippio! Preciso de um favorz-
+db:c237:e3:D	FALA:Scippio	Alice?<kgwait> Você não pode estar aqui.<kgwait> Você está desaparecida.
+db:c237:e4:D	FALA:Alice	Certo. Eu ESTAVA desaparecida. Preciso da sua ajuda pra lembrar-
+db:c237:e5:D	FALA:Scippio	Não, não, não. Isso não está certo!<kgwait> Você desceu pelo escorregador!<kgwait> Se você está aqui, eles vão atrás do Timmy!
+db:c237:e6:D	FALA:Alice	Timmy?<kgwait> Quem raios é Timmy? Qual é a do escorregador? O que isso tem a ver com o meu sumi-
+db:c237:e7:D	FALA:Scippio	Alice... <kgwait>escuta com atenção. Preciso que você volte pro refeitório.
+db:c237:e8:D	FALA:Alice	Por quê? O que vai acontecer? Eles vão me levar de novo?
+db:c237:e9:D	FALA:Scippio	Hummm... não!<kgwait> Ei, você não falou de um uísque?
+db:c237:e10:D	FALA:Alice	Tá bom. Toma.<kgwait> Agora me fala do escorregador!
+db:c237:e11:D	FALA:Scippio	Oba!<kgwait> Eu adoro um bom-<kgwait> Ei!<kgwait> Isso aqui é do barato! Não dava pra arrumar algo melhor?
+db:c237:e12:M	OPCAO	Temos cinco anos.
+db:c237:e13:D	FALA:Alice	É. A cavalo dado não se olham os dentes. Agora, por favor, foco.<kgwait> O que acontece quando a gente desce pelo escorregador?
+db:c237:e41:D	FALA:Alice	Ele acabou de... <kgwait>desmaiar?
+db:c237:e42:M	OPCAO	Acho que sim.
+db:c237:e43:D	FALA:Alice	Ótimo. Agora a gente perdeu nossa melhor pista.
+db:c237:e44:M	OPCAO	E agora?
+db:c237:e45:D	FALA:Alice	Sei lá. Vou voltar pro almoço e pensar em alguma coisa. Te encontro no escorregador no recreio.
+db:c237:e46:M	OPCAO	Tá bom.
+db:c280:e2:D	FALA:Alice	<size=100>EU LEMBREI DE TUDO!!</size>
+db:c280:e3:M	OPCAO	Lembrou?
+db:c280:e4:D	FALA:Alice	Eu bati a cabeça quando caí! Eu lembrei! <kgwait>O escorregador! Ficar presa naquele tubo!<kgwait> O Regis!<kgwait> O Kevin!<kgwait> Os túneis!
+db:c280:e5:M	OPCAO	Isso é um monte de coisa.
+db:c280:e6:D	FALA:Alice	E os códigos!<kgwait> Eu vi o Regis digitar um monte de códigos!<kgwait> Eu anotei na parede com a minha caneta especial!
+db:c280:e9:M	OPCAO	Como eu entro?
+db:c280:e10:D	FALA:Alice	Lembro que o código da jaula começa no círculo azul e depois vai reto na horizontal. Tenta isso.
+db:c280:e11:M	OPCAO	Tá bom.
+db:c280:e12:D	FALA:Alice	Vou ver como está o diretor David.
+db:c280:e13:M	OPCAO	Pode ir.
+db:c280:e16:D	FALA:Computer	Espécime com gene reativo à gosma detectado. Iniciando teste de estresse.
+db:c280:e18:D	FALA:Computer	Alerta! Alerta! Autodestruição do laboratório iminente! Recue para uma distância segura agora!
+db:c280:e19:D	FALA:Alice	Não consigo te soltar!<kgwait> O que a gente faz?
+db:c280:e20:D	FALA:Principal	Vocês precisam fugir! Levem o que sabem e vão atrás do Kevin amanhã. Sei que você vai salvá-lo, Alice. Agora vão!
+db:c280:e21:D	FALA:Alice	Mas-<kgwait> mas-
+db:c280:e22:D	FALA:Principal	<size=100>VÃO!!</size>
+db:c280:e23:D	FALA:Alice	Ir pra onde?!<kgwait> Não estou vendo saída! Você está?
+db:c280:e24:D	FALA:Principal	O Regis mudou os códigos do túnel de fuga no começo da semana.<kgwait> Tenho certeza de que estão anotados em algum lugar.
+db:c280:e25:D	FALA:Alice	Tá bom...<kgwait> A gente vai achar. Adeus.
+db:c280:e26:D	FALA:Alice	Tem que ter um jeito de tirar você dessas correntes!
+db:c280:e27:D	FALA:Principal	*Suspiro*<kgwait> Acho que não tem, Alice.
+db:c280:e28:D	FALA:Alice	Não!<kgwait> Dá pra te soltar!
+db:c280:e29:M	OPCAO	Qual era o código mesmo?
+db:c280:e30:M	OPCAO	(Deixar ela trabalhar.)
+db:c280:e31:D	FALA:Alice	Começa no círculo azul e depois vai reto na horizontal.
+db:c280:e32:M	OPCAO	Entendi.
+db:c280:e33:D	FALA:Principal	Adeus, Alice.
+db:c280:e35:D	FALA:Alice	O diretor parece bem confiante de que tem uma saída daqui.
+db:c280:e36:M	OPCAO	Vou achar alguma coisa.
+db:c280:e37:D	FALA:Computer	Sobrecarga do núcleo de gosma detectada!<kgwait> ALERTA!<kgwait> ALERTA!<kgwait> EXPLOSÃO IMINEN- 
+db:c280:e39:D	FALA:Alice	O escorregador!<kgwait> Claro!<kgwait> Bem pensado! Vem! Vamos!
+db:c280:e40:M	OPCAO	Logo atrás de você.
+db:c280:e41:D	FALA:Principal	Meu Deus...<kgwait> O que foi que eu fiz?
+db:c280:e43:M	OPCAO	Caneta especial?
+db:c280:e44:D	FALA:Alice	É!<kgwait> Só dá pra ver o que está escrito com a lupa decodificadora especial! Ela estava neste tubo!
+db:c280:e45:M	OPCAO	Que conveniente.
+db:c280:e46:D	FALA:Alice	Toma!<kgwait> Vai achar onde eu escrevi na parede. Deve estar naquela jaula.
+db:c311:e2:D	FALA:Alice	Continua procurando, Austin! Sinto que tem alguma coisa por aqui!
+db:c311:e3:D	FALA:Austin	Hã... tá!<kgwait> Claro!<kgwait> Só vamos andar rápido! A gente não devia estar aqui!
+db:c311:e5:D	FALA:Alice	Tem que ter alguma coisa aqui. Aquele robô me parecia tão familiar. Sei que já vi ele antes!
+db:c311:e6:M	OPCAO	Boa sorte com isso.
+db:c311:e7:D	FALA:Alice	<size=100>AAAAAAAHHHHHHH!!</size>

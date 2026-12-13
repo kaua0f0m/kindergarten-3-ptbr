@@ -1,0 +1,200 @@
+db:c21:e1:D	FALA:Austin	Hehehe. Isso vai ser bom.
+db:c21:e2:M	OPCAO	Não vou me meter nisso.
+db:c21:e3:M	OPCAO	O que vai ser bom?
+db:c21:e4:D	FALA:Austin	Ah, oi, novato! Eu sou o Austin! Você gosta de jogar pedra?
+db:c21:e5:M	OPCAO	Quem não gosta?
+db:c21:e6:M	OPCAO	Não sou muito fã.
+db:c21:e7:D	FALA:Austin	Hehehe! Eu também! Tô tentando acertar aquela janela atrás do jardim da Emmy, mas não consigo chegar perto o bastante. A menina protege demais as plantas dela.
+db:c21:e8:M	OPCAO	Você acerta daqui mesmo, fácil.
+db:c21:e9:M	OPCAO	Talvez dê pra fazer ela sair.
+db:c21:e10:D	FALA:Austin	Você acha? É! É, eu consigo! Lá vai!
+db:c21:e12:D	FALA:Austin	É, talvez. Ia ter que acabar com o jardim pra isso dar certo. Esse não é muito o meu estilo.
+db:c21:e13:M	OPCAO	Boa sorte com isso.
+db:c21:e14:D	FALA:Austin	Hehehe! Eu também! E agora que a Emmy saiu, eu posso detonar essa janela! Aí sim!
+db:c21:e17:D	FALA:Austin	<size=100>IAAH!</size>
+db:c21:e19:D	FALA:Emmy	<size=100>AAAAAAIII!!!</size>
+db:c21:e20:D	FALA:Emmy	Austin!<kgwait> Que raios?! Ai! Meu olho! Ai!
+db:c21:e21:D	FALA:Austin	Ai, caramba, Emmy! Desculpa! Achei que dava pra jogar por cima de v--
+db:c21:e22:D	FALA:Emmy	<size=100>MS. LOVELETT!</size>
+db:c21:e23:D	FALA:Teacher	<wave>Oh, que barulho é esse?! Uma criança chorou!<kgwait><br>A Emmy se machucou! Quero saber quem causou!</wave>
+db:c21:e24:D	FALA:Emmy	O Austin acabou de me acertar uma pedra na cara!
+db:c21:e25:D	FALA:Teacher	<wave>Nossa! Que horror, mas podia ser pior, querida!<kgwait><br>Por via das dúvidas, vá à enfermaria em seguida!</wave>
+db:c21:e26:D	FALA:Teacher	<wave>E quanto a você, Austin, isso foi muito feio!<kgwait><br>Vai pra Sala de Estudos, e sem nenhum rodeio!</wave>
+db:c21:e27:D	FALA:Austin	Ah, qual é, Dona L! Foi sem querer! Eu pedi desculpa.
+db:c21:e28:D	FALA:Teacher	<wave>Suas desculpas são aceitas, e foram gentis também.<kgwait><br>Mas da próxima vez, pense duas vezes, meu bem.</wave>
+db:c21:e39:D	FALA:Austin	Poxa vida. Não saiu como planejado. Parece que vou pra Sala de Estudos.
+db:c21:e40:M	OPCAO	Oba, Sala de Estudos.
+db:c21:e41:D	FALA:Austin	Ah, não vai ser tão ruim! Eu vou pra Sala de Estudos toda hora.
+db:c21:e42:M	OPCAO	É, pode ser.
+db:c21:e45:M	OPCAO	Divirta-se na Sala de Estudos.
+db:c21:e48:D	FALA:Austin	Uhuu! Que irado! Eu amo quebrar coisas!
+db:c21:e49:M	OPCAO	Uhuu!
+db:c21:e51:D	FALA:Teacher	<wave>Austin! Como ousa?! Mas que coisa é essa?!<kgwait><br> Eu disse: nada de pedras! O vidro quebra depressa!</wave>
+db:c21:e52:D	FALA:Austin	Ah! Hehe. Desculpa, Dona L. Não fiz por mal.
+db:c21:e53:D	FALA:Teacher	<wave>Não importa qual era a sua intenção!<kgwait><br>Sala de Estudos pra você, por causar confusão!</wave>
+db:c21:e54:D	FALA:Teacher	<wave>E pra garantir que ninguém vá passar,<kgwait><br> o monitor do corredor eu vou chamar!
+db:c21:e55:D	FALA:Stevie	Monitor do corredor se apresentando, senhora!
+db:c21:e56:D	FALA:Teacher	<wave>Graças a Deus você veio! Ouviu meu chamado!<kgwait><br>Bloqueie a janela! Ninguém passa pro outro lado!</wave>
+db:c21:e57:D	FALA:Stevie	Entendido! Ninguém vai passar por mim!<kgwait> Aliás, a senhora deixou a porta da sua sala destrancada hoje de manhã.
+db:c21:e59:M	OPCAO	Quem não gosta?
+db:c21:e60:D	FALA:Austin	Eu amo quebrar coisas!<kgwait> Mas sinto falta da minha pedra.
+db:c21:e61:M	OPCAO	O preço da alegria...
+db:c21:e62:D	FALA:Austin	Eu não quero nem um pouco estar aqui fora fazendo isso.
+db:c21:e63:D	FALA:Janitor	Pois devia ter pensado nisso antes de me acertar com aquele naco de carne. Agora cala a boca!<kgwait> Ela vai te ouvir!
+db:c21:e64:M	OPCAO	Não vou me meter nisso.
+db:c21:e65:M	OPCAO	Pode ajudar a Alice numa coisa?
+db:c21:e66:D	FALA:Austin	O quê?!<kgwait> A Alice quer a minha ajuda?<kgwait> Não acredito!<kgwait> Que demais! Ela quer me ver jogar essa pedra?!
+db:c21:e67:M	OPCAO	Provavelmente.
+db:c21:e68:M	OPCAO	Acho que não.
+db:c21:e69:D	FALA:Austin	Uhuu! Ei, Alice!<kgwait> Vem cá!
+db:c21:e70:D	FALA:Alice	Então você topa? Vai me ajudar a encenar o que aconteceu comigo na segun-
+db:c21:e71:D	FALA:Austin	Tá, tá, tá. Olha só isso!
+db:c21:e72:D	FALA:Austin	Ah... <kgwait>droga. Bom, ela vai me ver jogar mesmo assim?
+db:c21:e73:M	OPCAO	Se você ajudar, vai.
+db:c21:e74:D	FALA:Alice	Ótimo... <kgwait>Enfim, me encontra perto da casinha de bonecas na aula da manhã. 
+db:c21:e75:D	FALA:Austin	Pode deixar!
+db:c21:e77:M	OPCAO	Quer fazer uma peça?
+db:c21:e78:D	FALA:Austin	Hã? Ah, oi, garoto!<kgwait> Não, a Dona L não gosta quando eu entro nas peças dela.<kgwait> Eu me distraio muito fácil, então costumo esquecer as falas.
+db:c21:e79:M	OPCAO	Ah.
+db:c21:e80:D	FALA:Austin	É...<kgwait> Você gosta de jogar pedra?
+db:c21:e81:D	FALA:Austin	Ah.<kgwait> Bom, me avisa se mudar de ideia!
+db:c21:e82:M	OPCAO	Pode deixar.
+db:c21:e83:D	FALA:Austin	Parece que vou pra Sala de Estudos.<kgwait> Só espero que a Emmy esteja bem.
+db:c21:e84:M	OPCAO	Ela vai ficar bem.
+db:c21:e85:D	FALA:Austin	Poxa vida. Não saiu como planejado. Parece que vou pra Sala de Estudos.
+db:c21:e86:D	FALA:Teacher	<wave>Que boba eu sou! Você tem toda razão!<kgwait><br>Vou correr lá dentro e trancar sem enrolação!
+db:c77:e2:D	FALA:Austin	Hehehe...<kgwait> Eu amo arrebentar coisas.
+db:c77:e3:M	OPCAO	Vai arrebentar coisas?
+db:c77:e4:M	OPCAO	(Não se meter.)
+db:c77:e5:D	FALA:Austin	Pode apostar!<kgwait> IAAH!
+db:c77:e7:D	FALA:Austin	Uhuu!<kgwait> Quebrar coisas é muito legal!
+db:c77:e8:M	OPCAO	É mesmo.
+db:c77:e9:D	FALA:Austin	Então tá tudo certo aqui, né, Dona L?
+db:c77:e10:D	FALA:Teacher	<wave>Sinto muito, mas não, nessa eu sou rigorosa.<kgwait><br>Chega de brincar de casinha, ou eu fico furiosa.</wave>
+db:c77:e11:D	FALA:Austin	Ah, cara.
+db:c77:e14:D	FALA:Austin	Ah, cara. Eu queria muito brincar de casinha com a Alice hoje.
+db:c77:e15:M	OPCAO	Que barra, amigão.
+db:c77:e16:D	FALA:Austin	Espero que o Davey não faça a gente fazer nada esquisito pra ele. Agora vamos levar essas crianças de volta pras meninas.
+db:c77:e17:M	OPCAO	Boa ideia.
+db:c77:e18:D	FALA:Austin	Fazer lição de casa não é bem a minha ideia de diversão, mas ficar com a Alice é, então por mim tudo bem.
+db:c77:e19:M	OPCAO	Que fofo, Austin.
+db:c77:e20:M	OPCAO	Vai arrebentar coisas?
+db:c77:e21:D	FALA:Austin	Quer dizer... <kgwait>eu ia, se a gente estivesse fazendo a peça da Chapeuzinho Vermelho. A professora só tira as correntes do machado quando a gente faz essa.
+db:c77:e22:M	OPCAO	Ah.
+db:c77:e23:D	FALA:Austin	Opa, garoto!<kgwait> Não traz essa coisa pra cá!<kgwait> Tá assustando a Alice!
+db:c77:e24:M	OPCAO	Me ajuda a me livrar dela?
+db:c77:e25:M	OPCAO	Foi mal.
+db:c77:e26:D	FALA:Alice	Sim!<kgwait> Ele ajuda!<kgwait> Austin, por favor!<kgwait> Faz alguma coisa!
+db:c77:e27:D	FALA:Austin	Hã-<kgwait> Uma pedra serve?
+db:c77:e28:M	OPCAO	Geralmente serve.
+db:c77:e29:D	FALA:Austin	É! Pedra serve pra tudo! IAAH!
+db:c77:e32:D	FALA:Austin	Olha, cara... eu fiz a minha parte. A Alice tá a salvo. É só isso que me importa.
+db:c77:e33:M	OPCAO	Que cavalheiro.
+db:c77:e34:D	FALA:Austin	Não acredito que ela finalmente me chamou pra brincar de casinha!<kgwait> Só não posso estragar tudo!
+db:c77:e35:M	OPCAO	Vai dar tudo certo, Austin.
+db:c78:e2:D	FALA:Austin	Hehehe... O velho nem vai saber o que o acertou.
+db:c78:e3:M	OPCAO	O que você vai fazer?
+db:c78:e4:M	OPCAO	Não vou me meter.
+db:c78:e5:D	FALA:Austin	Vou ver se consigo acertar a nuca careca e brilhante do zelador com esse hambúrguer! Vai ser irado!
+db:c78:e6:M	OPCAO	Vai ser alguma coisa.
+db:c78:e7:D	FALA:Austin	Acho que eu vou fazer! Você acha que a Alice tá olhando?
+db:c78:e8:M	OPCAO	Com certeza.
+db:c78:e9:M	OPCAO	Não tá.
+db:c78:e10:D	FALA:Austin	Boa! Beleza, lá vai!
+db:c78:e12:D	FALA:Austin	Ah. Então acho que vou esperar.
+db:c78:e13:M	OPCAO	Boa escolha.
+db:c78:e19:D	FALA:Austin	Hehehe... Parece que é hora do plano B.
+db:c78:e20:M	OPCAO	Plano B?
+db:c78:e21:D	FALA:Austin	É!<kgwait> Eu ia tacar esse hambúrguer no zelador, mas ele foi embora, então vou acertar a merendeira nova no lugar.
+db:c78:e22:M	OPCAO	Genial!
+db:c78:e23:M	OPCAO	Boa sorte com isso.
+db:c78:e24:D	FALA:Austin	Eu sei!<kgwait> Lá vai!
+db:c78:e26:D	FALA:Austin	Mais um dia, mais uma coisa que eu joguei. É bom ser eu... <kgwait>mesmo indo pra Sala de Estudos.
+db:c78:e27:M	OPCAO	Se você tá feliz...
+db:c78:e28:D	FALA:Austin	Cara... isso é meio chato.
+db:c78:e29:M	OPCAO	O que é chato?
+db:c78:e30:D	FALA:Austin	Bom... <kgwait>normalmente eu jogaria alguma coisa na merendeira ou no zelador, mas parece que nenhum dos dois veio hoje.
+db:c78:e31:M	OPCAO	Que pena.
+db:c78:e32:M	OPCAO	Não ligo pro que é chato.
+db:c78:e33:D	FALA:Austin	Hummm... <kgwait>oi.
+db:c78:e34:D	FALA:Applegate_Lunch	Olá! O que vai querer de almoço?
+db:c78:e35:D	FALA:Austin	Hããã... <kgwait>Eu vou querer um hããããããããããã... 
+db:c78:e37:D	FALA:Austin	Hãããããããããããããããã...
+db:c78:e38:M	OPCAO	(Deixar ele no 'hã'.)
+db:c78:e47:D	FALA:Austin	Hãããããã... <kgwait>um hambúrguer?
+db:c78:e48:D	FALA:Applegate_Lunch	Demorou, hein.<kgwait> Toma.
+db:c78:e49:D	FALA:Austin	Valeu!
+db:c78:e51:D	FALA:Austin	Hummm... <kgwait>você não devia ter ido com a Alice?
+db:c78:e52:M	OPCAO	Ah, é.
+db:c78:e53:D	FALA:Austin	Parece que ela não conseguiu entrar pra ver o Scippio. Você devia ter ajudado ela.
+db:c78:e54:M	OPCAO	Ah, é.
+db:c78:e55:D	FALA:Austin	Então o Scippio foi meio furada. Qual é o próximo passo?
+db:c78:e57:D	FALA:Austin	Nossa. Não acredito que eu ia jogar esse hambúrguer naquele cara.<kgwait> Podia ter sido eu levando aquela esfregada.
+db:c78:e58:M	OPCAO	Podia mesmo.
+db:c78:e59:M	OPCAO	Ela nem tá aqui.
+db:c78:e60:D	FALA:Austin	Ah. Que pena.<kgwait> Quer me ver jogar então?
+db:c78:e61:M	OPCAO	Claro.
+db:c78:e62:M	OPCAO	Não, obrigado.
+db:c78:e63:D	FALA:Austin	Só não esquece de cortar a energia como a gente combinou.<kgwait> Não quero que nada de ruim aconteça com a Alice.
+db:c78:e64:M	OPCAO	Nem eu.
+db:c78:e65:D	FALA:Austin	Cara...<kgwait> Essa é tipo a sexta vez nesta semana que eu vou pra Sala de Estudos.
+db:c78:e66:M	OPCAO	Ainda é quarta-feira.
+db:c78:e67:D	FALA:Austin	Ah...<kgwait> Talvez eu devesse usar a Sala de Estudos pra aprender a contar.
+db:c78:e68:M	OPCAO	Boa ideia.
+db:c79:e2:D	FALA:Austin	Davey idiota.<kgwait> Rei do Parquinho... <kgwait>que piada.
+db:c79:e3:M	OPCAO	(Deixar ele remoer.)
+db:c79:e4:D	FALA:Austin	Acho que dá pra acertar, fácil.
+db:c79:e5:M	OPCAO	Acertar o quê?
+db:c79:e6:M	OPCAO	Não me interessa.
+db:c79:e7:D	FALA:Austin	Aquela janela!<kgwait> É longe, mas eu andei malhando! Só tô meio preocupado em acertar o Passarinho.
+db:c79:e8:M	OPCAO	Passarinho?
+db:c79:e9:D	FALA:Austin	Ah, é!<kgwait> Você é novo aqui. O Passarinho é aquele pássaro assustador nos balanços.<kgwait> Ele é meio esquentado.
+db:c79:e10:M	OPCAO	Você acerta, fácil.
+db:c79:e11:D	FALA:Austin	Você acha?<kgwait> É! Eu sou bem talentoso em jogar pedra! Lá vai!
+db:c79:e12:D	FALA:Austin	<size=100>IAAH!!</size>
+db:c79:e14:M	OPCAO	Eu não tentaria.
+db:c79:e15:D	FALA:Austin	É, você tem razão.<kgwait> Vou esperar aqui. Vai que ele vai embora.
+db:c79:e16:M	OPCAO	Pode ser.
+db:c79:e17:D	FALA:Austin	Hummm... <kgwait>Talvez eu consiga acertar. Não é tão difícil desviar do Passarinho.
+db:c79:e18:D	FALA:Austin	Desculpa, Passarinho!<kgwait> Foi sem querer! <kgwait>Eu não queria-
+db:c79:e19:D	FALA:Austin	Poxa vida...<kgwait> A gente tá bem alto aqui, Passarinho.
+db:c79:e20:D	FALA:Austin	Ih, ferrou.
+db:c79:e22:D	FALA:Austin	<size=100>AAAAAAAAHHHHH!!!!</size>
+db:c79:e24:D	FALA:Austin	Hã, é. Acho que essa serve.
+db:c79:e25:D	FALA:Austin	Aquela janela!<kgwait> É longe, mas agora que o pássaro sumiu, tenho quase certeza que eu acerto!
+db:c79:e26:M	OPCAO	Eu não tentaria.
+db:c79:e27:D	FALA:Austin	Ah. É. Acho que sim. Ficar parado aqui também é legal.
+db:c79:e28:M	OPCAO	Com certeza.
+db:c79:e30:D	FALA:Janitor	Excelente. Agora vem!<kgwait> Temos um jacaré pra pegar!
+db:c79:e35:D	FALA:Austin	Ah, poxa.<kgwait> Ela parece muito brava. Foi mal você tá metido nisso, garoto.
+db:c79:e36:M	OPCAO	Tá, tá.
+db:c79:e37:D	FALA:Austin	Alice?<kgwait> É o Austin!<kgwait> A coisa-cachorro tá distraída! Anda logo pra gente poder-
+db:c79:e38:D	FALA:Austin	Hã-<kgwait> Olá, coelhinho. A minha amiga tá-
+db:c79:e40:D	FALA:Austin	Até que enfim você chegou!<kgwait> A gente tem que correr se quiser salvar a Alice!
+db:c79:e41:M	OPCAO	Cadê ela?
+db:c79:e42:D	FALA:Austin	Ela entrou na árvore! Parece que aquela coisa-cachorro horrível do Regis não alcança ela lá, mas não sei quanto tempo isso vai durar!
+db:c79:e43:M	OPCAO	O que a gente faz?
+db:c79:e44:D	FALA:Austin	Bom, eu ia jogar uma pedra nele, mas se você tiver uma ideia melhor, sou todo ouvidos.
+db:c79:e45:M	OPCAO	Vou ver o que dá pra fazer.
+db:c79:e46:D	FALA:Austin	Beleza, mas anda logo. Eu não vou deixar aquela coisa comer ela!
+db:c79:e47:M	OPCAO	Tá, tá.
+db:c79:e48:D	FALA:Austin	Hummm... <kgwait>cadê a Alice?
+db:c79:e49:D	FALA:Player	No fundo de um buraco.
+db:c79:e50:M	OPCAO	Comida por um monstro.
+db:c79:e51:M	OPCAO	Sei lá.
+db:c79:e52:D	FALA:Austin	O quê?!<kgwait> Não! A gente tem que salvar ela!
+db:c79:e53:M	OPCAO	Não dá pra salvar uma coluna quebrada.
+db:c79:e54:D	FALA:Austin	O quê?!<kgwait> Não! Não pode ser! Eu nunca contei pra ela-
+db:c79:e55:D	FALA:Austin	Não. Não pode ser! Eu nunca contei pra ela-
+db:c79:e56:M	OPCAO	Contou o quê?
+db:c79:e57:D	FALA:Austin	Que eu-<kgwait> Deixa pra lá. Tenho que ir.
+db:c79:e58:D	FALA:Austin	Ei, Dona L.<kgwait> A Alice se foi.<kgwait> Eu vou embora.
+db:c79:e59:D	FALA:Teacher	<wave>Não importa se alguém desapareceu.<kgwait><br>O sinal não tocou: fica no gramado, que mando eu!
+db:c79:e60:D	FALA:Austin	Tá. Então vou chorar no canto.
+db:c79:e61:D	FALA:Teacher	<wave>Isso, Austin! Chore à vontade! É o luto, eu entendo.<kgwait><br>E facilita minha vida se você não sair correndo.</wave>
+db:c79:e62:D	FALA:Austin	Ótimo.
+db:c79:e65:D	FALA:Austin	Só me deixa sozinho com os meus sentimentos, garoto. 
+db:c79:e66:M	OPCAO	(Deixar ele sozinho com os sentimentos.)
+db:c79:e67:D	FALA:Austin	AAAAAHHH!!! Tira essa coisa de mim!
+db:c79:e72:D	FALA:Davey	Ei! Plebeus!<kgwait> Estais prontos para serdes meus leais cavaleiros?
+db:c79:e73:D	FALA:Austin	Cara!<kgwait> A gente tem problemas muuuuuito maiores! Tem um monstro atrás da Alice!

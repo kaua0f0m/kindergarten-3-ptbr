@@ -1,0 +1,200 @@
+db:c162:e74:M	OPCAO	Que observador.
+db:c165:e2:D	FALA:PlayerCharacter	Parece que deixam esta porta trancada quando não é hora do almoço.
+db:c165:e3:M	OPCAO	Ah.
+db:c169:e2:D	FALA:PlayerCharacter	É meio estranho todo mundo querer que eu remexa no lixo.
+db:c169:e3:M	OPCAO	É, é mesmo.
+db:c169:e4:D	FALA:PlayerCharacter	É meio estranho todo mundo querer que eu remexa no li-<kgwait> Opa, tem cigarro aqui de verdade.
+db:c169:e5:M	OPCAO	(Pegar os cigarros.)
+db:c169:e6:M	OPCAO	(Dizer não às drogas.)
+db:c170:e2:D	FALA:PlayerCharacter	Tem umas cenouras crescendo aqui.
+db:c170:e3:M	OPCAO	(Pegar uma cenoura.)
+db:c170:e4:M	OPCAO	(Deixar as cenouras.)
+db:c170:e5:D	FALA:PlayerCharacter	Eu já peguei uma cenoura daqui. Acho que não preciso de outra.
+db:c170:e6:M	OPCAO	Bem lembrado.
+db:c170:e7:D	FALA:PlayerCharacter	Todas as verduras da horta morreram, igualzinho aos sonhos e esperanças da Emmy.
+db:c170:e8:M	OPCAO	RIP.
+db:c170:e9:M	OPCAO	Aquela está viva.
+db:c170:e10:D	FALA:PlayerCharacter	Não está, não.
+db:c170:e11:M	OPCAO	Ah.
+db:c171:e1:D	FALA:PlayerCharacter	Tem umas pedras aqui. Umas são grandes. Outras são pequenas. Algumas são boas pra jogar. Pedras pedras pedras.
+db:c171:e2:M	OPCAO	Vou pegar uma pedra.
+db:c171:e3:M	OPCAO	Vou deixar as pedras.
+db:c171:e5:D	FALA:PlayerCharacter	Eu já peguei a pedra boa.
+db:c171:e6:M	OPCAO	Ah, é.
+db:c172:e2:D	FALA:PlayerCharacter	Parece que esta janela dá de volta pra dentro.
+db:c172:e3:M	OPCAO	Quebra-quebra.
+db:c172:e4:M	OPCAO	(Ir embora.)
+db:c172:e5:D	FALA:PlayerCharacter	A janela está bem quebrada agora. Devo entrar?
+db:c172:e6:M	OPCAO	Aham.
+db:c172:e7:M	OPCAO	Vou ficar aqui fora.
+db:c173:e1:D	FALA:PlayerCharacter	Esta porta dá para o corredor, mas parece que alguém instalou uma fechadura complicada nela. Não consigo abrir.
+db:c173:e2:M	OPCAO	Que pena.
+db:c174:e2:D	FALA:PlayerCharacter	É o sinal. Hora de ir pra aula.
+db:c174:e3:M	OPCAO	(Ir pra aula.)
+db:c174:e4:D	FALA:PlayerCharacter	É o sinal. Hora de ir almoçar.
+db:c174:e5:M	OPCAO	(Ir almoçar.)
+db:c174:e6:D	FALA:PlayerCharacter	É o sinal. Hora de ir pro recreio.
+db:c174:e7:M	OPCAO	(Ir pro recreio.)
+db:c174:e8:D	FALA:PlayerCharacter	É o sinal. Hora de ir pra Sala de Estudos.
+db:c174:e9:M	OPCAO	(Ir pra Sala de Estudos.)
+db:c174:e11:M	OPCAO	(Ir pra casa.)
+db:c174:e16:D	FALA:PlayerCharacter	Ah, puxa. Parece que você não acertou. Tente de novo.
+db:c174:e18:M	OPCAO	(Tentar de novo.)
+db:c174:e19:M	OPCAO	(Tentar de novo.)
+db:c174:e20:D	FALA:PlayerCharacter	Ah, puxa. Parece que você não acertou. Tente de novo.
+db:c174:e22:D	FALA:PlayerCharacter	Acho que se a professora ainda estivesse viva, ela me mandaria pra casa.
+db:c174:e23:M	OPCAO	(Ir pra casa.)
+db:c174:e24:D	FALA:PlayerCharacter	É o sinal. Hora de ir pra casa.
+db:c174:e25:D	FALA:PlayerCharacter	É o sinal. Hora de ir pra casa.
+db:c174:e26:D	FALA:PlayerCharacter	Preciso ir pra casa... <kgwait>mas não vejo como descer.
+db:c174:e27:M	OPCAO	Posso soltar os nuggets!
+db:c174:e28:D	FALA:PlayerCharacter	É. Você PODIA ter soltado, mas perdeu tempo demais.
+db:c174:e30:M	OPCAO	E agora?
+db:c174:e31:D	FALA:PlayerCharacter	Hmmm... <kgwait>Sei lá. Talvez a gente espere umas horas e seja atingido por um meteoro ou algo assim?
+db:c174:e32:M	OPCAO	Parece que é por aí.
+db:c190:e1:D	FALA:PlayerCharacter	É um bisturi muito afiado e pontudo.
+db:c190:e2:M	OPCAO	(Pegar o bisturi.)
+db:c190:e3:M	OPCAO	Tenho medo de coisa afiada.
+db:c191:e1:D	FALA:PlayerCharacter	É um estetoscópio.
+db:c191:e2:M	OPCAO	É o MEU estetoscópio.
+db:c191:e3:M	OPCAO	Não é o meu estetoscópio.
+db:c192:e1:D	FALA:PlayerCharacter	Tem um monte de fios azuis saindo daqui.
+db:c192:e2:M	OPCAO	(Cortar o fio azul.)
+db:c192:e4:M	OPCAO	(Cortar o fio rosa.)
+db:c192:e5:M	OPCAO	Anotado.
+db:c192:e6:M	OPCAO	(Cortar o fio azul.)
+db:c192:e7:M	OPCAO	(Cortar o fio azul.)
+db:c192:e9:D	FALA:PlayerCharacter	Esta caixa tem um monte de fios rosa saindo dela.
+db:c192:e10:M	OPCAO	Anotado.
+db:c192:e11:D	FALA:PlayerCharacter	Eu já cortei os fios daqui.
+db:c192:e12:M	OPCAO	Ah, é.
+db:c192:e14:D	FALA:PlayerCharacter	Eu já cortei os fios azuis.
+db:c192:e15:M	OPCAO	Ah, é.
+db:c192:e16:M	OPCAO	(Cortar o fio rosa.)
+db:c193:e1:D	FALA:PlayerCharacter	Parece que a professora guarda o passe do corredor dela aqui.
+db:c193:e2:M	OPCAO	(Surrupiar!)
+db:c193:e3:M	OPCAO	(Não surrupiar.)
+db:c193:e5:D	FALA:PlayerCharacter	Acho que já saqueei o bastante a mesa da professora.
+db:c193:e6:M	OPCAO	(Mandei bem.)
+db:c200:e1:D	FALA:PlayerCharacter	Parece que este fio azul passa por baixo do tapete aqui.
+db:c200:e2:M	OPCAO	Interessante.
+db:c201:e1:D	FALA:PlayerCharacter	Tem um fio amarelo grosso aqui. Está ligado ao escorregador.
+db:c201:e2:M	OPCAO	Estranho.
+db:c203:e1:D	FALA:PlayerCharacter	Ela era uma boa professora.
+db:c203:e2:M	OPCAO	(Puxar o machado.)
+db:c203:e3:M	OPCAO	Era mesmo?
+db:c203:e4:D	FALA:PlayerCharacter	Tá, não. Não era.
+db:c203:e5:M	OPCAO	R.I.P., Ms. Applegate.
+db:c210:e1:D	FALA:PlayerCharacter	É um regador.
+db:c210:e2:M	OPCAO	Aceito, sim.
+db:c210:e3:M	OPCAO	Não estou com sede.
+db:c210:e4:M	OPCAO	(Deixar o regador.)
+db:c210:e5:D	FALA:PlayerCharacter	Não é pra beber dele, seu pateta.
+db:c210:e6:M	OPCAO	Ah. Então acho que vou levar.
+db:c214:e1:D	FALA:PlayerCharacter	Tem umas flores azuis crescendo aqui. O cheiro delas é meio esquisito.
+db:c214:e2:M	OPCAO	(Pegar as flores.)
+db:c214:e3:M	OPCAO	(Deixar as flores.)
+db:c214:e4:D	FALA:PlayerCharacter	Eu já peguei umas flores. Acho que não vou precisar de mais.
+db:c214:e5:M	OPCAO	Tá bom.
+db:c215:e1:D	FALA:PlayerCharacter	É só uma boa e velha pia.
+db:c215:e2:M	OPCAO	É, sim.
+db:c215:e3:M	OPCAO	(Lavar as flores.)
+db:c215:e4:M	OPCAO	(Lavar o repolho.)
+db:c217:e1:D	FALA:PlayerCharacter	Tem um hambúrguer no chão.
+db:c217:e2:M	OPCAO	Regra dos 5 segundos!
+db:c217:e3:M	OPCAO	Nojento.
+db:c217:e4:D	FALA:PlayerCharacter	Já passou bem mais de 5 segundos.
+db:c217:e5:M	OPCAO	Vou pegar assim mesmo.
+db:c217:e6:M	OPCAO	Bem lembrado.
+db:c217:e7:D	FALA:PlayerCharacter	Tem um hambúrguer no chão.
+db:c217:e8:M	OPCAO	Regra dos 5 segundos!
+db:c217:e9:M	OPCAO	Nojento.
+db:c217:e10:D	FALA:PlayerCharacter	Já passou bem mais de 5 segundos.
+db:c217:e11:M	OPCAO	Vou pegar assim mesmo.
+db:c217:e12:M	OPCAO	Bem lembrado.
+db:c218:e2:D	FALA:PlayerCharacter	Tem uns repolhos fresquinhos crescendo aqui. Acho que ainda não estão prontos pra colher.
+db:c218:e4:M	OPCAO	(Deixar os repolhos.)
+db:c218:e7:D	FALA:PlayerCharacter	Os repolhos não se saíram muito melhor que as cenouras.
+db:c218:e8:M	OPCAO	RIP.
+db:c218:e14:M	OPCAO	Aquele está vivo.
+db:c218:e15:D	FALA:PlayerCharacter	Não está, não.
+db:c218:e16:M	OPCAO	Ah.
+db:c219:e1:D	FALA:PlayerCharacter	Esta porta dá pra frente da escola, mas está trancada.
+db:c219:e2:M	OPCAO	Droga.
+db:c220:e1:D	FALA:PlayerCharacter	Tem uma pá fincada no chão aqui.
+db:c220:e2:M	OPCAO	Vou levar isso.
+db:c220:e3:M	OPCAO	(Deixar a pá.)
+db:c220:e4:M	OPCAO	Vou levar isso.
+db:c221:e1:D	FALA:PlayerCharacter	Nenhum desses livros parece muito interessante, mas aquelas plantas cobertas de gosma parecem.
+db:c221:e2:M	OPCAO	Vou levar essas.
+db:c221:e3:M	OPCAO	Não parecem, não.
+db:c221:e5:D	FALA:PlayerCharacter	É uma estante que antes era decorada pelas plantas de gosma que eu peguei.
+db:c221:e6:M	OPCAO	Ah, é.
+db:c222:e1:D	FALA:PlayerCharacter	A Cindy pisoteou as flores. Ela parece querer muito que a Emmy seja infeliz.
+db:c222:e2:M	OPCAO	Parece que sim.
+db:c226:e1:D	FALA:PlayerCharacter	Tem um livro roxo com um cadeado aqui.
+db:c226:e2:M	OPCAO	(Pegar o livro.)
+db:c226:e3:M	OPCAO	Eu AINDA não sei ler.
+db:c227:e1:D	FALA:PlayerCharacter	Tem uma coisa de metal verde brilhando aqui. Parece que está cheia de gosma.
+db:c227:e2:M	OPCAO	(Pegar a coisa de gosma.)
+db:c227:e3:M	OPCAO	Chega de gosma pra mim.
+db:c227:e5:D	FALA:PlayerCharacter	A coisa de núcleo de gosma que ficava neste suporte sumiu.
+db:c227:e6:M	OPCAO	Sumiu mesmo.
+db:c227:e7:D	FALA:PlayerCharacter	Peguei a coisa de gosma, mas ela começou a zumbir bem alto.
+db:c227:e8:M	OPCAO	Estranho.
+db:c228:e1:D	FALA:PlayerCharacter	Devo voltar lá pra fora?
+db:c228:e2:M	OPCAO	Aham.
+db:c228:e3:M	OPCAO	Ainda não.
+db:c228:e5:D	FALA:PlayerCharacter	É um jacaré.
+db:c228:e6:M	OPCAO	(Dar o nugget.)
+db:c228:e7:M	OPCAO	(Dar o pato.)
+db:c228:e9:M	OPCAO	Volto daqui a pouco.
+db:c228:e10:D	FALA:PlayerCharacter	Ela comeu o coelho.
+db:c228:e11:M	OPCAO	Tomara que fosse gostoso.
+db:c229:e2:D	FALA:PlayerCharacter	É um baú do tesouro!
+db:c229:e3:M	OPCAO	(Deixar quieto.)
+db:c229:e4:M	OPCAO	A placa diz 'achados e perdidos'.
+db:c229:e5:D	FALA:PlayerCharacter	Peraí... <kgwait>eu sei ler aquela placa ou não?
+db:c229:e6:M	OPCAO	Sinceramente, nem sei mais.
+db:c229:e7:M	OPCAO	(Abrir a caixa.)
+db:c229:e8:D	FALA:PlayerCharacter	Só tem uma meia solitária aqui dentro.
+db:c229:e9:M	OPCAO	Sempre sobra uma.
+db:c229:e10:D	FALA:PlayerCharacter	Tanto faz. Então, o que a gente faz aqui?
+db:c229:e11:D	FALA:PlayerCharacter	Só tem uma meia solitária aqui dentro.<kgwait> Não vou pegar.
+db:c229:e12:M	OPCAO	Boa decisão.
+db:c230:e1:D	FALA:PlayerCharacter	Não sou muito de jogar golfe.
+db:c230:e2:M	OPCAO	Tá.
+db:c230:e3:M	OPCAO	(Executar a manobra de zelador #17!)
+db:c231:e1:D	FALA:PlayerCharacter	Ai!<kgwait> Acho que me cortei num dos dentes da Linda.
+db:c231:e2:M	OPCAO	Ai.
+db:c232:e1:D	FALA:PlayerCharacter	É um vaso grande e vazio.
+db:c232:e2:M	OPCAO	(Entrar no vaso.)
+db:c232:e3:M	OPCAO	(Ficar fora do vaso.)
+db:c233:e1:D	FALA:PlayerCharacter	Tem uma caixa de metal enorme aqui.<kgwait> Não consigo ler o aviso, mas deve ter algo perigoso lá dentro.
+db:c233:e2:M	OPCAO	Sempre tem...
+db:c233:e4:D	FALA:PlayerCharacter	A jaula está vazia e o que quer que estivesse lá dentro está solto.
+db:c233:e5:M	OPCAO	Ih, rapaz.
+db:c233:e6:D	FALA:PlayerCharacter	Aquela coisa arrastou a Alice pra dentro da caixa.<kgwait> Acho que nunca mais vou ver ela.
+db:c233:e7:M	OPCAO	Provavelmente não.
+db:c235:e1:D	FALA:PlayerCharacter	É uma planta crescendo num vaso.
+db:c235:e2:M	OPCAO	Fascinante.
+db:c239:e1:D	FALA:PlayerCharacter	Olá, GTLive!<kgwait> Boas-vindas à demo de despedida do MatPat de Kindergarten 3!
+db:c239:e2:D	FALA:PlayerCharacter	Estamos muito animados pra mostrar a vocês um pouco do que vem por aí em Kindergarten 3! Esta demo inclui metade da missão da nossa professora nova.
+db:c239:e3:M	OPCAO	Legal.
+db:c239:e4:M	OPCAO	Eba!
+db:c239:e5:D	FALA:PlayerCharacter	Esta é uma versão bem inicial do jogo, então algumas coisas podem estar quebradas ou inacabadas, e outras podem nem estar no jogo final.
+db:c239:e6:M	OPCAO	Faz sentido.
+db:c239:e7:D	FALA:PlayerCharacter	Vamos reiniciar o período pra você se não completar a missão direito.
+db:c239:e8:M	OPCAO	Justo.
+db:c239:e9:D	FALA:PlayerCharacter	Aperte A pra interagir com as coisas e RT pra passar os diálogos mais rápido. Aperte B pra comer maçãs (mas você vai precisar de todas pra completar esta missão!)
+db:c239:e10:M	OPCAO	Anotado.
+db:c239:e11:D	FALA:PlayerCharacter	Vá até a porta pra começar o seu dia! Divirta-se!
+db:c239:e12:M	OPCAO	(Divertir-se.)
+db:c239:e13:D	FALA:PlayerCharacter	É legal mesmo! Bloqueamos as outras conversas que começam outras missões, então lembre disso ao falar com as pessoas.
+db:c239:e14:M	OPCAO	Entendi.
+db:c239:e15:M	OPCAO	Estamos jogando no teclado e mouse.
+db:c239:e16:D	FALA:PlayerCharacter	Então é barra de espaço pra interagir, Q pra passar o diálogo e Ctrl esquerdo pra comer uma maçã.
+db:c240:e1:D	FALA:PlayerCharacter	Ah, sim... <kgwait>a pilha de nuggets. Pelo jeito faltam umas centenas de milhões de nuggets pra ela conseguir amortecer a minha queda.
+db:c240:e2:M	OPCAO	340.800.000 menos o que tiver na pilha.
+db:c240:e3:D	FALA:PlayerCharacter	Haha.<kgwait> É, é muita coisa.<kgwait> Tive que rever o vídeo pra acertar a conta dos nuggets.<kgwait> Até me deu fome.
+db:c240:e4:M	OPCAO	(Comer um nugget.)

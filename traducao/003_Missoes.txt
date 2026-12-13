@@ -1,0 +1,119 @@
+db:q1:Entry 1	MISSAO	Desligue o chão elétrico.
+db:q1:Entry 2	MISSAO	Pare o processo de mutação.
+db:q1:Entry 3	MISSAO	Abra a porta da jaula do Kevin.
+db:q1:Entry 4	MISSAO	Ache as páginas na jaula.
+db:q1:Entry 5	MISSAO	Fuja do laboratório pelo escorregador.
+db:q2:Entry 1	MISSAO	Abra a sala de aula vazia.
+db:q2:Entry 2	MISSAO	Entre no panelão.
+db:q2:Entry 3	MISSAO	Conte à Alice sobre o fosso.
+db:q3:Entry 1	MISSAO	Busque sua filha na escola.
+db:q3:Entry 2	MISSAO	Leve sua filha para casa.
+db:q3:Entry 3	MISSAO	Arranje uma calculadora.
+db:q3:Entry 4	MISSAO	Faça a lição de casa com sua filha.
+db:q4:Entry 1	MISSAO	Acerte o Booboo com a flecha.
+db:q4:Entry 2	MISSAO	Salve o Austin do coelhinho.
+db:q4:Entry 3	MISSAO	Atropele o Booboo.
+db:q4:Entry 5	MISSAO	Use o controle para entrar no laboratório.
+db:q4:Entry 4	MISSAO	Tire a Alice da Alcova
+db:q5:Entry 1	MISSAO	Leve o diário para a Alice.
+db:q5:Entry 2	MISSAO	Faça o Austin ajudar a Alice.
+db:q22:Entry 1	MISSAO	FugirDoAlmoço
+db:q22:Entry 2	MISSAO	DestrancarSala
+db:q22:Entry 3	MISSAO	AbrirDuto
+db:q23:Entry 1	MISSAO	CrescerPéDeFeijão
+db:q23:Entry 2	MISSAO	DarLivroDoJoão
+db:q24:Entry 1	MISSAO	Fuja do Stevie.
+db:q25:Entry 1	MISSAO	Fuja da biblioteca enquanto a Carla distrai o Stevie e o Monty.
+db:q25:Entry 2	MISSAO	Pegue com o Sr. Scippio a chave do depósito do zelador.
+db:q25:Entry 3	MISSAO	Abra o duto de ventilação do depósito do zelador e volte à Sala de Estudos.
+db:q36:Entry 1	MISSAO	Roube o bisturi da enfermaria.
+db:q36:Entry 2	MISSAO	Ache um jeito de voltar à biblioteca.
+db:q36:Entry 3	MISSAO	Corte a energia do alçapão da sala do diretor.
+db:q37:Entry 1	MISSAO	Tire o machado da vitrine.
+db:q37:Entry 2	MISSAO	Ache alguém para fazer a vovó.
+db:q37:Entry 3	MISSAO	Ache um pano vermelho.
+db:q37:Entry 4	MISSAO	Cure o Nugget
+db:q38:Entry 1	MISSAO	Volte para dentro.
+db:q38:Entry 2	MISSAO	Tire o Monty do caminho.
+db:q38:Entry 3	MISSAO	Pegue o machado.
+db:q38:Entry 4	MISSAO	Faça o Austin jogar a pedra na janela.
+db:q39:Entry 1	MISSAO	Defenda a honra da Linda enfrentando o zelador.
+db:q39:Entry 2	MISSAO	Peça à professora para montar a peça Chapeuzinho Vermelho.
+db:q39:Entry 3	MISSAO	Recrute alguém para fazer a Chapeuzinho Vermelho.
+db:q45:Entry 1	MISSAO	Faça o feijoeiro crescer.
+db:q45:Entry 2	MISSAO	Pegue as flores azuis no telhado.
+db:q45:Entry 3	MISSAO	Lave as flores azuis.
+db:q45:Entry 4	MISSAO	Dê as flores azuis para a Emmy.
+db:q47:Entry 1	MISSAO	Ache um amigo para ajudar a Emmy no jardim.
+db:q47:Entry 2	MISSAO	Vá ver como a Emmy está.
+db:q47:Entry 3	MISSAO	Pegue o regador na sala de aula.
+db:q47:Entry 4	MISSAO	Dê o regador para a Emmy.
+db:q49:Entry 1	MISSAO	Fale com o zelador.
+db:q49:Entry 2	MISSAO	Roube o sinalizador do zelador.
+db:q49:Entry 3	MISSAO	Dê o celular para o Monty.
+db:q49:Entry 4	MISSAO	Conte ao Felix sobre o zelador.
+db:q50:Entry 1	MISSAO	Tire a professora da cabine.
+db:q50:Entry 2	MISSAO	Salve a professora de morrer queimada.
+db:q50:Entry 3	MISSAO	Entre na sala de aula vazia.
+db:q52:Entry 1	MISSAO	DistrairApplegate
+db:q52:Entry 2	MISSAO	Participe do grupo
+db:q52:Entry 3	MISSAO	Conte ao Monty que ele foi traído.
+db:q53:Entry 1	MISSAO	Mande o Passarinho.
+db:q53:Entry 2	MISSAO	Mande o Booboo.
+db:q53:Entry 3	MISSAO	Mande o Coelhinho.
+db:q53:Entry 4	MISSAO	Mande o Guppy.
+db:q53:Entry 5	MISSAO	Ligue o ímã.
+db:q54:Entry 1	MISSAO	Atire no Regis 1
+db:q54:Entry 2	MISSAO	Quebre antigosma 1
+db:q54:Entry 3	MISSAO	Atire no Regis 2
+db:q54:Entry 4	MISSAO	Quebre antigosma 2
+db:q55:Entry 1	MISSAO	Use o pássaro para deter o Regis
+db:q55:Entry 2	MISSAO	Salve o Nugget
+db:q56:Entry 1	MISSAO	Cure o Nugget.
+db:q56:Entry 2	MISSAO	Derrube o Bipbup.
+db:q56:Entry 3	MISSAO	Use o machado no Bipbup
+db:q56:Entry 4	MISSAO	Jogue água no Bipbup
+db:q56:Entry 5	MISSAO	Dê o núcleo para o Monty.
+db:q73:Entry 1	MISSAO	PegarChave
+db:q74:Entry 1	MISSAO	PegarPapelHigiênico
+db:q74:Entry 2	MISSAO	PegarCigarro
+db:q74:Entry 3	MISSAO	Recoloque o braço.
+db:q75:Entry 1	MISSAO	Ponha o coelho no X
+db:q75:Entry 2	MISSAO	Cutuque a Linda
+db:q76:Entry 1	MISSAO	Pegue curativos na enfermeira para o zelador.
+db:q76:Entry 2	MISSAO	Recupere o braço do zelador com a Linda.
+db:q76:Entry 3	MISSAO	Pegue o peixe na sala de aula.
+db:q76:Entry 4	MISSAO	Fale com a Linda sobre devolver o braço.
+db:q86:Entry 1	MISSAO	Dê um Nugget ao Kevin
+db:q86:Entry 2	MISSAO	Abra a jaula
+db:q86:Entry 3	MISSAO	Invoque a Linda
+db:q86:Entry 4	MISSAO	Dê o nugget à Linda
+db:q87:Entry 1	MISSAO	Arranje sangue falso para a Lily.
+db:q87:Entry 2	MISSAO	Descubra sobre o antídoto.
+db:q87:Entry 3	MISSAO	Pegue o antídoto certo para o Nugget.
+db:q87:Entry 4	MISSAO	Pegue o refrigerante branco.
+db:q87:Entry 5	MISSAO	Pegue o refrigerante roxo.
+db:q87:Entry 6	MISSAO	Pegue o refrigerante amarelo.
+db:q87:Entry 7	MISSAO	Pegue o refrigerante vermelho.
+db:q88:Entry 1	MISSAO	Leve o cantil para o Scippio.
+db:q88:Entry 2	MISSAO	Consiga curar o Nugget.
+db:q89:Entry 1	MISSAO	Pegue a pá
+db:q89:Entry 2	MISSAO	Entregue a pá
+db:q89:Entry 3	MISSAO	Pegue os nuggets
+db:q89:Entry 4	MISSAO	Despeje os nuggets
+db:q90:Entry 1	MISSAO	Dê o Livro de Peças ao Nugget.
+db:q90:Entry 2	MISSAO	Ligue o chuveiro.
+db:q90:Entry 3	MISSAO	Entre na árvore.
+db:q90:Entry 4	MISSAO	Livre-se do Regis.
+db:q111:Entry 1	MISSAO	PegarCoroa
+db:q111:Entry 2	MISSAO	PegarGosma
+db:q111:Entry 3	MISSAO	PegarBuquê
+db:q111:Entry 4	MISSAO	PegarGuppy
+db:q112:Entry 1	MISSAO	Ache a professora na biblioteca
+db:q112:Entry 2	MISSAO	PegarLivroDeOz
+db:q112:Entry 3	MISSAO	RecrutarAtoresDeOz
+db:q112:Entry 4	MISSAO	Salve o Felix
+db:q112:Entry 5	MISSAO	RecrutarAgnes
+db:q112:Entry 6	MISSAO	RecrutarNugget
+db:q112:Entry 7	MISSAO	RecrutarCindy
+db:q113:Entry 1	MISSAO	RecrutarNugget

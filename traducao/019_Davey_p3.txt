@@ -1,0 +1,114 @@
+db:c204:e2:D	FALA:Davey	Espera só!<kgwait> A gente vai salvar a Linda!
+db:c204:e3:D	FALA:Janitor	Ah, é mesmo?!<kgwait> É assim, é?!<kgwait> Então é melhor correr! Hehehe!<kgwait> Quando aquele sinal tocar, eu vou lá fora dar um jeito nessa lagartixa idiota.
+db:c204:e4:D	FALA:Davey	Argh! Tenho que correr!<kgwait> Vem, garoto!
+db:c204:e5:M	OPCAO	Bem atrás de você.
+db:c205:e2:D	FALA:Davey	<size=100>TÔ CHEGANDO, LINDA!!</size>
+db:c205:e4:D	FALA:Davey	<size=100>DEIXA ELA EM PAZ, SEU IMBECIL!!</size>
+db:c205:e6:D	FALA:Davey	<size=100>PELA LINDAAAAAAAAAA!!!</size>
+db:c205:e8:D	FALA:Davey	Você tá bem, Linda?
+db:c205:e10:D	FALA:Davey	É, eu também tô bem.
+db:c205:e12:D	FALA:Davey	Você tem razão. A gente não teria conseguido sem ele.
+db:c205:e13:D	FALA:Davey	Ei, garoto!<kgwait> Vem cá. A Linda tem uma coisa pra você.
+db:c205:e14:M	OPCAO	(Ir até a Linda.)
+db:c205:e15:D	FALA:Davey	Pela sua coragem e disposição para mutilar idosos,<kgwait> em nome da Linda, eu tenho a honra de lhe entregar este nugget de jacaré.
+db:c205:e16:M	OPCAO	Um nugget de jacaré?
+db:c205:e17:D	FALA:Davey	Ele simboliza que você é amigo da Linda. Se mostrar pra ela, ela te leva pro covil secreto dela.
+db:c205:e18:M	OPCAO	Covil secreto?
+db:c205:e19:D	FALA:Davey	É! Faz tempo que eu não vou, mas tem um monte de coisa legal lá embaixo.<kgwait> Você devia dar uma olhada!
+db:c205:e20:M	OPCAO	Quem sabe.
+db:c205:e21:D	FALA:Davey	Valeu de novo por salvar a Linda.<kgwait> Te vejo amanhã, garoto.
+db:c205:e22:M	OPCAO	Até.
+db:c205:e23:D	FALA:Davey	LINDA!!<kgwait> Você voltou!<kgwait> Você tá bem!<kgwait> Que bom que aquele velho maluco não te machucou! Ele já era!<kgwait> Você tá be-
+db:c205:e25:D	FALA:Davey	Mas que-?!<kgwait> Como vocês todos couberam na boca da Linda?!
+db:c205:e26:D	FALA:Lily	Bem-<kgwait>*argh*<kgwait> Bem apertados.
+db:c205:e27:D	FALA:Nugget	Mas Nugget e todos os amigos dele sobreviveram!
+db:c205:e29:D	FALA:Nugget	*snif*<kgwait> Quase todos os amigos do Nugget.
+db:c205:e30:D	FALA:Lily	Se te consola, aquelas criaturas são muito resistentes.<kgwait> Tem uma chance bem grande de o Kevin ter sobrevivido.
+db:c205:e31:D	FALA:Nugget	S-<kgwait>sério?!
+db:c205:e32:D	FALA:Lily	Sério. Vamos voltar amanhã, quando tiver menos radiação de gosma, e eu te ajudo a procurar ele.
+db:c205:e33:D	FALA:Nugget	Obrigado, Lily bonita! Nugget vai se preparar para cavar muitas Cavernas do Nugget DA AMIZADE amanhã!
+db:c205:e35:D	FALA:Davey	Onde...<kgwait> Quem te deu isso?
+db:c205:e36:M	OPCAO	Seu pai.
+db:c205:e37:D	FALA:Davey	Quê?!<kgwait> Mas ele é mau!<kgwait> E tá desaparecido!<kgwait> Como isso pode-
+db:c205:e38:M	OPCAO	Ele disse que você saberia o que significa.
+db:c205:e39:D	FALA:Davey	Hã... Acho que sei, sim. Valeu por me trazer isso, garoto. Fico te devendo uma. Toma uma Monstermon pelo trabalho.
+db:c205:e40:M	OPCAO	Valeu!
+db:c315:e1:D	FALA:Davey	<size=100>PAI!!</size>
+db:c315:e4:D	FALA:Davey	O que aconteceu?! Você tá sangrando!<kgwait> Com certeza você não tinha esse buraco no peito da última vez que eu te vi!
+db:c315:e5:D	FALA:Principal	*cof* Davey?<kgwait> Meu filho...<kgwait> Ah...<kgwait> Você pegou o pato. Eu-*cof*<kgwait> Fico feliz.
+db:c315:e6:D	FALA:Davey	É, eu peguei o pato idiota!<kgwait> O que ele significa?
+db:c315:e7:D	FALA:Principal	Você vai-<kgwait> você vai entender... <kgwait>quando for mais velho.
+db:c315:e8:D	FALA:Davey	Não é hora de fazer mistério!
+db:c315:e9:D	FALA:Lily	Com licença, Seu Diretor.<kgwait> Cadê o Kevin? A gente veio salvar ele.
+db:c315:e10:D	FALA:Principal	Vocês curaram os animais!<kgwait> *argh*<kgwait> Ótimo.<kgwait> O Kevin está na sala ao lado. Eu o coloquei na câmara de reversão e lacrei.
+db:c315:e11:M	OPCAO	E o que a gente faz?
+db:c315:e12:D	FALA:Principal	Ponham qualquer criatura que já foi curada na outra câmara. Ela vai extrair a antigosma e curar o Kevin.
+db:c315:e13:M	OPCAO	Moleza.
+db:c315:e14:D	FALA:Principal	Só tomem cuidado.<kgwait> O Regis está lá dentro. Ele não vai perder o Kevin sem lutar.
+db:c315:e15:D	FALA:Lily	Entendido. A gente cuida dele. Tô pronta quando vocês estiverem. Depois que a gente passar por essa porta, não tem volta. Vejam se estão prontos.
+db:c315:e16:M	OPCAO	Beleza.
+db:c315:e20:M	OPCAO	Câmara de reversão?
+db:c315:e21:D	FALA:Principal	É um aparelho que extrai antigosma. Com tantos animais e aquele menino esquisito ali, vocês devem conseguir salvá-lo.
+db:c315:e22:D	FALA:Davey	Desculpa por achar que você era mau! <kgwait>Agora me fala pra que serve o pato!
+db:c315:e23:D	FALA:Principal	Tudo a seu tempo, meu filho.<kgwait> Tudo a seu-<kgwait>*cof*<kgwait> tempo.
+db:c315:e24:M	OPCAO	(Deixar os dois terem seu momento.)
+db:c330:e1:D	FALA:Davey	Beleza.<kgwait> Vou salvar o Kevin agora.
+db:c330:e3:M	OPCAO	Por favor.
+db:c332:e2:D	FALA:Davey	Linda! Linda!<kgwait> Tá me ouvindo?!<kgwait> Cadê você!? 
+db:c332:e4:D	FALA:Davey	<size=100>AAAAAAAAAHHHHHH!!!</size>
+db:c332:e5:D	FALA:Davey	<size=100>LINDA, PRECISAMOS MUITO DE VOCÊ!!</size>
+db:c332:e7:D	FALA:Davey	Linda!<kgwait> Você tá-!<kgwait> Você tá-!<kgwait>
+db:c332:e8:M	OPCAO	Assustadora?
+db:c332:e9:M	OPCAO	Monstruosa?
+db:c332:e10:M	OPCAO	Bem maneira, na verdade.
+db:c332:e11:D	FALA:Davey	<size=100>SINISTRA PRA CACETE!!!</size>
+db:c332:e12:M	OPCAO	Olha a boca!
+db:c332:e13:D	FALA:Davey	Quem liga pra isso agora?! <kgwait>Eu tenho que ajudar ela!
+db:c332:e14:M	OPCAO	Como?
+db:c332:e15:D	FALA:Davey	<size=100>À VITÓRIA!<kgwait> MATA ELE, LINDA!
+db:c332:e17:D	FALA:Computer	SISTEMA DE SEGURANÇA ATIVADO! PROTOCOLO ERRADICAR INTRUSOS ATIVADO!
+db:c332:e18:D	FALA:Davey	Parece que o sistema de segurança não vai te matar na hora enquanto eu estiver por perto, mas acho que ele ainda vai tentar se tiver chance! É melhor se proteger!
+db:c332:e19:M	OPCAO	Boa ideia.
+db:c332:e20:D	FALA:Computer	DISPARANDO LASER.
+db:c332:e22:D	FALA:Davey	Isso! Pega ele, Linda!
+db:c332:e23:D	FALA:Computer	RECARREGANDO. 
+db:c332:e25:D	FALA:Davey	A Linda disse que não aguenta isso pra sempre! Ele é forte demais! Você tem que achar um jeito de enfraquecer ele!
+db:c332:e26:M	OPCAO	Vou dar um jeito.
+db:c332:e27:D	FALA:Davey	Boa ideia, garoto!<kgwait> A antigosma vai enfraquecer ele! A gente tem que levar ele pra perto daquele outro tanque!
+db:c332:e28:M	OPCAO	Deixa comigo!
+db:c332:e29:D	FALA:Computer	ALVO PRETENDIDO EVITOU ELIMINAÇÃO. RECALIBRANDO. ATIVANDO DEFESAS SECUNDÁRIAS.
+db:c332:e31:D	FALA:Davey	Ele tá nas cordas!<kgwait> Continua pressionando!
+db:c332:e32:D	FALA:Computer	ALTITUDE DO ALVO ALTERADA. ATIVANDO TORRETA DE DEFESA MAIS PRÓXIMA.
+db:c332:e34:D	FALA:Davey	A Linda disse que vai acabar com ele! Você só tem que ficar vivo mais um pouquinho!
+db:c332:e35:M	OPCAO	Vou tentar.
+db:c332:e39:M	OPCAO	Bonita?
+db:c332:e40:D	FALA:Davey	Ai, caramba!<kgwait> O sistema de segurança tá mesmo de marcação com você! Se protege!
+db:c332:e41:M	OPCAO	Boa ideia.
+db:c332:e42:D	FALA:Davey	Hã...<kgwait> COMPUTADOR!<kgwait> Hã-<kgwait> NÃO FAZ ISSO!
+db:c332:e43:D	FALA:Computer	GENOMA DO DIRETOR DETECTADO. ERRADICAÇÃO TOTAL SUSPENSA. MODO DE PRECISÃO ATIVADO. ELIMINAR FORMAS DE VIDA NÃO-DIRETOR.
+db:c332:e44:D	FALA:RegisMonster	<wiggle>Seus tolos, vocês não fazem ideia das forças com que estão mexendo!</wiggle>
+db:c332:e45:D	FALA:Davey	Eita, você ainda fala?!
+db:c332:e46:D	FALA:RegisMonster	<wiggle>Nem que seja meu último-<kgwait> último ato...<kgwait> Vou ver vocês, crianças, morrerem!</wiggle>
+db:c332:e47:D	FALA:RegisMonster	<wiggle>COMPUTADOR! ATIVAR SOBREPOSIÇÃO DO DIRETOR VERDADEIRO! DISPARAR TODOS OS LASERS!</wiggle>
+db:c332:e48:D	FALA:Computer	TODOS OS LASERS ACIONADOS.
+db:c332:e49:D	FALA:Computer	DISPARANDO TODOS OS LASERS!
+db:c332:e51:D	FALA:RegisMonster	<size=100><wiggle>NÃÃÃÃÃÃÃO!!! SEUS TOLOS!!</wiggle></size>
+db:c332:e52:D	FALA:Davey	Tolo é você! A gente tá vivo e a Linda vai te aniquilar de vez!
+db:c332:e53:D	FALA:RegisMonster	<wiggle>Aquele núcleo era a única coisa que impedia a gosma de sobrecarregar! Vocês condenaram todos nós!</wiggle>
+db:c332:e54:D	FALA:Davey	É, bom...<kgwait> Você tá condenado primeiro.
+db:c332:e55:D	FALA:Davey	<size=100>LINDA!!<kgwait> AGORA!!</size>
+db:c332:e57:D	FALA:Davey	Essa foi pelo meu pai, seu nojento!
+db:c332:e58:D	FALA:Davey	Valeu por tudo, garoto.<kgwait> Você me ajudou muito hoje. 
+db:c332:e60:D	FALA:Computer	ALERTA! NÚCLEO DE GOSMA COMPROMETIDO! ERUPÇÃO MACIÇA DE GOSMA IMINENTE! EVACUAR IMEDIATAMENTE!
+db:c332:e61:D	FALA:Davey	Xi! Parece que o Regis não tava mentindo sobre esse negócio do núcleo de gosma. Vamos sair daqui antes que esse lugar todo expl-
+db:c332:e63:M	OPCAO	Foi um prazer.
+db:c332:e64:D	FALA:Davey	E valeu mais ainda a você, Linda. Você é a melhor amiga que um garoto poderia querer.<kgwait> Vamos pra ca-
+db:c332:e65:D	FALA:Computer	ALERTA! NÚCLEO DE GOSMA DESTRUÍDO! TRANSBORDAMENTO DE GOSMA IMINENTE!
+db:c332:e66:D	FALA:Davey	Ei! Cuidado com o laser-<kgwait> LINDA, CUIDADO!!
+db:c332:e68:D	FALA:Davey	LINDA, NÃO!!<kgwait> A gente nunca vai sair daqui sem você.<kgwait> A gente falhou.
+db:c332:e69:M	OPCAO	Droga.
+db:c332:e70:D	FALA:Davey	A antigosma!<kgwait> Isso teria sido uma ideia muuuito boa se o Regis estivesse mais perto do-<kgwait> LINDA, CUIDADO!!
+db:c332:e71:D	FALA:Davey	A antigosma!<kgwait> Boa ideia!<kgwait> Se ele estivesse um pouco mais pra cima, ia ficar ensopado de-<kgwait> LINDA, CUIDADO!!
+db:c332:e73:D	FALA:Davey	Ele não tá perto o bastante daquele tanque!<kgwait> Você tem que levar ele mais pert-<kgwait> LINDA, CUIDADO!!
+db:c332:e75:D	FALA:Davey	Acho que vai precisar de mais poder de fogo pra quebrar isso!<kgwait> Uma ajudinha ia bem-<kgwait> LINDA, CUIDADO!!
+db:c332:e77:D	FALA:Davey	Hã-<kgwait> Acho que você só deixou ele mais bravo-<kgwait> LINDA, CUIDADO!!

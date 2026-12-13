@@ -1,0 +1,200 @@
+db:c7:e166:D	FALA:Nugget	Nugget está grato! Nugget vai consumir a gosma mais tarde.
+db:c7:e167:M	OPCAO	Só isso?
+db:c7:e168:D	FALA:Nugget	O amigo fornecedor de gosma do Nugget esperava algo em troca?
+db:c7:e169:M	OPCAO	Meio que sim.
+db:c7:e170:D	FALA:Nugget	Que pena para o amigo fornecedor de gosma do Nugget.
+db:c7:e171:M	OPCAO	Acho que é.
+db:c7:e172:M	OPCAO	Quer isto?
+db:c7:e173:D	FALA:Nugget	Nugget adoraria um nugget nestes tempos difíceis.<kgwait> Só dê um momento ao Nugget.<kgwait> Talvez traga para o Nugget na hora do almoço?
+db:c7:e174:M	OPCAO	Claro, parceiro.
+db:c7:e175:M	OPCAO	Quer isto?
+db:c7:e176:D	FALA:Nugget	Nugget está grato!<kgwait> Nugget daria um abraço no amigo doador de nuggets do Nugget se-
+db:c7:e177:M	OPCAO	Se o quê?
+db:c7:e178:D	FALA:Nugget	Se Nugget não tivesse uma garra.
+db:c7:e179:M	OPCAO	É, ia doer.
+db:c7:e180:D	FALA:Nugget	Por favor, abrace este urso da fofura no lugar.
+db:c7:e181:M	OPCAO	É um Urso Fofinho!
+db:c7:e182:D	FALA:Nugget	Nugget agradece o nugget, mas Nugget ainda está com muita fome.
+db:c10:e1:D	FALA:Nugget	Hããã... que luz é aquela que irrompe da janela do Nugget? É bonito e a linda Lily é muito linda.
+db:c10:e2:D	FALA:Lily	Isso é muito idiota.
+db:c10:e3:D	FALA:Teacher	Não saia do personagem, por favor!
+db:c10:e4:D	FALA:Lily	Tá bom. As coisas que eu faço pra salvar as crianças daqui.
+db:c10:e5:D	FALA:Lily	Ó Romeu, Romeu! Por que és tu Romeu? Renega teu-\n
+db:c10:e6:D	FALA:Nugget	Nugget não é o Romeu! Nugget está aqui embaixo!
+db:c10:e7:D	FALA:Nugget	É a linda Lily! O amor do Nugget! Ah, se a linda Lily soubesse do amor do Nugget.
+db:c10:e8:D	FALA:Teacher	Não, Nugget! Você devia estar escutando escondido! Você só aparece mais tarde!
+db:c65:e1:D	FALA:Nugget	Nugget está dividido.
+db:c65:e2:M	OPCAO	Dividido por quê?
+db:c65:e3:M	OPCAO	(Deixar ele dividido.)
+db:c65:e4:D	FALA:Nugget	Nugget está com estranhas... <kgwait>vontades.
+db:c65:e5:M	OPCAO	Vontades?
+db:c65:e6:D	FALA:Nugget	Sim. Normalmente Nugget só tem vontade dos nuggets do Nugget, mas hoje Nugget comeu gosma e agora Nugget tem vontade de...
+db:c65:e7:M	OPCAO	Mais gosma?
+db:c65:e8:D	FALA:Nugget	Carne.
+db:c65:e9:M	OPCAO	Ih, rapaz.
+db:c65:e10:D	FALA:Nugget	Sim, Nugget também está preocupado. Talvez a transformação recente do Nugget tenha algo a ver com isso.
+db:c65:e11:M	OPCAO	Quer ajuda?
+db:c65:e12:M	OPCAO	Boa sorte com isso.
+db:c65:e14:D	FALA:Nugget	Nugget está esquisito de novo!
+db:c65:e16:D	FALA:Nugget	Nugget se sente melhor!<kgwait> Nugget precisa de mais gosma!
+db:c65:e20:M	OPCAO	Quer fazer outra peça?
+db:c65:e21:D	FALA:Nugget	Se Nugget puder ter mais gosma. Nugget vê uma poça perto do zelador, mas o zelador não deixa Nugget pegá-la.
+db:c65:e22:M	OPCAO	Vou ver o que posso fazer.
+db:c65:e25:D	FALA:Nugget	Mais gosma! Mais gosma!
+db:c65:e26:M	OPCAO	(Deixar ele curtir a gosma.)
+db:c65:e27:M	OPCAO	Quer fazer outra peça?
+db:c65:e28:D	FALA:Nugget	Sim! Sim! A gosma dá ao Nugget a força para atuar! 
+db:c65:e29:M	OPCAO	Legal. Te vejo no recreio.
+db:c65:e30:D	FALA:Nugget	O outro braço do Nugget mudou! Nugget está se sentindo estranho!
+db:c65:e31:M	OPCAO	Isso não me surpreende.
+db:c65:e32:D	FALA:Nugget	Ajudar Nugget com o quê?
+db:c65:e33:M	OPCAO	As vontades de gosma.
+db:c65:e34:M	OPCAO	*Suspiro* Deixa pra lá.
+db:c65:e35:D	FALA:Nugget	Nugget não devia ter as vontades?
+db:c65:e36:D	FALA:Nugget	"Vem, amarga conduta, vem, guia insosso!"<kgwait> Nugget não gosta de insosso.<kgwait> Nugget gosta dos nuggets dele bem temperados.
+db:c65:e37:M	OPCAO	Acho que o Romeu não está comendo nuggets.
+db:c65:e38:D	FALA:Nugget	Então Nugget acha que esse Romeu é um tolo.
+db:c65:e39:M	OPCAO	Você deve ter razão.
+db:c65:e40:D	FALA:Nugget	Nugget exige espaço para atuar!
+db:c65:e42:D	FALA:Applegate_Lunch	Tá bom. Deixa só eu tirar essas bandejas-
+db:c65:e43:D	FALA:Applegate_Lunch	Ou você pode só chutar elas. Eu não ligo. Só sou merendeira por mais uns minutos.
+db:c65:e44:D	FALA:Teacher	<wave>Vamos montar a cena! Romeu acha que Julieta morreu e está chorando!<kgwait><br>Mas ela está viva! Só está tranquila, cochilando!</wave>
+db:c65:e45:D	FALA:Nugget	Ah, querida linda Lily. Por que és tão linda?
+db:c65:e46:D	FALA:Teacher	<wave>*Aham* Não seja pateta!<kgwait><br>O nome dela é Julieta!</wave>
+db:c65:e47:D	FALA:Nugget	Ah, sim!<kgwait> Nugget está numa peça. Nugget é o Romeu e a linda Lily é a Julieta.
+db:c65:e48:D	FALA:Nugget	Como Romeu dizia...<kgwait> Olhos, olhai pela última vez! E braços que já foram garras, dai vosso último abraço!
+db:c65:e49:D	FALA:Nugget	E lábios! Romeu queria um beijo nos lábios, mas Romeu não deve fazer isso porque Julieta está dormin-<kgwait> morta.<kgwait> A linda Julieta está morta.
+db:c65:e50:D	FALA:Nugget	Então o Nug-<kgwait> Romeu vai só beijar a testa da linda Julieta.
+db:c65:e52:D	FALA:Nugget	Hehehe.<kgwait> Nugget beijou a testa da linda Lily.
+db:c65:e53:D	FALA:Lily	Anda logo, ROMEU.
+db:c65:e54:D	FALA:Nugget	Ah, sim.<kgwait> *Aham* Romeu está tão triste! Hã... <kgwait>Romeu vai beber veneno porque está tão triste.
+db:c65:e55:D	FALA:Teacher	<wave>*Suspiro* Estava indo tão bem, devo dizer.<kgwait><br>Mas acho que o beijo fez a fala ele esquecer! 
+db:c65:e56:D	FALA:Nugget	Romeu... <kgwait>hã... <kgwait>declara... <kgwait>hã... <kgwait>que a barriga do Romeu está doendo.
+db:c65:e58:D	FALA:Teacher	<wave>Com Romeu morto, Julieta logo vai voltar a si.<kgwait><br>Ela acorda e vê seu amado já morto ali!</wave>
+db:c65:e60:D	FALA:Lily	*Suspiro*<kgwait> Ah, querido Romeu.<kgwait> O veneno foi teu fim eterno. Acho melhor eu me esfaquear.
+db:c65:e61:D	FALA:Teacher	<wave>Não gosto nada dessa sua atuação!<kgwait><br>Prefiro o texto, sem improvisação!</wave>
+db:c65:e62:D	FALA:Lily	*Suspiro*<kgwait> Beijarei tua testa, na esperança de que um pouco de veneno ainda reste em teu rosto.
+db:c65:e64:D	FALA:Nugget	Hehehe.<kgwait> Nugget ganhou um beijo da linda Lily.
+db:c65:e65:D	FALA:Lily	Você está morto, Romeu!<kgwait> *Aham*<kgwait> Ó, punhal feliz! Esta é tua bainha. Enferruja aí e deixa-me morrer.
+db:c65:e68:D	FALA:Lily	Ai, meu coração.<kgwait> Ai, que dor.<kgwait> Tô morrendo total.<kgwait> Argh. Ah.
+db:c65:e69:D	FALA:Teacher	<wave>Ah, como adoro uma encenação fiel, com emoção!<kgwait><br>O sangue e a morte! Você merece uma ovação!</wave>
+db:c65:e70:D	FALA:Nugget	Romeu está começando a se sentir muito muito mal.
+db:c65:e71:D	FALA:Teacher	<wave>Bem, sim. Beber veneno fazia parte do papel, meu ator.<kgwait><br>Pela arte, todo ator conhece a dor!
+db:c65:e72:D	FALA:Nugget	Então... <kgwait>Nugget- *gugh*<kgwait> Nugget não tem Sala de Estudos?
+db:c65:e73:D	FALA:Teacher	<wave>Sim! Correto! Sala de Estudos hoje não tem!<kgwait><br>Se sobreviver ao veneno, pode ir brincar também.</wave>
+db:c65:e74:D	FALA:Nugget	*gugh*<kgwait> Isso deixa Nugget empolgado.
+db:c65:e75:D	FALA:Teacher	<wave>Agora que o jantar com teatro acabou, vou sair,<kgwait><br>Terminar o almoço na biblioteca e um livro abrir!</wave>
+db:c65:e78:D	FALA:Nugget	Nugget sente que as entranhas dele estão sendo fritas como nuggets!
+db:c65:e79:M	OPCAO	Parece doloroso.
+db:c65:e80:D	FALA:Nugget	Nugget concorda! Nugget acha isso bem doloroso. Nugget queria ter lembrado de não beber o veneno.
+db:c65:e81:M	OPCAO	Teria sido esperto.
+db:c65:e82:D	FALA:Nugget	Sim, mas esperteza não é o forte do Nugget.
+db:c65:e83:M	OPCAO	Não, não é.
+db:c65:e84:D	FALA:Nugget	O amigo tira-gosma do Nugget já descobriu um jeito de evitar o fim do Nugget?
+db:c65:e85:M	OPCAO	Ainda estou vendo isso.
+db:c65:e86:D	FALA:Nugget	O amigo tira-gosma do Nugget já descobriu um jeito de evitar o fim do Nugget?
+db:c65:e87:M	OPCAO	Ainda estou vendo isso.
+db:c65:e88:M	OPCAO	Bebe isto.
+db:c65:e89:D	FALA:Nugget	Que líquido estranho é este?
+db:c65:e91:M	OPCAO	Por que a pergunta?
+db:c65:e92:D	FALA:Nugget	Beber líquidos estranhos foi o que- *gugh*<kgwait> -o que meteu Nugget nessa enrascada, então perdoe Nugget por desconfiar!
+db:c65:e93:M	OPCAO	É um antídoto.
+db:c65:e94:D	FALA:Nugget	Muito bem. Nugget vai beber a bebida.
+db:c65:e95:M	OPCAO	Ótimo.
+db:c65:e96:M	OPCAO	Ótimo.
+db:c65:e97:D	FALA:Nugget	Sala de Estudos.<kgwait> Gosma.<kgwait> Nada de beijo da linda Lily.<kgwait> Nada de Caverna do Amor do Nugget.<kgwait> Foi um dia muito ruim para o Nugget.
+db:c65:e98:M	OPCAO	Concordo.
+db:c65:e99:D	FALA:Nugget	Nugget está se sentindo melhor!<kgwait> Esta bebida salvou a vida do Nugget!
+db:c65:e100:M	OPCAO	Que bom.
+db:c65:e101:D	FALA:Nugget	Nugget não se sente nada diferente.<kgwait> Nugget sente o abraço frio da morte. Frio como nuggets estragados.<kgwait> *gugh*<kgwait> Frio-
+db:c65:e102:M	OPCAO	Nugget?
+db:c65:e103:D	FALA:Nugget	Nugget sente o abraço frio da morte. Frio como nuggets estragados.<kgwait> *gugh*<kgwait> Frio-
+db:c65:e105:D	FALA:Nugget	*Suspiro* Nugget chegou tão perto de beijar a linda Lily.
+db:c65:e106:M	OPCAO	Fica pra próxima, parceiro.
+db:c65:e107:D	FALA:Nugget	Nugget sente a cura da gosma correndo nas veias!<kgwait> Agora Nugget entende a gosma.
+db:c65:e108:M	OPCAO	Entende?
+db:c65:e109:M	OPCAO	Que ótimo, Nugget.
+db:c65:e110:D	FALA:Nugget	Sim!<kgwait> Nugget ouve a gosma. Nugget vai demonstrar no recreio.
+db:c65:e111:M	OPCAO	Mal posso esperar.
+db:c74:e4:D	FALA:Nugget	Nugget está triste.
+db:c74:e5:M	OPCAO	Por que tá triste?
+db:c74:e6:M	OPCAO	Não sou terapeuta.
+db:c74:e7:D	FALA:Nugget	Observe o parquinho!
+db:c74:e8:M	OPCAO	O que tem ele?
+db:c74:e9:D	FALA:Nugget	Nugget não tem onde cavar uma Caverna do Nugget!<kgwait> Nugget sonha em estar numa Caverna do Nugget de novo.
+db:c74:e10:M	OPCAO	Que fase, parceiro.
+db:c74:e11:D	FALA:Nugget	Nugget fica feliz em participar de mais teatro.
+db:c74:e12:M	OPCAO	Arrasa no palco, Nugget.
+db:c74:e14:D	FALA:Nugget	Nugget está decepcionado.
+db:c74:e15:M	OPCAO	Por quê?
+db:c74:e16:D	FALA:Nugget	Prometeram mais gosma para o Nugget, mas Nugget foi enganado.
+db:c74:e17:M	OPCAO	Ainda consigo gosma pra você.
+db:c74:e18:D	FALA:Nugget	É tarde demais. Agora Nugget não pode alcançar sua forma final.
+db:c74:e19:M	OPCAO	Que pena.
+db:c74:e20:M	OPCAO	Quer fazer outra peça?
+db:c74:e21:D	FALA:Nugget	Nugget participaria de bom grado de mais teatro, mas Nugget precisa de gosma.
+db:c74:e22:M	OPCAO	Posso te arranjar.
+db:c74:e23:D	FALA:Nugget	Nugget está se sentindo esquisito pela terceira vez!
+db:c74:e25:D	FALA:Nugget	Nugget está completo! Nugget é um com a gosma! Nugget está pronto para a peça boba de mago!
+db:c74:e27:D	FALA:Nugget	Nugget está completo! Nugget é um com a gosma!
+db:c74:e31:D	FALA:Nugget	Nugget está pronto para a peça boba de mago!
+db:c74:e32:M	OPCAO	Que bom, Nugget.
+db:c74:e33:D	FALA:Nugget	Nugget se sente completo! Nugget é um com a gosma.
+db:c74:e34:M	OPCAO	(Se afastar do Nugget Gosma.)
+db:c74:e35:D	FALA:Nugget	Nugget está livre da gosma, mas algo mudou no Nugget.
+db:c74:e36:M	OPCAO	O que mudou?
+db:c74:e37:M	OPCAO	Que bom pra você, Nugget.
+db:c74:e38:D	FALA:Nugget	Nugget ouve coisas. Sussurros.
+db:c74:e39:M	OPCAO	Tipo o quê?
+db:c74:e40:D	FALA:Nugget	Nugget consegue ouvir a gosma. O pássaro, o coelho... <kgwait>e o Kevin.
+db:c74:e41:M	OPCAO	Que doideira.
+db:c74:e42:D	FALA:Nugget	Nugget não é doido! Nugget é insano! Doido não! Nugget vai provar! Nugget vai falar com o Passarinho!
+db:c74:e43:M	OPCAO	Fala, então.
+db:c74:e45:M	OPCAO	Não tenho interesse.
+db:c74:e46:M	OPCAO	Kevin?
+db:c74:e47:D	FALA:Nugget	Nugget percebe que há algo maligno nesta escola.<kgwait> Nugget sente o Kevin chamando por ele. O Kevin sumiu como o pobre Billy sumiu.
+db:c74:e48:D	FALA:Nugget	Muito bem.<kgwait> Contemple o poder do Nugget!
+db:c74:e49:M	OPCAO	(Contemplar.)
+db:c74:e50:D	FALA:Nugget	Saudações, amigo emplumado do Nugget.
+db:c74:e52:D	FALA:Nugget	Sim, sim. O dia está bonito. Nugget está bem.
+db:c74:e54:D	FALA:Nugget	Nugget acha que isso parece delicioso.<kgwait> Nugget aceita.
+db:c74:e58:D	FALA:Nugget	Leve Nugget embora! 
+db:c74:e60:D	FALA:Nugget	<size=100>UIIIIIIIIIIIII!!!</size>
+db:c74:e62:D	FALA:Nugget	AAAAAAHHH!!<kgwait> Nugget não gosta do cachorrinho de gosma!
+db:c74:e63:D	FALA:Austin	Belo tiro, garoto!<kgwait> Muito melhor que uma pedra idiota. Vou buscar a Alice!
+db:c74:e64:M	OPCAO	Boa sorte.
+db:c74:e65:D	FALA:Nugget	Nugget nunca teve tanto medo de um cachorrinho em sua jovem vida!
+db:c74:e66:M	OPCAO	É, aquilo é nojento.
+db:c74:e67:D	FALA:Nugget	Hehehe...<kgwait> Nugget sabe um segredo.
+db:c74:e68:M	OPCAO	Que segredo?
+db:c74:e69:M	OPCAO	Não ligo.
+db:c74:e70:D	FALA:Nugget	Nugget consegue ouvir coisas. Nugget ouve a gosma. Nugget consegue falar com o Passarinho.
+db:c74:e71:M	OPCAO	O que ele está dizendo?
+db:c74:e72:D	FALA:Nugget	Nugget acabou de contar ao pássaro sobre o homem diretor de mentira. O pássaro detesta criancinhas... <kgwait>mas agora detesta ainda mais o homem diretor de mentira.
+db:c74:e73:M	OPCAO	Interessante.
+db:c74:e74:D	FALA:Nugget	Pare, Passarinho! Nugget lhe suplica!
+db:c74:e76:D	FALA:Nugget	Sim, sim. Nugget se lembra.<kgwait> Bons tempos.<kgwait> Mas veja!<kgwait> A garra do Nugget sumiu!<kgwait> Nugget está curado!
+db:c74:e78:D	FALA:Nugget	Nugget aceita os termos do Passarinho.<kgwait> Obrigado, generoso Passarinho.
+db:c74:e80:D	FALA:Nugget	Estamos de boa.
+db:c74:e81:M	OPCAO	Estamos?
+db:c74:e82:D	FALA:Nugget	O Passarinho aceitou nos ajudar e, mais importante, aceitou não arrancar nossos intestinos delgados.
+db:c74:e83:M	OPCAO	Que bom.
+db:c74:e84:D	FALA:Nugget	Sim, Nugget é um bom negociador. O Passarinho só pede que a gente cure o Kevin e use a cura no Passarinho amanhã.
+db:c74:e85:M	OPCAO	Hããã... tá bom.
+db:c74:e86:D	FALA:Lily	*Psssiu!*<kgwait> Ei, vocês!<kgwait> Aqui!
+db:c74:e87:D	FALA:Nugget	Linda Lily!<kgwait> Nugget está feliz em ver você de novo!
+db:c74:e88:D	FALA:Lily	É, eu tô só feliz de estar viva. Eu tava marcando o lugar pra vocês cavarem quando aquele pássaro maluco tentou me matar!<kgwait> Mas vejo que isso não vai mais ser problema.
+db:c74:e89:D	FALA:Nugget	Sim. Nugget fez um acordo com o Passarinho.
+db:c74:e90:D	FALA:Lily	Ótimo. Então só falta uma pá e nuggets. Lembro de ter visto uma pá perto da árvore, mas onde a gente arranja nuggets?
+db:c74:e91:D	FALA:Nugget	O Passarinho informou ao Nugget que tem nuggets no telhado. O Passarinho ofereceu uma viagem só de ida até lá, se a gente pedir.
+db:c74:e92:D	FALA:Lily	Hããã... tá bom.<kgwait> Acho que a gente dá um jeito.<kgwait> Vamos começar pela pá e ver no que dá.
+db:c74:e93:M	OPCAO	Boa ideia.
+db:c74:e94:D	FALA:Lily	Vou ficar escondida.<kgwait> Não quero que a psicopata do palco ali perceba que eu fingi minha própria morte lá dentro.
+db:c74:e95:M	OPCAO	Justo.
+db:c74:e96:D	FALA:Nugget	Nugget vai começar a preparar o local da Caverna do Amor do Nugget. Por favor, traga a pá para o Nugget.
+db:c74:e97:M	OPCAO	Deixa comigo.
+db:c74:e106:D	FALA:Nugget	Hmmm... <kgwait>Sim. A linda Lily tem muito bom olho para locais de escavação da Caverna do Amor do Nugget. 
+db:c74:e107:M	OPCAO	Aqui está a pá.
+db:c74:e108:M	OPCAO	Ficou ótimo.
+db:c74:e109:D	FALA:Nugget	Ah, sim!<kgwait> Nugget já pode começar a cavar. Pode levar um momento. Nugget está acostumado a cavar em caixas de areia.
+db:c74:e110:M	OPCAO	Elas não têm fundo?

@@ -1,0 +1,100 @@
+db:c117:e2:D	FALA:Agnes	<size=100>HEHEHEHEHEHEHEHE!!!</size>
+db:c117:e3:D	FALA:Agnes	Ah, obrigada, criança! Obrigada por me dar o presente da gosma!
+db:c117:e4:M	OPCAO	Olá, Mulher da Caçamba.
+db:c117:e5:D	FALA:Agnes	Ah, "Mulher da Caçamba" é tão formal. Além disso, agora eu sou uma megera da sarjeta!
+db:c117:e6:M	OPCAO	Tá bom, Megera da Sarjeta.
+db:c117:e7:D	FALA:Agnes	Me diga, criança... <kgwait>o que te traz ao meu banheiro?
+db:c117:e13:M	OPCAO	E isso é melhor?
+db:c117:e14:D	FALA:Agnes	Na verdade, é mais um passo pro lado.
+db:c117:e38:M	OPCAO	Quer atuar no Mágico de Oz?
+db:c117:e79:M	OPCAO	Preciso de coragem!
+db:c117:e80:M	OPCAO	Quero fazer xixi.
+db:c117:e81:D	FALA:Agnes	Ah, sim! Coragem você teve em OUTRO DIA! Hehehehehe. Muito bem!
+db:c117:e82:D	FALA:Agnes	<size=100>ABRACAÇAMBA!!</size>
+db:c117:e83:D	FALA:Agnes	Prontinho, docinho!
+db:c117:e84:M	OPCAO	Valeu, Megera da Sarjeta.
+db:c117:e85:D	FALA:Agnes	Tchauzinho!
+db:c117:e86:M	OPCAO	Tchauzinho.
+db:c117:e87:M	OPCAO	Quer ser a vovó na Chapeuzinho Vermelho?
+db:c117:e88:D	FALA:Agnes	Hehehe...<kgwait> Eu não preciso fazer papel de vovó! Eu SOU uma vovó!
+db:c117:e89:M	OPCAO	Então não vai fazer?
+db:c117:e90:D	FALA:Agnes	Não. Acho melhor você procurar outra pessoa! Tchauzinho!
+db:c117:e100:D	FALA:Agnes	Bom, os banheiros ficam ali!<kgwait> Esta sarjeta é só pra gosma!
+db:c117:e101:M	OPCAO	Anotado.
+db:c117:e102:D	FALA:PlayerCharacter	Bom, pelo menos o jogo não travou.
+db:c117:e103:M	OPCAO	Tenho orgulho de você.
+db:c117:e104:M	OPCAO	A professora está chorando.
+db:c117:e105:D	FALA:Agnes	Eu percebi! Não aguento ouvir a coitadinha!<kgwait> Ela devia fazer isso em outro lugar!
+db:c117:e106:M	OPCAO	Pode me ajudar a tirá-la de lá?
+db:c117:e107:D	FALA:Agnes	Eu ia mesmo sugerir isso! <kgwait>Isso pede um pouco de feitiçaria de esgoto! 
+db:c117:e108:M	OPCAO	Feitiçaria de esgoto?
+db:c117:e109:D	FALA:Agnes	<wiggle>Ó, grandes deuses do lixão!<kgwait> Ajudem esta pobre dama!<kgwait><br>Eu invoco,<kgwait> da privada, a santa chama!</wiggle>
+db:c117:e111:M	OPCAO	Pode me ajudar a tirá-la de lá?
+db:c117:e112:D	FALA:Agnes	Até ajudaria, mas o sinal do almoço vai tocar e eu nunca perco uma boa refeição de gosma!
+db:c117:e113:M	OPCAO	Ah.
+db:c148:e1:D	FALA:Agnes	Eu sou Ag! A grande e poderosa! Quem são vocês?!
+db:c148:e2:D	FALA:Cindy	Sou a Cindy e esses são meus brinquedinhos. Quero umas coisas-
+db:c148:e3:D	FALA:Agnes	<wiggle><size=100>SILÊNCIO!!!</size></wiggle>
+db:c148:e4:D	FALA:Agnes	A grande e poderosa Ag sabe por que vocês estão aqui!
+db:c148:e5:D	FALA:Agnes	Avance-<kgwait><wiggle>HOMEM DE LATA!!</wiggle>
+db:c148:e8:D	FALA:Cindy	Agora ficou surdo também?!<kgwait> É você, ceguinho!
+db:c148:e9:D	FALA:Felix	Ai! Certo!
+db:c148:e10:D	FALA:Agnes	Você ousa vir até mim atrás de um coração--<kgwait> Aonde você vai?
+db:c148:e11:D	FALA:Agnes	Volte pra cá!
+db:c148:e12:D	FALA:Agnes	Tá, pare aí!<kgwait> Aí está bom!
+db:c148:e13:D	FALA:Agnes	Como eu ia dizendo... <kgwait><wiggle>VOCÊ OUSA VIR ATÉ MIM ATRÁS DE UM CORAÇÃO!?</wiggle>
+db:c148:e14:D	FALA:Felix	Na verdade, eu preferiria ter meus olhos de volta-
+db:c148:e15:D	FALA:Teacher	<wave>Licença! Faça o seu papel direito!<kgwait><br>O Homem de Lata não pede olhos, pede um coração no peito!
+db:c148:e16:D	FALA:Agnes	Como quiser!<kgwait> Eu tinha muitos olhos aqui embaixo, mas se você quer mesmo um coração, aqui está!
+db:c148:e18:D	FALA:Teacher	<wave>Ah, um coração de verdade é meio exagerado!<kgwait><br>A Mágica devia dar presentes de sentido figurado!</wave>
+db:c148:e19:D	FALA:Agnes	Não me ensine a fazer meu trabalho!<kgwait> Você é o próximo, Espantalho!
+db:c148:e20:D	FALA:Nugget	Disseram que Nugget precisa de um cérebro, mas Nugget se contenta com mais gosma!
+db:c148:e21:D	FALA:Agnes	Pra mim parece que você já comeu gosma demais por hoje.<kgwait> Você precisa mesmo deste cérebro!
+db:c148:e23:D	FALA:Nugget	Nugget está grato... <kgwait>mas também com fome.
+db:c148:e24:D	FALA:Agnes	Bom, isso é meio nojento.
+db:c148:e25:M	OPCAO	Você mora numa sarjeta.
+db:c148:e26:D	FALA:Agnes	Eu ainda tenho padrões!
+db:c148:e27:D	FALA:Cindy	Tá, já chega!<kgwait> Que nojo!<kgwait> Me dá meu desejo de ir pra casa! Esta escola consegue ser pior que as duas últimas!
+db:c148:e28:D	FALA:Agnes	Ah, minha doce criança, você sempre teve esse poder!<kgwait> É só dizer "Não há lugar como o nosso lar!" três vezes!
+db:c148:e29:D	FALA:Cindy	Ah! Legal!<kgwait> Não há lugar como o nosso lar!<kgwait> Não há lugar como o nosso lar!<kgwait> Não há lugar como o-
+db:c148:e31:D	FALA:Agnes	Hehehe!<kgwait> Parece que ela era mais bruxa do que eu! Hehehe!
+db:c148:e32:D	FALA:Teacher	Minha nossa! Não era isso que eu esperava da peça, não!<kgwait><br>Dê logo a coragem ao leão pra irmos embora então!
+db:c148:e33:D	FALA:Agnes	Hmmmm...<kgwait> Coragem é um pouco menos literal que os outros desejos. Só tenho este cobertor de apego. Serve?
+db:c148:e34:M	OPCAO	Desde que não seja um órgão.
+db:c148:e35:D	FALA:Agnes	Justo! Aqui está! Espero que te dê a coragem que você procura!
+db:c148:e36:D	FALA:Agnes	Tenho alguns aqui embaixo, então pode passar aqui sempre que precisar de um daqui pra frente!
+db:c148:e37:M	OPCAO	Obrigado, grande Mágica.
+db:c148:e38:D	FALA:Agnes	<size=100>HEHEHEHE!!!</size>
+db:c180:e25:M	OPCAO	Estou procurando umas chaves.
+db:c180:e26:D	FALA:Agnes	Ah!<kgwait> Você está com sorte! Aquele zelador bravo acabou de me dar um banho de comida e por acaso tinha umas chaves no meio! Você  quer?
+db:c180:e27:M	OPCAO	Sim, por favor.
+db:c180:e28:D	FALA:Agnes	São todas suas! Considere que estamos quites pelo banho de gosma!
+db:c180:e29:D	FALA:Player	Valeu!
+db:c180:e30:D	FALA:Agnes	Tchauzinho!
+db:c180:e31:M	OPCAO	Tchauzinho.
+db:c181:e80:D	FALA:Agnes	Hmmmm...<kgwait> Claro!<kgwait> Ajuda o fato de eu ser uma maga de verdade, então acho que dou conta do papel.
+db:c181:e81:M	OPCAO	Então você topa?
+db:c181:e82:M	OPCAO	Você é uma maga de verdade?
+db:c181:e83:D	FALA:Agnes	Bom, tecnicamente é mais bruxaria. Eu fiz parte de um clã de bruxas da compostagem uns dois séculos atrás. 
+db:c181:e84:M	OPCAO	Sabe fazer um truque de mágica?
+db:c181:e85:D	FALA:Agnes	Eu sei tirar um coelho do meu chapéu.
+db:c181:e86:M	OPCAO	Você não está de chapéu.
+db:c181:e87:D	FALA:Agnes	Tá bom!<kgwait> Então vou invocar alguma coisa da privada!
+db:c181:e88:M	OPCAO	Clã da compostagem?
+db:c181:e89:M	OPCAO	Qual a sua idade?
+db:c181:e90:D	FALA:Agnes	Eram outros tempos. O clã acabou depois que afogaram a Ethel por praticar feitiçaria de esgoto.
+db:c181:e91:D	FALA:Agnes	No mínimo 5.
+db:c181:e92:M	OPCAO	Eu também.
+db:c181:e96:D	FALA:Agnes	<size=100>Bibidi-Bobidi-Gosma!</size>
+db:c181:e99:D	FALA:Agnes	Tcharam! Não é demais? Pode me chamar de <wiggle>Mago Brisado</wiggle>, modéstia à parte!
+db:c181:e100:D	FALA:Agnes	Claro!<kgwait> Faz tempo que não exercito os velhos músculos mágicos. Vou ser a sua Mágica!
+db:c181:e101:M	OPCAO	Valeu, Megera da Sarjeta.
+db:c181:e102:M	OPCAO	Valeu, Bruxa da Caçamba.
+db:c181:e103:D	FALA:Agnes	*Aham*<kgwait> Pra você é Megera da Sarjeta!<kgwait> Agora vá e siga a estrada de tijolos amarelos de volta até mim!
+db:c181:e104:D	FALA:Agnes	É só seguir a estrada de tijolos amarelos de volta até mim, criança!
+db:c181:e105:M	OPCAO	Eu já volto.
+db:c181:e106:D	FALA:Agnes	Olha só pra gente! Um bando de gente de no mínimo cinco anos só de bobeira!
+db:c181:e107:M	OPCAO	Isso vocês são.
+db:c181:e108:D	FALA:Agnes	Salve, Agnes! A grande e poderosa!
+db:c181:e109:M	OPCAO	Então, quer atuar naquela peça?
+db:c181:e110:M	OPCAO	Então você vai ser a Mágica?

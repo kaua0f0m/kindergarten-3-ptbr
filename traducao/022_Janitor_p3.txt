@@ -1,0 +1,68 @@
+db:c138:e53:M	OPCAO	O quê?
+db:c138:e54:D	FALA:Janitor	Uma criancinha morta.
+db:c138:e55:M	OPCAO	Onde?
+db:c138:e56:D	FALA:Janitor	Ora, ora, ora!<kgwait> Olha quem finalmente resolveu aparecer!
+db:c138:e57:M	OPCAO	Vou pra casa.
+db:c138:e58:D	FALA:Janitor	Vai, sim.<kgwait> Num saco de cadáver!
+db:c138:e59:M	OPCAO	Por favor, não.
+db:c166:e2:D	FALA:Janitor	Ei, garoto!<kgwait> Tem alguma coisa pra mim?
+db:c166:e3:D	FALA:Teacher	<wave>Com licença, senhor! Deixe-me lhe informar...<kgwait><br>Em condicional, de criança não pode se aproximar!</wave>
+db:c166:e4:D	FALA:Janitor	Bom, por sorte ninguém vai me dedurar.<kgwait> Além disso, hoje é o dia de levar o filho pro trabalho!<kgwait> Bora, garoto! Vamos nessa!
+db:c166:e5:D	FALA:Teacher	<wave>Se esse menino é mesmo seu filho, então...<kgwait><br>Pode ir aprender como se limpa o chão.</wave>
+db:c166:e6:M	OPCAO	Legal. Vamos, pai.
+db:c166:e7:D	FALA:Janitor	Ei!<kgwait> Esnobe McEsnobão!<kgwait> Tenho uma encomenda pra você!
+db:c166:e8:D	FALA:Teacher	<wave>Com licença, senhor! Deixe-me lhe informar...<kgwait><br>Em condicional, de criança não pode se aproximar!</wave>
+db:c166:e9:D	FALA:Janitor	Relaxa, canarinho irritante! Só vou deixar isso aqui e já vou embora.
+db:c166:e11:D	FALA:Janitor	Uau! Olha quanto sangue! Esse é provavelmente o quinto ou sexto pior massacre de enfermeira que eu já vi!
+db:c166:e12:M	OPCAO	Acho que ela era vet.
+db:c166:e13:D	FALA:Janitor	Ela era veterana?!
+db:c166:e14:M	OPCAO	Veterinária.
+db:c166:e15:D	FALA:Janitor	Ah.<kgwait> Isso é menos emocionante. Enfim... <kgwait>vou ensacar ela. É melhor você dar no pé.
+db:c166:e16:M	OPCAO	(Dar no pé.)
+db:c166:e17:D	FALA:Janitor	Tenho trabalho a fazer. Dá no pé.
+db:c166:e18:D	FALA:Janitor	Tá bom. Eu sempre soube que um dia ia ter que fazer isso.<kgwait> A secretaria não é tão longe.<kgwait> Você já carregou corpos maiores.<kgwait> Você consegue.
+db:c166:e19:M	OPCAO	(Deixar ele se empolgar.)
+db:c177:e98:M	OPCAO	O que a gente tem que fazer?
+db:c177:e99:D	FALA:Janitor	Bom, a gente tem que atrair ela pra fora do lago. Deus sabe que eu não brigo mais no território dela. Deve ter alguma isca boa de jacaré por aqui em algum lugar.
+db:c177:e100:M	OPCAO	E depois?
+db:c177:e101:D	FALA:Janitor	Bom, não sei se você reparou, mas a surra que eu te dei foi um pouco menos...<kgwait> eficaz que o normal. Esse esfregão já era. Preciso de um novo.
+db:c177:e102:M	OPCAO	Então pega um?
+db:c177:e103:D	FALA:Janitor	Eu iria, mas a Linda meio que levou a chave do arsenal como espólio de guerra.
+db:c177:e104:M	OPCAO	Como a gente pega de volta?
+db:c177:e105:M	OPCAO	Ela também levou seu esfregão.
+db:c177:e106:D	FALA:Janitor	É, é. Ela levou o esfregão também.
+db:c177:e107:M	OPCAO	E seu braço.
+db:c177:e108:D	FALA:Janitor	Sabe que ainda dá tempo de dar VOCÊ pra jacaré idiota comer, né?
+db:c177:e109:D	FALA:Janitor	A gente não pega!<kgwait> Sem esfregão, sem chave de volta. A gente tem que achar um reserva. 
+db:c177:e110:M	OPCAO	Vou perguntar por aí.
+db:c177:e111:M	OPCAO	Isca de jacaré?
+db:c177:e112:D	FALA:Janitor	É! A velha tem que comer! Vê se alguém sabe quais são as comidas favoritas dela. Ainda vamos tirar ela daquele lago!
+db:c177:e113:M	OPCAO	Como a gente pega a chave?
+db:c177:e114:D	FALA:Janitor	E aí? Como tá indo sua missãozinha de investigação?
+db:c177:e115:M	OPCAO	Ainda perguntando por aí.
+db:c177:e116:M	OPCAO	Arsenal?
+db:c177:e117:D	FALA:Janitor	Tá bom... tecnicamente é só um canto do depósito que tem umas coisas perigosas, por isso que tem chave.
+db:c177:e118:M	OPCAO	Que a Linda tem.
+db:c177:e119:D	FALA:Janitor	Correto!
+db:c177:e120:M	OPCAO	O que eu tô tentando descobrir?
+db:c177:e121:D	FALA:Janitor	Garoto burro já esqueceu.<kgwait> A gente precisa de informação sobre isca de jacaré e da chave do arsenal que a jacaré idiota levou.
+db:c177:e122:M	OPCAO	Ah, é.
+db:c177:e123:M	OPCAO	Quem teria um?
+db:c177:e124:D	FALA:Janitor	Ouvi na reunião dos professores que tem outro professor aqui que talvez tenha um. O Sr. Scippio, eu acho. Vê se descobre alguma coisa sobre ele.
+db:c177:e125:M	OPCAO	Eu sei do Scippio.
+db:c177:e126:D	FALA:Janitor	Bom, bom. Parece que o caminho pro coração dele passa por aquele cantil e pela enfermeira. A gente resolve isso no almoço.
+db:c177:e127:M	OPCAO	Ela gosta de coelhos.
+db:c177:e128:D	FALA:Janitor	Perfeito. Então já sei o que você vai fazer no recreio, hehehe.
+db:c177:e129:M	OPCAO	O que eu vou fazer?
+db:c177:e130:D	FALA:Janitor	Pegar o coelho! Dã!
+db:c177:e131:M	OPCAO	Ele é rápido.
+db:c177:e132:D	FALA:Janitor	Então a gente arma uma armadilha! Vai achar uma isca pra isca!
+db:c177:e133:M	OPCAO	Tô nessa.
+db:c207:e1:D	FALA:Janitor	<size=100>AAAAAARRRGGGHHH!!!</size>
+db:c207:e2:D	FALA:Janitor	Meu único ponto fraco!<kgwait> Como você podia saber?!<kgwait> A não ser que... <kgwait>a Linda... <kgwait>tenha... <kgwait>te contado... 
+db:c207:e3:D	FALA:Janitor	Bem jogado, sua-*ugh*<kgwait> sua velha lagartixa.<kgwait> Bem jogado.
+db:c223:e2:D	FALA:Janitor	Anda logo e escolhe uma pedra!<kgwait> Temos uma jacaré pra matar!
+db:c223:e3:D	FALA:Austin	Tá bom, tá bom!<kgwait> Credo!<kgwait> Eu tenho que achar a certa!
+db:c223:e4:M	OPCAO	(Deixar ele procurar.)
+db:c223:e5:D	FALA:Janitor	Hehehe! Eu adoro quando as crianças brigam.<kgwait> Aposto no triturador roxo!
+db:c223:e6:M	OPCAO	Aposto que sim.

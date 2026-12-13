@@ -1,0 +1,227 @@
+db:c47:e2:D	FALA:Applegate	Lá-rá-rá. Esperando o telefone tocar.
+db:c47:e3:M	OPCAO	(Deixar ela esperar.)
+db:c47:e5:M	OPCAO	O que você tá fazendo aqui?
+db:c47:e6:D	FALA:Applegate	Agora eu sou a moça da recepção! É muito melhor do que aguentar criança o dia todo.
+db:c47:e11:M	OPCAO	O que tem no saco?
+db:c47:e12:D	FALA:Applegate	Sei lá eu, raios, mas acho que nós dois sabemos o que costuma ter em sacos assim nessas escolas.
+db:c47:e13:D	FALA:Applegate	Alô?<kgwait> Hã?<kgwait> Quem fala?
+db:c47:e14:D	FALA:Applegate	O diretor?<kgwait> Não pode ser. O senhor está desaparecido!<kgwait> Uhum...<kgwait> Uhum...
+db:c47:e15:D	FALA:Applegate	A senha do quê?<kgwait> Tá, já ouvi o bastante. A não ser que seja um pai revoltado, vou ter que desligar agora.<kgwait> Tchauzinho! 
+db:c47:e16:D	FALA:Applegate	Agora não! Tô no telefone!
+db:c47:e17:D	FALA:Applegate	UUUUH! Minha primeira ligação de pai revoltado! Vamos ver quem é!
+db:c47:e20:D	FALA:Applegate	Ei, você! Nada de ficar atrás da minha mesa! Pra trás!
+db:c47:e21:M	OPCAO	Tá. Credo.
+db:c47:e23:M	OPCAO	Tchau.
+db:c47:e25:M	OPCAO	Tá bom.
+db:c47:e27:D	FALA:Applegate	Ei!<kgwait> Sai de trás da minha mesa!
+db:c47:e28:M	OPCAO	Foi mal.
+db:c47:e29:D	FALA:Applegate	Ufa! Que viagem!<kgwait> O Monty é mesmo o melhor aluno que eu vou ter na-
+db:c47:e30:D	FALA:Applegate	Ah! Você ainda tá aqui.
+db:c47:e31:M	OPCAO	Tô.
+db:c47:e32:D	FALA:Applegate	Tá, bom...<kgwait> Agora eu tenho que ir ser enfermeira. Você devia ir pra aula.
+db:c47:e33:M	OPCAO	(Ir pra aula.)
+db:c47:e34:D	FALA:Applegate	Pronto, é o sinal! <kgwait>Agora eu tenho que ir ser enfermeira e você precisa ir pra aula. Some daqui!
+db:c47:e35:D	FALA:Applegate	Minha nossa, essas flores estão tão lindas! E aquele cortador de grama também, e essas pedras, e aquele passarinho! Tudo... <kgwait>tão lindo.
+db:c47:e36:M	OPCAO	(Deixar ela viajar.)
+db:c56:e1:D	FALA:Applegate	Ah, não, nem vem! Hoje criança fica do lado de lá da minha mesa!
+db:c56:e2:M	OPCAO	Tá bom.
+db:c59:e1:D	FALA:Applegate_Lunch	Olá! O que você quer de almoço?
+db:c59:e2:M	OPCAO	O que tem aí?
+db:c59:e3:M	OPCAO	Agora você é merendeira?
+db:c59:e4:D	FALA:Applegate_Lunch	Hoje eu tô fazendo vários trabalhos! E vamos ser sinceros, se tem uma coisa que eu entendo, é de-
+db:c59:e5:M	OPCAO	Ensino?
+db:c59:e6:M	OPCAO	Comprimidos?
+db:c59:e7:M	OPCAO	Comida?
+db:c59:e8:D	FALA:Applegate_Lunch	Só me sobrou um hambúrguer. O resto disso tudo é de plástico, na verdade.
+db:c59:e10:M	OPCAO	Quero o hambúrguer.
+db:c59:e13:M	OPCAO	Não, obrigado.
+db:c59:e16:M	OPCAO	Tô sem fome.
+db:c59:e17:D	FALA:Applegate_Lunch	Ei!<kgwait> Que raios?!
+db:c59:e19:D	FALA:Applegate_Lunch	Que raios foi isso?!
+db:c59:e20:D	FALA:Austin	Hã... sei lá. Eu meio que só gosto de jogar coisas.
+db:c59:e21:D	FALA:Applegate_Lunch	Bom, por me fazer passar pela pior experiência que eu já tive com um hambúrguer, você vai pra Sala de Estudos!
+db:c59:e22:D	FALA:Austin	Ah, cara.
+db:c59:e23:D	FALA:Applegate_Lunch	Argh... <kgwait>Tô coberta de coisa de hambúrguer. Vou me lavar no banheiro. Todo mundo se comportando enquanto eu não volto!
+db:c59:e29:D	FALA:Teacher	<wave>E ele nunca me revelou que eu não era a preferida!<kgwait><br>Estou perdida! Com medo! Um conselho, por favor, querida!</wave>
+db:c59:e30:D	FALA:Applegate_Lunch	É. Que loucura, mas eu tô tentando ter um dia sem drama aqui. Já tentou falar com a Cindy?
+db:c59:e31:D	FALA:Teacher	<wave>Cindy? Quem é Cindy? Que conselho ela dá?<kgwait><br>Tem experiência? É boazinha? Será?</wave>
+db:c59:e32:D	FALA:Applegate_Lunch	É aquela aftinha ali de vestido rosa.
+db:c59:e33:D	FALA:Cindy	Eu ouvi, sua merendeira empelotada!
+db:c59:e34:D	FALA:Applegate_Lunch	Tomara que engasgue.
+db:c59:e35:D	FALA:Cindy	É purê de batata!
+db:c59:e36:D	FALA:Applegate_Lunch	Bom, se alguém conseguisse dar um jeito de morrer comendo isso, seria você.
+db:c59:e37:D	FALA:Teacher	<wave>Tempos desesperados pedem desesperada ação.<kgwait><br>Talvez uma criança me ajude nesta aflição.</wave>
+db:c59:e38:D	FALA:Applegate_Lunch	Ótimo. Adoro quando um problema resolve o outro. Agora sai de trás do meu balcão.
+db:c59:e39:D	FALA:Teacher	<wave>Pode deixar!<kgwait><br>Obrigada por ajudar!</wave>
+db:c59:e41:D	FALA:Applegate_Lunch	Sim, Carla, as sobras que eu preparei foram esquentadas no micro-ondas de forma ética.
+db:c59:e42:D	FALA:Carla	Só conferindo! 
+db:c59:e43:M	OPCAO	(Sair de perto.)
+db:c59:e44:D	FALA:Applegate_Lunch	Que raios?!<kgwait> Cadê todo mundo?! Eu me esforcei tanto esquentando esses almoços no micro-ondas pra ninguém aparecer?! Qual é?!
+db:c59:e45:M	OPCAO	A aula foi cancelada.
+db:c59:e46:D	FALA:Applegate_Lunch	Ah! Então eu não vou poder ser bibliotecária. Eu tava meio ansiosa por isso.
+db:c59:e47:M	OPCAO	Fica ansiosa por isto, então.
+db:c59:e48:D	FALA:Applegate_Lunch	Ah, que fofo!<kgwait> Você sabe que é meu aluno favorito, né? Pode ficar com uma pelúcia Monstermon por ser tão bom comigo.
+db:c59:e49:M	OPCAO	Pelo visto, não vai.
+db:c59:e50:M	OPCAO	Valeu!
+db:c59:e51:D	FALA:Applegate_Lunch	Ah, é. Tá começando a bater.<kgwait> Vou curtir muito essa viagem.
+db:c59:e52:M	OPCAO	Você é um ícone.
+db:c59:e53:D	FALA:Applegate_Lunch	Eu fiz toda essa comida e ia ser bibliotecária. Eu tava ansiosa por isso, de verdade.
+db:c59:e54:M	OPCAO	Fazer o quê.
+db:c59:e55:D	FALA:Applegate_Lunch	Rá!<kgwait> Essa foi boa! Não sinto nenhuma falta de ensinar vocês, pestinhas.<kgwait> Eu ia dizer que entendo de adaptação!
+db:c59:e56:D	FALA:Applegate_Lunch	Bom... <kgwait>sim. Eu sou bem fã de opiáceos. Mas eu ia dizer que entendo de adaptação. Enfim... <kgwait>quer comida?
+db:c59:e57:D	FALA:Applegate_Lunch	O QUE VOCÊ QUER DIZER COM ISSO?!
+db:c59:e58:M	OPCAO	...Nada.
+db:c59:e59:D	FALA:Applegate_Lunch	Uhum.<kgwait> Sei.<kgwait> Eu ia dizer que entendo de adaptação. Agora, quer comida ou não?
+db:c59:e60:M	OPCAO	Quero.
+db:c59:e61:M	OPCAO	Não, obrigado.
+db:c59:e62:M	OPCAO	Certo.
+db:c59:e63:D	FALA:Applegate_Lunch	Enfim...<kgwait> Quer comida?
+db:c59:e64:D	FALA:Applegate_Lunch	Ótimo!<kgwait> Agora que todas as crianças comeram, posso relaxar até a Sala de Estudos.
+db:c59:e65:M	OPCAO	Bom pra você.
+db:c59:e66:M	OPCAO	É de plástico?
+db:c59:e67:D	FALA:Applegate_Lunch	Hihi!<kgwait> É! Não conta pro diretor!<kgwait> Eu só esquentei no micro-ondas tudo que sobrou de ontem! O resto disso aqui é só enfeite!
+db:c59:e68:M	OPCAO	Por quê?
+db:c59:e69:D	FALA:Applegate_Lunch	Porque assim eu pareço muito trabalhadora! Vai que eu ganho uma promoção!
+db:c59:e70:M	OPCAO	Quero o hambúrguer DE VERDADE.
+db:c59:e71:M	OPCAO	Não quero nada.
+db:c59:e72:D	FALA:Applegate_Lunch	Era o resto da comida de verdade! Pra mim acabou até o sinal tocar!
+db:c59:e73:M	OPCAO	Que vida boa.
+db:c59:e75:D	FALA:Applegate_Lunch	Pronto, voltei!<kgwait> Ninguém joga mais comida!
+db:c59:e77:D	FALA:Applegate_Lunch	Sem pressa, garoto. Eu não tô com pressa.
+db:c59:e78:M	OPCAO	(Sair de perto.)
+db:c59:e79:M	OPCAO	Quer isto?
+db:c59:e80:D	FALA:Applegate_Lunch	Ah, que fofo!<kgwait> Você sabe que é meu aluno favorito, né? Pode ficar com uma pelúcia Monstermon por ser tão bom comigo.
+db:c59:e81:M	OPCAO	Valeu!
+db:c60:e2:D	FALA:Applegate_Library	Vai ler um livro ou sei lá.
+db:c60:e3:M	OPCAO	Tá bom.
+db:c60:e4:D	FALA:Applegate_Library	Bem-vindos à Sala de Estudos. Fiquem à vontade pra ler um livro ou sei lá. A única regra é que vocês não podem sair. Entendido?
+db:c60:e5:M	OPCAO	Entendido.
+db:c60:e6:M	OPCAO	Você não vai impedir eles?
+db:c60:e7:D	FALA:Applegate_Library	Minhas instruções eram só não deixar vocês saírem da sala. O resto, pra mim, vale tudo.
+db:c60:e8:M	OPCAO	Você é ótima no seu trabalho.
+db:c60:e9:D	FALA:Applegate_Library	E com esse sinal, o dia mais fácil da minha carreira está oficialmente encerrado.<kgwait> Todo mundo pra fora!
+db:c60:e10:M	OPCAO	(Sair.)
+db:c60:e11:M	OPCAO	Eu ainda não sei ler.
+db:c60:e12:D	FALA:Applegate_Library	Por isso que eu disse "ou sei lá". Essa parte era pra você.
+db:c60:e13:M	OPCAO	Ah.
+db:c60:e14:D	FALA:Applegate_Library	E com esse sinal, o dia mais fácil da minha carreira está oficialmente encerrado.<kgwait> Todo mundo pra fora!
+db:c60:e15:D	FALA:Carla	Te encontro lá fora.
+db:c60:e16:M	OPCAO	Te vejo lá.
+db:c60:e18:M	OPCAO	(Religar pro Bob.)
+db:c60:e19:D	FALA:Applegate_Library	Ei! O que você tá fazendo?!<kgwait> Não é permitido telefone na-
+db:c60:e20:D	FALA:Bob	Olá de novo! Vocês precisam de mais alguma coisa pra reunião do SOMBRERO?
+db:c60:e21:D	FALA:Applegate_Library	<size=100>BOBBY BUNDINHA!!!!</size>
+db:c60:e22:D	FALA:Bob	<size=100>TORTA DE MAÇÃ!!</size>
+db:c60:e23:D	FALA:Applegate_Library	Eu não peguei seu número ontem!<kgwait> Fiquei com medo de nunca mais ter notícias suas!
+db:c60:e24:D	FALA:Bob	Eu também fiquei preocupado!<kgwait> Graças a Deus você está bem!
+db:c60:e25:D	FALA:Applegate_Library	Só um minutinho, meu zeladorzinho fofinho!
+db:c60:e26:D	FALA:Applegate_Library	Ei, Stevie!<kgwait> Você fica no comando enquanto eu atendo essa ligação!
+db:c60:e27:D	FALA:Stevie	Sim, senhora!
+db:c60:e28:D	FALA:Applegate_Library	Agora sim...<kgwait> Fala sujo comigo!
+db:c60:e29:D	FALA:Bob	Bom, eu sou zelador. Normalmente eu prefiro limpar-
+db:c60:e30:D	FALA:Applegate_Library	Que safado!
+db:c60:e32:D	FALA:Applegate_Library	E depois você vai esfregar todo o chão do meu apartamento?!
+db:c60:e33:D	FALA:Bob	Pode apostar, gata! Vai ficar tão limpo que dá pra comer no chão!
+db:c60:e34:D	FALA:Applegate_Library	Ai, que delícia! Eu só quero-
+db:c60:e35:D	FALA:Applegate_Library	Ei!<kgwait> Volta já com essa bunda pra biblioteca!<kgwait> Estou numa conversa muito adulta! Anda!
+db:c60:e36:M	OPCAO	(Andar.)
+db:c60:e37:D	FALA:Applegate_Library	Me conta de novo como você vai raspar até o meu fogão!
+db:c60:e38:D	FALA:Bob	Eu tiro a sujeira bem grudada... <kgwait>TODINHA.
+db:c60:e39:D	FALA:Applegate_Library	OoOoOoOoOohhh!
+db:c60:e40:D	FALA:Applegate_Library	Mas que-?!<kgwait> Você de novo?! Volta lá pra dentro!
+db:c60:e41:M	OPCAO	(Voltar lá pra dentro.)
+db:c60:e42:D	FALA:Applegate_Library	Mas... <kgwait>como você vai limpar atrás da minha geladeira? Ela tá bem cheia e é taaaaão pesada.
+db:c60:e43:D	FALA:Bob	Eu levanto ela fácil. Nada me impede de limpar atrás de uma geladeira!
+db:c60:e44:D	FALA:Applegate_Library	Ai, Bob! Me leva pra trás da minha geladeira e-
+db:c60:e45:D	FALA:Applegate_Library	Pelo amor de-!<kgwait> Você tá me matando, garoto! Agora eu te odeio mais que o Buggs!
+db:c60:e46:M	OPCAO	Cadê ele?
+db:c60:e47:D	FALA:Applegate_Library	Não tô nem aí!<kgwait> Se eu te der um Monstermon, você me deixa voltar pra minha ligação suja-
+db:c60:e48:D	FALA:Bob	Limpa!
+db:c60:e49:D	FALA:Applegate_Library	Limpa...<kgwait> Você me deixa voltar pra minha ligação limpa?
+db:c60:e50:M	OPCAO	Deixo.
+db:c60:e51:D	FALA:Applegate_Library	Ótimo! Agora não me incomoda mais!
+db:c60:e52:M	OPCAO	Pode deixar.
+db:c60:e53:D	FALA:Applegate_Library	Uuuuh, olha eles indo! Tô curiosa pra ver o estilo de luta sem braços do Monty!
+db:c60:e54:M	OPCAO	Que progressista.
+db:c60:e55:D	FALA:Applegate_Library	Nada disso! Volta com essa bunda pra biblioteca e fica lá!
+db:c60:e56:M	OPCAO	Tá bom.
+db:c60:e57:D	FALA:Applegate_Library	Ei!<kgwait> Você não tem Sala de Estudos! O que tá fazendo aqui?
+db:c60:e58:M	OPCAO	Só explorando.
+db:c60:e59:D	FALA:Applegate_Library	Bom, não tenho interesse em você explorando aqui.<kgwait> Fora!
+db:c60:e60:M	OPCAO	(Sair.)
+db:c61:e2:D	FALA:Applegate_Nurse	Ora, deixa eu ver... <kgwait>Ataduras... <kgwait>ataduras. Têm que estar por aqui em algum lugar.
+db:c61:e4:D	FALA:Applegate_Nurse	Ataduras... <kgwait>elas têm que estar aqui em algum lugar!
+db:c61:e5:M	OPCAO	Usa isto.
+db:c61:e6:D	FALA:Applegate_Nurse	Ah, sim!<kgwait> Acho que isso serve.<kgwait> Fica parado.
+db:c61:e7:D	FALA:Applegate_Nurse	Pronto!<kgwait> Novinho em folha!<kgwait> Ser enfermeira é tão fácil!<kgwait> Hmmm... <kgwait>toma. Pode ficar com isso de volta.
+db:c61:e8:M	OPCAO	Claro...
+db:c61:e9:M	OPCAO	(Deixar ela fuçar.)
+db:c61:e11:D	FALA:Applegate_Nurse	Ah, poxa!<kgwait> Você tem que ir almoçar.<kgwait> Hmmm... <kgwait>toma!
+db:c61:e12:M	OPCAO	Isso são curativos.
+db:c61:e13:D	FALA:Applegate_Nurse	Ah!<kgwait> Perfeito!<kgwait> Eu sou uma ótima enfermeira.<kgwait> Devia ter largado o magistério anos atrás!
+db:c61:e14:M	OPCAO	Você leva jeito.
+db:c61:e15:D	FALA:Applegate_Nurse	Vem!<kgwait> Eu te remendo no caminho pro refeitório. Agora eu vou ser merendeira!
+db:c61:e16:M	OPCAO	Mal posso esperar.
+db:c61:e17:D	FALA:Applegate_Nurse	Vê se essas coisinhas grudentas funcionam!
+db:c70:e1:D	FALA:Applegate_Lunch	Uhuu! Mais um período e eu tô fora daqui! Quem tem Sala de Estudos, me siga até a biblioteca. O resto, PRA FORA!
+db:c70:e2:M	OPCAO	(Ir lá pra fora.)
+db:c70:e3:M	OPCAO	(Ir pra Sala de Estudos.)
+db:c109:e1:D	FALA:Applegate_Lunch	Ei!<kgwait> Ninguém pode ficar nos corredores durante o almoço. Agora vai sentar.
+db:c109:e2:M	OPCAO	Tá bom.
+db:c115:e1:D	FALA:Applegate_Lunch	<size=100>Ô SEU ZELADOOOOOOR!</size>
+db:c115:e2:D	FALA:Janitor	Agora não, Dona Balançatetas! Tô ensinando esse garoto a não desperdiçar comida!
+db:c115:e3:D	FALA:Applegate_Lunch	Mas não foi o Monty que jogou o hambúrguer.<kgwait> Foi o pivetinho de cabelo roxo.
+db:c115:e4:D	FALA:Monty	<size=70>POR QUE VOCÊ NÃO FALOU ISSO ANTES?!?!</size>
+db:c115:e5:D	FALA:Janitor	Ah, hehehe!<kgwait> Foi mal, garoto.<kgwait> Não parece tão letal quanto de costume. Pode agradecer à velha Linda por isso.
+db:c115:e6:D	FALA:Monty	Ob-<kgwait> ob-<kgwait> obrigado, Linda.<kgwait> Pelo menos agora eu tenho um assunto novo pro grupo de apoio.
+db:c115:e7:D	FALA:Janitor	Quanto a você, Seu Joga-Carne...
+db:c115:e8:D	FALA:Austin	Ah, qual é, cara. Foi uma piada!<kgwait> Uma pegadinha!<kgwait> Não foi por mal!
+db:c115:e9:D	FALA:Janitor	Hehehe...<kgwait> Sabe de uma coisa, garoto? Gostei do seu jeitão...<kgwait>e da cor idiota do seu cabelo.
+db:c115:e10:D	FALA:Austin	Você... <kgwait>gostou?
+db:c115:e11:D	FALA:Janitor	Gostei tanto que escolhi você pra me ajudar a enfrentar o jacaré lá na frente!
+db:c115:e12:D	FALA:Austin	Tenho que ir?
+db:c115:e13:D	FALA:Janitor	Se não quiser acabar igual ao Minissaia ali, é.
+db:c115:e14:D	FALA:Austin	Eu não quero acabar igual a ele.
+db:c115:e15:D	FALA:Janitor	Excelente!<kgwait> Qual é a sua arma preferida?
+db:c115:e16:D	FALA:Austin	Hmmm...<kgwait> Eu gosto de jogar pedra.
+db:c115:e17:D	FALA:Janitor	Perfeito! Uma artilharia pesada vai bem. Vamos achar uma pedra bem grandona pra você.
+db:c115:e18:D	FALA:Austin	Tá. Acho que o parquinho é a nossa melhor aposta.
+db:c115:e19:D	FALA:Janitor	Mostra o caminho!
+db:c161:e1:D	FALA:Applegate_Lunch	Ah, não, nem vem!<kgwait> Criança fica do outro lado do balcão!
+db:c161:e2:M	OPCAO	Tá bom.
+db:c164:e2:D	FALA:Applegate_Library	Ei!<kgwait> A única regra é que não pode sair! Sai de perto dessa porta!
+db:c164:e3:M	OPCAO	Tá. Credo.
+db:c164:e4:D	FALA:Applegate_Library	Ei!<kgwait> Só porque esses monstrinhos tão fazendo escândalo não quer dizer que você pode sair!
+db:c175:e2:D	FALA:Applegate_Lunch	Nem acredito que aquele pivete de cabelo roxo me acertou com um hambúrguer. Tô quase começando a sentir falta do Buggs.
+db:c175:e3:M	OPCAO	(Deixar ela se limpar.)
+db:c194:e2:D	FALA:Nugget	Vovó!<kgwait> Nugget chegou!<kgwait> Nugget trouxe nuggets!
+db:c194:e3:D	FALA:Applegate_Wolf	Ah, olá, meu netinho! Pode entrar!<kgwait> Deixa a vovó dar uma olhada em você!
+db:c194:e4:D	FALA:Nugget	Nugget não pode deixar de notar que orelhas grandes a vovó tem.
+db:c194:e5:D	FALA:Applegate_Wolf	São pra ouvir melhor as suas baboseiras, meu bem.
+db:c194:e6:D	FALA:Nugget	Nugget também notou que olhos grandes a vovó tem.
+db:c194:e7:D	FALA:Applegate_Wolf	São pra ver melhor essa sua cara bizarra, meu bem.
+db:c194:e8:D	FALA:Nugget	Nugget também notou que gigante,<kgwait> enorme,<kgwait> descomunal-
+db:c194:e9:D	FALA:Nugget	Nugget também notou uma garra gigante.<kgwait> Nugget acabou de mandar arrumar a dele.
+db:c194:e10:D	FALA:Applegate_Wolf	É pra te abraçar como seus pais nunca fizeram, meu bem.
+db:c194:e11:D	FALA:Teacher	<wave>*Aham* Certo, já chega, pode parar!<kgwait><br>Agora, Seu Lenhador! É a sua hora de entrar!
+db:c194:e13:D	FALA:Davey	Deixa ela em paz!<kgwait> Morre, lobo nojento!
+db:c194:e14:D	FALA:Applegate_Wolf	Tá bom, tá bom.<kgwait> Acabou o show.<kgwait> Eu não ia machucar a criaturinha de verdade.<kgwait> Quer dizer... <kgwait>eu quero, mas não vou-
+db:c194:e15:D	FALA:Davey	<size=100>RIÁ!!</size>
+db:c194:e17:D	FALA:Teacher	<wave>Minha nossa!<kgwait> Que tragédia!<kgwait> Eu só queria, afinal...<kgwait><br>Fazer um show! Não rachar a cabeça dela, que mal!
+db:c194:e18:D	FALA:Davey	É, mas é um bom treino pra quando eu pegar aquele zelador!
+db:c194:e19:D	FALA:Teacher	<wave>Davey, já conversamos! Não se deixe enganar!<kgwait><br>O machado não sai da sala. Na cabeça dela vai ficar.
+db:c194:e20:D	FALA:Davey	Agora é só puxar!<kgwait> *Ofega*<kgwait> Ah, poxa! <kgwait>Tá preso!
+db:c194:e21:D	FALA:Davey	Droga!<kgwait> Vou ter que pensar em outra coisa.
+db:c195:e2:D	FALA:Applegate_Wolf	Como estou?<kgwait> Pareço que poderia te devorar inteirinho?
+db:c195:e3:M	OPCAO	Prefiro que não.
+db:c250:e1:D	FALA:Applegate	Ei! Nada de criança atrás da mesa!<kgwait> Tô numa ligação muito muito muito importante... <kgwait>ou pelo menos eu acho que tô. Pra trás!
+db:c250:e2:M	OPCAO	(Ir pra trás.)
+db:c250:e3:M	OPCAO	Quer um comprimido?
+db:c250:e4:D	FALA:Applegate	Ah! Ei! Seu Suposto Diretor! Depois eu te ligo! Tchauzinho!
+db:c250:e5:M	OPCAO	Aqui está.
+db:c250:e6:D	FALA:Applegate	Uuuuuuh! Isso é do bom. A fórmula nova do Monty de ontem cai muito bem.
+db:c250:e7:M	OPCAO	Imagino que sim.
+db:c250:e8:D	FALA:Applegate	Vou curtir minha brisa no parquinho. Tchauzinho!
+db:c250:e9:M	OPCAO	Você é um ícone.
+db:c271:e1:D	FALA:Applegate_Library	Ei!<kgwait> Tô te vendo aí! Fica longe do duto de ventilação!
+db:c271:e2:M	OPCAO	(Ficar longe do duto.)

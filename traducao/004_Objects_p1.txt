@@ -1,0 +1,200 @@
+db:c34:e1:D	FALA:PlayerCharacter	Já faz três dias inteiros e eu ainda não sei ler.
+db:c34:e2:M	OPCAO	Ah, é.
+db:c34:e3:D	FALA:PlayerCharacter	Acho que isso era um chamado pra fazer teste pras peças da professora nova. Talvez eu vire ator.
+db:c34:e4:M	OPCAO	Provavelmente não.
+db:c36:e1:D	FALA:PlayerCharacter	Uau!<kgwait> Uma lata de lixo! 
+db:c36:e2:M	OPCAO	Que loucura!
+db:c36:e3:M	OPCAO	Incrível!
+db:c36:e4:M	OPCAO	Nem pensar!
+db:c36:e5:M	OPCAO	Eu primeiro!
+db:c36:e6:D	FALA:PlayerCharacter	Mas falando sério, não tem nada aqui dentro.
+db:c36:e7:M	OPCAO	Ah.
+db:c36:e8:M	OPCAO	(Continuar cavucando.)
+db:c36:e9:D	FALA:PlayerCharacter	Não tem nada aqui dentro-<kgwait> Ah, espera. Tô vendo uma coisa de metal. É um cantil.
+db:c36:e10:M	OPCAO	Vou pegar.
+db:c36:e11:M	OPCAO	Não, obrigado.
+db:c36:e13:D	FALA:PlayerCharacter	Tá, agora não tem nada aqui dentro mesmo.
+db:c37:e1:D	FALA:PlayerCharacter	Essa é a pedra que o Austin jogou na Emmy.
+db:c37:e2:M	OPCAO	Eu gosto de pedras.
+db:c37:e3:M	OPCAO	Não gosto de pedras.
+db:c38:e1:D	FALA:PlayerCharacter	Isso é um jacaré.
+db:c38:e2:M	OPCAO	Bup.
+db:c38:e4:M	OPCAO	Quero ficar com meus membros.
+db:c38:e5:M	OPCAO	Bup e corre!
+db:c38:e6:M	OPCAO	Quero meu braço de volta.
+db:c38:e7:M	OPCAO	(Mostrar o peixe.)
+db:c38:e8:M	OPCAO	(Oferecer o nugget.)
+db:c38:e9:M	OPCAO	(Oferecer o nugget.)
+db:c38:e10:D	FALA:PlayerCharacter	Por algum motivo ela não está pegando. Será que ela não me quer no covil dela agora?
+db:c38:e11:M	OPCAO	Talvez.
+db:c48:e1:D	FALA:PlayerCharacter	Bom, se o cigarro não matar ela, a ironia mata.
+db:c48:e2:M	OPCAO	Verdade.
+db:c48:e3:D	FALA:PlayerCharacter	Se ao menos existisse um mascote da moda pra ajudar ela a entender os perigos do cigarro!
+db:c48:e4:M	OPCAO	Tipo o Cigarrimon?
+db:c48:e5:D	FALA:PlayerCharacter	É! Tipo o Cigarrimon!
+db:c48:e6:M	OPCAO	Boa ideia.
+db:c48:e7:M	OPCAO	Verdade.
+db:c49:e1:D	FALA:PlayerCharacter	É um duto de ventilação. Está bem parafusado.
+db:c49:e2:M	OPCAO	(Abrir o duto.)
+db:c49:e3:M	OPCAO	(Não mexer no duto.)
+db:c49:e8:D	FALA:PlayerCharacter	O duto está aberto, mas parece que não leva a lugar nenhum agora.
+db:c49:e9:M	OPCAO	Que pena.
+db:c49:e10:D	FALA:Applegate_Nurse	Ei!<kgwait> Tô vendo você aí! Fique aqui enquanto eu procuro alguma coisa pra te limpar.
+db:c49:e11:M	OPCAO	Tá bom.
+db:c50:e1:D	FALA:PlayerCharacter	Essa é a porta do refeitório. Acho que ela só abre na hora do almoço.
+db:c50:e2:M	OPCAO	(Sair de perto.)
+db:c50:e3:M	OPCAO	Mas tô com fome.
+db:c50:e4:D	FALA:PlayerCharacter	Acho que a porta não liga.
+db:c50:e5:M	OPCAO	Acho que não.
+db:c51:e1:D	FALA:PlayerCharacter	Essa porta dá no parquinho. Acho que ela fica trancada antes da aula começar.
+db:c51:e2:M	OPCAO	Que pena.
+db:c51:e4:D	FALA:PlayerCharacter	Essa porta dá no parquinho. O Regis deve ter trancado quando saiu da sala dele. Com certeza a professora vai abrir depois que o sinal tocar.
+db:c51:e5:M	OPCAO	Tomara.
+db:c52:e1:D	FALA:PlayerCharacter	Essa porta dá na sala de aula. Está trancada.
+db:c52:e2:M	OPCAO	(Sair de perto.)
+db:c53:e1:D	FALA:PlayerCharacter	Essa porta dá no que parece uma sala de aula caindo aos pedaços. Está trancada.
+db:c53:e2:M	OPCAO	(Sair de perto.)
+db:c53:e4:D	FALA:PlayerCharacter	Parece que alguém atravessou essa porta rasgando. Agora dá pra abrir.
+db:c53:e5:M	OPCAO	(Entrar.)
+db:c53:e6:M	OPCAO	Vou ficar aqui fora.
+db:c54:e1:D	FALA:PlayerCharacter	Ai!<kgwait> Me cortei passando pela janela.
+db:c54:e2:M	OPCAO	Brutal.
+db:c54:e4:D	FALA:PlayerCharacter	Ai!<kgwait> Tô perdendo muito sangue. Acho que não consigo passar por outra janela.
+db:c54:e5:M	OPCAO	Eu vou ficar bem.
+db:c54:e6:D	FALA:PlayerCharacter	Acho que me cortei vezes demais. Tá ficando escuro aqui.
+db:c54:e7:M	OPCAO	Ixi.
+db:c55:e1:D	FALA:PlayerCharacter	Isso é um saco de lixo.
+db:c55:e2:M	OPCAO	Eca.
+db:c55:e3:M	OPCAO	Eba, lixo!
+db:c55:e4:D	FALA:PlayerCharacter	É, tô emocionado. Mas esse saco parece bem reforçado.
+db:c55:e5:M	OPCAO	O que é?
+db:c55:e9:D	FALA:PlayerCharacter	É uma caneta roxa!
+db:c55:e10:M	OPCAO	Gosto de canetas roxas.
+db:c55:e12:M	OPCAO	Rasga o saco!
+db:c55:e13:D	FALA:PlayerCharacter	Ótimo. O saco está aberto. Vou só pegar a primeira coisa que eu achar.
+db:c55:e14:M	OPCAO	Então não dá pra abrir?
+db:c55:e15:M	OPCAO	Não.
+db:c55:e16:M	OPCAO	Droga.
+db:c57:e1:D	FALA:PlayerCharacter	Essa pia está cheia de gosma verde. Ela coagulou numa bolota sólida.
+db:c57:e2:M	OPCAO	Nojento.
+db:c57:e3:M	OPCAO	(Pegar a bolota.)
+db:c57:e4:M	OPCAO	(Abrir a torneira.)
+db:c57:e6:D	FALA:PlayerCharacter	Essa pia está cheia de gosma verde. Eu já peguei a única bolota sólida daqui.
+db:c57:e7:M	OPCAO	(Abrir a torneira.)
+db:c57:e8:D	FALA:PlayerCharacter	Acho que ela já foi, então não vejo motivo.
+db:c57:e9:M	OPCAO	Ah.
+db:c57:e10:D	FALA:PlayerCharacter	Essa pia está cheia de gosma verde. Parece que está coagulando, mas ainda está meio líquida demais pra segurar.
+db:c93:e1:D	FALA:PlayerCharacter	Estou pronto pra começar mais um dia de jardim de infância?
+db:c93:e2:M	OPCAO	Aham.
+db:c93:e3:M	OPCAO	Ainda não.
+db:c94:e2:M	OPCAO	(Arrumar a cama.)
+db:c94:e3:M	OPCAO	Que bom.
+db:c94:e4:D	FALA:PlayerCharacter	Não. Ela só vai ficar bagunçada de novo.
+db:c94:e6:M	OPCAO	Bem pensado.
+db:c94:e25:M	OPCAO	Ah, vai.
+db:c94:e26:D	FALA:PlayerCharacter	Tá bom... <kgwait>pronto. Tá feliz agora?
+db:c94:e27:M	OPCAO	Um pouco.
+db:c94:e28:M	OPCAO	Nem tanto.
+db:c94:e29:D	FALA:PlayerCharacter	Pelo menos um de nós está.<kgwait> Agora vamos pra escola.
+db:c94:e30:M	OPCAO	Ah, é.
+db:c94:e31:D	FALA:PlayerCharacter	É... <kgwait>dã.
+db:c94:e32:M	OPCAO	Podemos ir agora?
+db:c94:e33:D	FALA:PlayerCharacter	É. Vamos pra escola.
+db:c94:e34:M	OPCAO	Boa ideia.
+db:c94:e35:D	FALA:PlayerCharacter	Eu sempre fico meio preocupado com os monstros debaixo da cama.
+db:c94:e36:D	FALA:PlayerCharacter	Eu já arrumei a cama. Podemos ir agora.
+db:c94:e37:M	OPCAO	(Ir. Agora.)
+db:c94:e38:M	OPCAO	(Procurar monstros.)
+db:c94:e39:D	FALA:PlayerCharacter	Ah!<kgwait> Eu sabia que tinha um!
+db:c94:e40:M	OPCAO	Tinha mesmo.
+db:c102:e2:M	OPCAO	(Colher umas flores vermelhas.)
+db:c102:e4:M	OPCAO	(Não pegar nenhuma flor.)
+db:c102:e5:D	FALA:PlayerCharacter	Tem umas flores vermelhas crescendo aqui.
+db:c102:e6:D	FALA:Emmy	Com licença!<kgwait> Por favor, não pegue essas!
+db:c102:e7:M	OPCAO	Tá bom.
+db:c103:e1:D	FALA:PlayerCharacter	Tem um peixe no aquário.
+db:c103:e2:M	OPCAO	(Pegar o peixe.)
+db:c103:e3:M	OPCAO	(Faz sentido.)
+db:c103:e4:M	OPCAO	(Pegar o peixe.)
+db:c103:e5:D	FALA:Teacher	<wave>Não dá pra fazer tudo que vem na cabeça, não!<kgwait><br>Pare de bagunça e tire do peixe essa mão!</wave>
+db:c103:e6:M	OPCAO	Tá bom.
+db:c103:e7:M	OPCAO	Vou pegar ele emprestado.
+db:c103:e10:D	FALA:PlayerCharacter	O aquário está vazio porque eu peguei o Guppy.
+db:c103:e11:M	OPCAO	Ah, é.
+db:c103:e12:M	OPCAO	(Devolver o Guppy.)
+db:c103:e13:D	FALA:PlayerCharacter	O Nugget pegou o Guppy.
+db:c103:e14:M	OPCAO	Espero que ele esteja bem.
+db:c103:e15:D	FALA:PlayerCharacter	Ownnn. Que gentil da sua parte, mas eu vou ficar com ele.
+db:c103:e16:M	OPCAO	Sério?
+db:c103:e17:D	FALA:PlayerCharacter	É, mas que tal uma Monstermon pelo incômodo?
+db:c103:e18:M	OPCAO	Fechado!
+db:c103:e19:M	OPCAO	Nada feito!
+db:c103:e20:M	OPCAO	Azar. É isso que você vai ganhar.
+db:c103:e21:M	OPCAO	Argh. Tá bom.
+db:c108:e1:D	FALA:PlayerCharacter	Essa é a porta do depósito do zelador. Está trancada.
+db:c108:e2:M	OPCAO	(Destrancar.)
+db:c108:e3:M	OPCAO	Porta trancada idiota.
+db:c110:e1:D	FALA:PlayerCharacter	Tem um molho de chaves largado ali. Acho que ele nem ia notar se eu pegasse.
+db:c110:e2:M	OPCAO	(Pegar as chaves.)
+db:c110:e3:M	OPCAO	(Deixar as chaves.)
+db:c113:e1:D	FALA:PlayerCharacter	O molho de chaves começou a apitar. Acho que tem um rastreador nele.
+db:c113:e2:M	OPCAO	Ixi.
+db:c116:e2:D	FALA:PlayerCharacter	Que ralo grande pra ficar no meio do banheiro. Acho que tô ouvindo umas risadas lá de baixo.
+db:c116:e3:M	OPCAO	Sinistro.
+db:c118:e10:D	FALA:PlayerCharacter	É um duto de ventilação. Está bem parafusado.
+db:c118:e11:M	OPCAO	(Abrir o duto.)
+db:c118:e12:M	OPCAO	(Não mexer no duto.)
+db:c118:e16:D	FALA:PlayerCharacter	O duto está aberto, mas parece que não leva a lugar nenhum agora.
+db:c118:e17:M	OPCAO	Que pena.
+db:c120:e18:D	FALA:PlayerCharacter	É um duto de ventilação. Está bem parafusado.
+db:c120:e19:M	OPCAO	(Abrir o duto.)
+db:c120:e20:M	OPCAO	(Não mexer no duto.)
+db:c120:e24:D	FALA:PlayerCharacter	O duto está aberto, mas parece que não leva a lugar nenhum agora.
+db:c120:e25:M	OPCAO	Que pena.
+db:c120:e26:D	FALA:PlayerCharacter	O duto está aberto. Eu devia ir encontrar a Carla de volta na biblioteca.
+db:c120:e27:M	OPCAO	Boa ideia.
+db:c120:e28:M	OPCAO	(Abrir o duto.)
+db:c122:e2:D	FALA:PlayerCharacter	Tem um desentupidor em cima dessa pedra.
+db:c122:e3:M	OPCAO	É meu!
+db:c122:e4:M	OPCAO	Melhor não.
+db:c122:e5:D	FALA:PlayerCharacter	É uma pedra.
+db:c122:e6:M	OPCAO	É mesmo.
+db:c123:e1:D	FALA:Regis	Vai embora! Tô aqui dentro!
+db:c123:e2:M	OPCAO	(Ir embora.)
+db:c125:e1:D	FALA:PlayerCharacter	É uma privada!
+db:c125:e4:M	OPCAO	É sim.
+db:c125:e6:D	FALA:PlayerCharacter	É uma privada! A Carla está em cima dela tentando abrir aquele duto.
+db:c125:e7:M	OPCAO	(Ajudar ela.)
+db:c125:e8:M	OPCAO	Nem vou me dar ao trabalho.
+db:c125:e9:D	FALA:PlayerCharacter	É uma privada. A Carla abriu o duto em cima dela mais cedo hoje.
+db:c125:e10:M	OPCAO	(Entrar no duto.)
+db:c125:e11:D	FALA:PlayerCharacter	A Carla abriu esse duto mais cedo hoje, mas ele não leva a lugar nenhum.
+db:c125:e12:M	OPCAO	Ah.
+db:c125:e28:D	FALA:PlayerCharacter	É uma privada. O duto em cima dela está aberto.
+db:c125:e29:M	OPCAO	Vou ficar aqui mesmo.
+db:c125:e32:M	OPCAO	Dar descarga no Guppy!
+db:c125:e33:D	FALA:PlayerCharacter	Isso é meio cruel e, além do mais,<kgwait> já tem outro peixe aqui dentro!
+db:c125:e34:M	OPCAO	É uma Piranha Mesquinha!
+db:c125:e35:D	FALA:PlayerCharacter	É uma privada!
+db:c125:e36:M	OPCAO	É uma Piranha Mesquinha!
+db:c129:e1:D	FALA:PlayerCharacter	É uma máquina de refrigerante.
+db:c129:e2:M	OPCAO	(Comprar um refrigerante.)
+db:c129:e3:M	OPCAO	Tá.
+db:c129:e4:M	OPCAO	(Sacudir a máquina.)
+db:c129:e5:M	OPCAO	(Sacudir a máquina.)
+db:c129:e6:D	FALA:PlayerCharacter	Qual eu pego?
+db:c129:e7:M	OPCAO	Framboesa Vermelha.
+db:c129:e8:M	OPCAO	Gosmoesa Verde.
+db:c129:e9:M	OPCAO	Mirtilo Azul.
+db:c129:e10:M	OPCAO	A Amarela.
+db:c129:e11:M	OPCAO	Laranjoesa Laranja.
+db:c129:e12:M	OPCAO	Turquesoesa Roxa.
+db:c129:e13:M	OPCAO	Amora Preta.
+db:c129:e14:M	OPCAO	IPA Branca de Esgoto.
+db:c129:e15:D	FALA:PlayerCharacter	Espera...<kgwait> Essa é a Turquesoesa Roxa. Ela é roxa ou turquesa?
+db:c129:e16:M	OPCAO	Turquesoesas são roxas.
+db:c129:e17:D	FALA:PlayerCharacter	São?
+db:c129:e18:M	OPCAO	Claro.
+db:c129:e21:D	FALA:PlayerCharacter	Tá. Tanto faz. Vou pegar esse refrigerante roxo idiota de uma vez.
+db:c129:e22:M	OPCAO	Boa ideia.
+db:c129:e24:D	FALA:PlayerCharacter	Isso parece horrível.<kgwait> O que quer dizer IPA?
